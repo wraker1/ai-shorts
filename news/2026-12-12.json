@@ -1,0 +1,3248 @@
+{
+  "day": "2026-12-12",
+  "status": [
+    {
+      "name": "reddit r/Games",
+      "ok": false,
+      "detail": "json: HTTP 403, rss: HTTP 404, archive: HTTP 422"
+    },
+    {
+      "name": "reddit r/gaming",
+      "ok": false,
+      "detail": "json: HTTP 403, rss: HTTP 429, archive: HTTP 422"
+    },
+    {
+      "name": "reddit r/pcgaming",
+      "ok": false,
+      "detail": "json: HTTP 403, rss: HTTP 404, archive: HTTP 422"
+    },
+    {
+      "name": "reddit r/PS5",
+      "ok": true,
+      "detail": "archive 69 posts (json: HTTP 403, rss: HTTP 429)"
+    },
+    {
+      "name": "reddit r/XboxSeriesX",
+      "ok": false,
+      "detail": "json: HTTP 403, rss: HTTP 404, archive: HTTP 422"
+    },
+    {
+      "name": "reddit r/NintendoSwitch",
+      "ok": true,
+      "detail": "archive 63 posts (json: HTTP 403, rss: HTTP 429)"
+    },
+    {
+      "name": "reddit r/GamingLeaksAndRumours",
+      "ok": false,
+      "detail": "json: HTTP 403, rss: HTTP 404, archive: HTTP 422"
+    },
+    {
+      "name": "feed IGN",
+      "ok": true,
+      "detail": "20 items"
+    },
+    {
+      "name": "feed PC Gamer",
+      "ok": true,
+      "detail": "50 items"
+    },
+    {
+      "name": "feed Eurogamer",
+      "ok": true,
+      "detail": "100 items"
+    },
+    {
+      "name": "feed GameSpot",
+      "ok": true,
+      "detail": "30 items"
+    },
+    {
+      "name": "feed Polygon",
+      "ok": true,
+      "detail": "10 items"
+    },
+    {
+      "name": "feed VGC",
+      "ok": true,
+      "detail": "10 items"
+    },
+    {
+      "name": "feed Rock Paper Shotgun",
+      "ok": true,
+      "detail": "100 items"
+    },
+    {
+      "name": "feed GamesRadar",
+      "ok": true,
+      "detail": "50 items"
+    }
+  ],
+  "items": [
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Halo: Campaign Evolved - Firefight Update Launch Trailer | PS5 Games",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yjawrn/halo_campaign_evolved_firefight_update_launch/",
+      "link": "https://youtu.be/A2irdPhMUxQ?is=0r7U41Yzv73Rr3wn",
+      "flair": ":ps: Official",
+      "images": [
+        "https://external-preview.redd.it/52RUpoG6VTIU9MMPNn325CE81s1WkG2nOj0OfDhdNaI.jpeg?format=pjpg&auto=webp&s=691dd8726dd4a3881f95de866a22b7f3ef719ed8"
+      ],
+      "date": "2026-12-12T18:53:18.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "As Symbiosis breathes a bit more life back into Marathon, Bungie detail new PvP modes and how that big March update will let you individualise your shell more",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yjalb6/as_symbiosis_breathes_a_bit_more_life_back_into/",
+      "link": "https://www.rockpapershotgun.com/as-symbiosis-breathes-a-bit-more-life-back-into-marathon-bungie-detail-new-pvp-modes-and-how-that-big-march-update-will-let-you-individualise-your-shell-more",
+      "flair": "News & Announcements",
+      "images": [
+        "https://external-preview.redd.it/zF-IXL9lR-boCdblRS0y9MECwWXRbNZnTEIZyWx2bnU.jpeg?auto=webp&s=4ad21f9b6faf663c24fffc893559e93c93b87751"
+      ],
+      "date": "2026-12-12T18:39:06.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Flying with a PS5?",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yjaj1z/flying_with_a_ps5/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-12T18:36:20.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Though it didn’t win, Phantom Blade Zero’s score was still nominated for The Game Awards. Phantom Blade Zero: How Composer Caisheng Bo Created The Award-Nominated Score For One Of The Year's Best Action Games",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yj9rxh/though_it_didnt_win_phantom_blade_zeros_score_was/",
+      "link": "https://gameinformer.com/interview/2026/12/07/phantom-blade-zero-how-composer-caisheng-bo-created-the-award-nominated-score",
+      "flair": "Articles & Blogs",
+      "images": [
+        "https://external-preview.redd.it/FWohi3fxLPVSYJxb4MCrXqiNrZzUUKgOcBAPjIpk5ow.jpeg?auto=webp&s=58ebb668734950b96ea36859120f0a1da6bd35a1"
+      ],
+      "date": "2026-12-12T18:02:52.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Wuthering Waves Version 4.0 Update Preview",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yj9ks5/wuthering_waves_version_40_update_preview/",
+      "link": "https://www.youtube.com/watch?v=QMGPtx5ETK4",
+      "flair": "Trailers & Videos",
+      "images": [
+        "https://external-preview.redd.it/IE3gh7vmimP2kqO30ILmGGMFIis__9LUMyvlFVDiB-c.jpeg?format=pjpg&auto=webp&s=b3f99586daa1a93d608b230ec80cf1f5cabfc853"
+      ],
+      "date": "2026-12-12T17:54:20.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Report: Intergalactic: The Heretic Prophet Still on Track for 2027 Release Despite Skipping TGA",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yj8umt/report_intergalactic_the_heretic_prophet_still_on/",
+      "link": "https://bonus-xp.com/intergalactic-the-heretic-prophet-on-track-for-2027-release/",
+      "flair": "News & Announcements",
+      "images": [
+        "https://external-preview.redd.it/aDz-k7w_GZBL0o_9HZQjK2mWbtEZytwRBjNr3zTS12I.png?auto=webp&s=251dc484ea5434e5807979b67c127f2b32d1faed"
+      ],
+      "date": "2026-12-12T17:22:07.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "“Grand theft auto 6” 100% guide",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yj8392/grand_theft_auto_6_100_guide/",
+      "link": "https://youtube.com/@X0XTV22",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-12T16:48:18.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Whаt video games shоuld l buу bаѕеd оn mу cоllеctiоn?",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yj81tl/whаt_video_games_shоuld_l_buу_bаѕеd_оn_mу/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-12T16:46:34.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "What game shall I play next?",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yj80nb/what_game_shall_i_play_next/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-12T16:45:01.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Life in Vice City - GTA6 PS5Pro Edit",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yj7yoi/life_in_vice_city_gta6_ps5pro_edit/",
+      "link": "https://youtu.be/ipu74xzOsvo",
+      "flair": "Fan Made",
+      "images": [],
+      "date": "2026-12-12T16:42:28.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Costco PS5 Slim Digital and Disc",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yj7orb/costco_ps5_slim_digital_and_disc/",
+      "link": "",
+      "flair": "Deals and Discounts",
+      "images": [],
+      "date": "2026-12-12T16:30:02.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "PlayStation Studios CTO Calls Rising AAA Game Costs “Dangerous” for the Industry and Says AI Could Help",
+      "score": 10,
+      "comments": 116,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yj7krd/playstation_studios_cto_calls_rising_aaa_game/",
+      "link": "https://mp1st.com/news/playstation-studios-aaa-game-costs-dangerous-for-industry",
+      "flair": "News & Announcements",
+      "images": [
+        "https://cdn.mp1st.com/2026/12/playstation-studios-1.jpg",
+        "https://external-preview.redd.it/butlOYv9tsba4XNIbDCCM2M1MSLvzylB77oVgiPz0V8.jpeg?auto=webp&s=0ed8e9e0acb219245d5dcb3b42b6ce2f0e46e26f",
+        "https://mp1st.com/wp-content/uploads/2024/12/header-mp1st-red1st.webp",
+        "https://mp1st.com/wp-content/uploads/2026/01/cropped-IMG_4098-96x96.jpg",
+        "https://cdn.mp1st.com/2026/12/Crusader-Kings-3--600x338.jpg",
+        "https://cdn.mp1st.com/2025/03/playstation-studios.jpg",
+        "https://cdn.mp1st.com/2026/06/steam-gen-ai-1-600x338.png"
+      ],
+      "date": "2026-12-12T16:24:53.000Z",
+      "summary": "PlayStation Studios CTO calls rising AAA game budgets \"dangerous\" for the industry and explains how AI could help reduce development costs. Add as preferred source Developing AAA games now costs more than ever , with some projects needing budgets of $200 million or more. Studios face bigger financial risks, especially when a game misses its sales targets. To solve this issue, PlayStation Studios CTO Luis Villegas thinks artificial intelligence (AI) could help by making development more efficient. Speaking at Globant&#8217;s Converge showcase, Villegas said PlayStation is looking at several ways to control costs. He also warned that rising budgets are dangerous for the industry. If too many expensive projects fail, the whole industry could collapse. &#8220;We&#8217;re looking at budgets of $200 million, right—in some cases, higher. Like, trying to keep them smaller, but the reality is some of these games are huge, and then it means you&#8217;re too big to fail. So then you start aggregating that risk, and I think it&#8217;s dangerous for us as an industry, because if we have too many failures, the industry starts collapsing,&#8221; Villegas said (via PC Gamer ). According to Villegas, PlayStation Studios is tackling the problem in two ways. The first is reducing the size and scope of games. Studios are starting to ask whether every project really needs hundreds of hours of content. Studios are also using player data to find the right balance between game length and the content developers need to make. Many teams are already cutting project scope so they can offer plenty of e"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Tomb Raider: Legacy of Atlantis Story Trailer",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yj6yfd/tomb_raider_legacy_of_atlantis_story_trailer/",
+      "link": "https://youtu.be/Z3T9iyrc238?is=tVEufXRs154i5Hxu",
+      "flair": "Trailers & Videos",
+      "images": [],
+      "date": "2026-12-12T15:57:08.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "PS5 not working - Retimer chip issue",
+      "score": 0,
+      "comments": 2,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yj6nkt/ps5_not_working_retimer_chip_issue/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-12T15:43:23.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "C2135: Kill God 17 - Game Awards Reveal Trailer",
+      "score": 45,
+      "comments": 13,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yj64ml/c2135_kill_god_17_game_awards_reveal_trailer/",
+      "link": "https://www.youtube.com/watch?v=Ogp9ZqSFBOE",
+      "flair": "Trailers & Videos",
+      "images": [
+        "https://external-preview.redd.it/lP35YGltd64Gfuo1ViOPNr9_VEI1RAnpNX_Nz2xD8iY.jpeg?format=pjpg&auto=webp&s=1541123caedfd9b997cdb90e4dae3a4fb1ba6d94"
+      ],
+      "date": "2026-12-12T15:19:15.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Will we ever get themes and customisation or are we trapped in the Sony box for good ?",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yj5vb6/will_we_ever_get_themes_and_customisation_or_are/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-12T15:07:19.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Control Resonant director reveals Remedy planned its major protagonist switch from the beginning",
+      "score": 103,
+      "comments": 21,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yj5b5x/control_resonant_director_reveals_remedy_planned/",
+      "link": "https://www.polygon.com/control-resonant-protagonist-switch-planned/",
+      "flair": "Articles & Blogs",
+      "images": [
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/control-resonant-key-art.png?w=1600&h=900&fit=crop",
+        "https://external-preview.redd.it/h7PIDQzy0kyg1I0Iby9JKfj9t_oiH-R6YGPrHEsid14.png?auto=webp&s=04ae9fdd89553f09872cafc6012a795e9f127336",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/control-resonant-key-art.png?&fit=crop&w=1600&h=900",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/control-resonant.jpg?q=49&fit=crop&w=220&h=124&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/first-look_-poke-mon-winds-and-poke-mon-waves-_-announcement-trailer-0-55-screenshot-1.jpg?q=49&fit=crop&w=120&h=80&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/ac-black-flag-resynced-edward-kenway.jpg?q=49&fit=crop&w=120&h=80&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/stardew-valley-cozy-games-influence-changing.jpg?q=49&fit=crop&w=120&h=80&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wordpress/wp-content/uploads/profilepics/circle-user-solid-1.png"
+      ],
+      "date": "2026-12-12T14:41:04.000Z",
+      "summary": "Control Resonant director Mikael Kasurinen revealed in an interview with Polygon that they always planned for this sequel to switch protagonists. Zelda GTA 6 Guides Pokémon GOTY WATCH Like Follow Followed 1 1 More Action Add on Google Newsletter Sign in Sign in Now Close What To Play What to Watch Gaming Submenu News Reviews Previews Features Entertainment Submenu News Reviews Features Pick a genre Submenu Anime Horror Sci-Fi Fantasy Guides Submenu Subnautica 2 Forza Horizon 6 Pokémon Go All Guides Videos Sign in Newsletter Get Polygon.com stories in your feed and support independent journalism. Add to Favorites Array Copyright &copy; 2026 www.polygon.com --> Close Like Follow Followed Thread 1 Link copied to clipboard By&nbsp; Elijah Gonzalez Published Dec 12, 2026, 9:30 AM EST Elijah is a freelance news writer at Polygon. He was an associate editor at The A.V. Club and Paste, and has been featured in outlets like Game Informer, Fanbyte, Unwinnable, and more. He loves media in all forms, from fighting games and horror flicks to slow cinema and visual novels. He's from the Greater Boston area. News Remedy has been playing the long game Image: Remedy Entertainment Get Polygon.com stories in your feed and support independent journalism. Add to Favorites Control Resonant Sign in to your Polygon.com account Like Like follow Follow followed Followed Thread 1 Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap When planning a story, authors frequently fall into one of two buckets: planne"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Resident Evil Requiem Gets Completely Shut Out at The Game Awards 2026 Despite Six Nominations",
+      "score": 0,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yj370f/resident_evil_requiem_gets_completely_shut_out_at/",
+      "link": "https://mp1st.com/news/resident-evil-requiem-gets-completely-shut-out-at-the-game-awards-2026-despite-six-nominations",
+      "flair": "News & Announcements",
+      "images": [
+        "https://external-preview.redd.it/kNpAifCHszyWvy2rbeuTE9f3NofdxvLajpwwg3Stxy8.jpeg?auto=webp&s=dea7c56ecdaa13c2bb7295ffd8da99f65ae8d326"
+      ],
+      "date": "2026-12-12T12:52:55.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Digimon Story Time Stranger: A Hero’s Eternal Legacy | Story Trailer",
+      "score": 42,
+      "comments": 2,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yj22jw/digimon_story_time_stranger_a_heros_eternal/",
+      "link": "https://youtu.be/ZZPt34BFNOQ?is=NOyGLwBYDvq6oen9",
+      "flair": "Trailers & Videos",
+      "images": [
+        "https://external-preview.redd.it/IGxsmBmr-870rWdZ2MAEXC1372LOz6j3-qmt5rJXxZg.jpeg?format=pjpg&auto=webp&s=ae09db2f673a28c81e6729abde1bb602fc97dae0"
+      ],
+      "date": "2026-12-12T11:45:23.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Looking for game recommendations",
+      "score": 1,
+      "comments": 4,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yj1r2t/looking_for_game_recommendations/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-12T11:24:34.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "I saved $50 buying 3 games physical compared to “Black Friday” digital PSN sale",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yj1057/i_saved_50_buying_3_games_physical_compared_to/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-12T10:35:12.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Looking for game recs for my dad.",
+      "score": 0,
+      "comments": 4,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yizyba/looking_for_game_recs_for_my_dad/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-12T09:24:07.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Game suggestions?",
+      "score": 0,
+      "comments": 11,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yixsdz/game_suggestions/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-12T07:02:01.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Sell, jailbreak, or use as is? Advice please.",
+      "score": 0,
+      "comments": 6,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yiwuo1/sell_jailbreak_or_use_as_is_advice_please/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-12T06:03:29.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Metro 2039 - The Game Awards 2026 Trailer | PS5 Games",
+      "score": 12,
+      "comments": 6,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yiwlo1/metro_2039_the_game_awards_2026_trailer_ps5_games/",
+      "link": "https://www.youtube.com/watch?v=QAbuVZlaBqk",
+      "flair": ":ps: Official",
+      "images": [
+        "https://external-preview.redd.it/nfsGyxrpBCzM_HCJjH52wFerkWk9IkxQrqFMyEHWTaE.jpeg?format=pjpg&auto=webp&s=e10725259e6d987ded1ce05bc6e8cca415f3b218"
+      ],
+      "date": "2026-12-12T05:48:28.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Perfect compliment to my PS5",
+      "score": 0,
+      "comments": 5,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yivwo7/perfect_compliment_to_my_ps5/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-12T05:06:59.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Perfect compliment to my PS5",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yivo80/perfect_compliment_to_my_ps5/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-12T04:54:11.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Hole in the market",
+      "score": 0,
+      "comments": 8,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yivc4c/hole_in_the_market/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-12T04:34:49.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "[PS5 Pro] PS Store code CE-108262-9 SOLVED!!!",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yiuzbd/ps5_pro_ps_store_code_ce1082629_solved/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-12T04:14:03.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Ps5 turns on briefly and shuts off automatically",
+      "score": 0,
+      "comments": 16,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yitywz/ps5_turns_on_briefly_and_shuts_off_automatically/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-12T03:17:27.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "BioShock Remake Devs Consulted With Original Creator Ken Levine",
+      "score": 874,
+      "comments": 103,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yitu6c/bioshock_remake_devs_consulted_with_original/",
+      "link": "https://www.ign.com/articles/bioshock-remake-devs-consulted-with-original-creator-ken-levine",
+      "flair": "Articles & Blogs",
+      "images": [
+        "https://external-preview.redd.it/r2phdIVsh7UhoCjRR57yrQ-dWKT3_D_lROEMrPku384.jpeg?auto=webp&s=7d13f23ec5b301a5e280f69c2a6bc3e7751f1551"
+      ],
+      "date": "2026-12-12T03:10:13.000Z",
+      "summary": ""
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "[ Removed by moderator ]",
+      "score": 0,
+      "comments": 2,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yit9zc/removed_by_moderator/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-12T02:39:53.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Fair warning: ordered First Light PS5 legacy edition from Amazon, they’re shipping used / returns instead of new.",
+      "score": 8,
+      "comments": 11,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yisa4a/fair_warning_ordered_first_light_ps5_legacy/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-12T01:45:18.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Someone used my personal email to create a PSN account, and Sony won’t help.",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yirfsf/someone_used_my_personal_email_to_create_a_psn/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-12T01:00:28.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Looking for kid friendly local co-op racing games.",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yiqev2/looking_for_kid_friendly_local_coop_racing_games/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-12T00:08:00.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "‘The Witcher 4’ Has Now 1 Million Wish lists in Under 24 Hours",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yipftg/the_witcher_4_has_now_1_million_wish_lists_in/",
+      "link": "https://anonviewer.net/thewitcher/status/2131529138536366537",
+      "flair": "News & Announcements",
+      "images": [],
+      "date": "2026-12-11T23:24:03.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Spider-Man 2 or God of War Ragnorök",
+      "score": 0,
+      "comments": 34,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yip21g/spiderman_2_or_god_of_war_ragnorök/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-11T23:05:37.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Lady Gaga Wore Custom Nilfgaardian-Inspired Jewelry By British Fashion House DOSIS G6C, Crafted Exclusively For Her Witcher 4 Reveal At The Game Awards",
+      "score": 512,
+      "comments": 110,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yiox0i/lady_gaga_wore_custom_nilfgaardianinspired/",
+      "link": "https://anonviewer.net/gagadaily/status/2131406688196460719",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-11T22:59:14.000Z",
+      "summary": ""
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "How the heck did PS5 prices explode so much all of a sudden?",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yiomeu/how_the_heck_did_ps5_prices_explode_so_much_all/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-11T22:45:10.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "The base console should satisfy you. The Pro should tempt you. My growing concerns about the PS6 generation.",
+      "score": 0,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yin1q9/the_base_console_should_satisfy_you_the_pro/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-11T21:32:47.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Alessio ha condiviso con te Sagoma - Mondstadt! Riscattala subito!",
+      "score": 0,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yilv4q/alessio_ha_condiviso_con_te_sagoma_mondstadt/",
+      "link": "https://sg-public-api.hoyoverse.com/event/social_sea_share/redirectUrl?key=m20261116hy3i37wxs0&lang=it-it&game_biz=hk4e_global&title=Alessio%20ha%20condiviso%20con%20te%20Sagoma%20-%20Mondstadt!%20Riscattala%20subito!&url=https%3A%2F%2Fhoyo.link%2FLV5BhxICc%3Fm_code%3DGC3IHMU29N%26fragment_code%3DGCD2BEV06P%26utm_source%3Dshare%26utm_medium%3Dhoyolab%26utm_campaign%3Dapp&img_url=https%3A%2F%2Fact-upload.hoyoverse.com%2Fevent-ugc-review%2F2026%2F12%2F12%2F788212074%2F431d48c4173ab03b7e92e0422393d47f_5483677967590516653.jpeg&desc=Scansiona%20il%20codice%20QR%20e%20partecipa%20per%20vincere%20Primogemme!&timeStamp=5990072",
+      "flair": "Deals and Discounts",
+      "images": [],
+      "date": "2026-12-11T20:41:08.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Share of the Week: Grand Theft Auto VI",
+      "score": 71,
+      "comments": 47,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yildx2/share_of_the_week_grand_theft_auto_vi/",
+      "link": "https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/",
+      "flair": ":ps: Official",
+      "images": [
+        "https://blog.playstation.com/tachyon/2048/12/1182aa806d4fbb1804a28121b1c150e80d738e4c.png",
+        "https://external-preview.redd.it/vwYPY8yQ9-cxkoDF-U0QpCQPqpW7Y5vKaMSbLKrtwVU.png?auto=webp&s=64dae1a6e96c8fecd7b21127e737d21f2719dbf1",
+        "https://blog.playstation.com/tachyon/2026/12/796fc186abc54a2faa08bcf0836eaaf04c7ae963.png",
+        "https://blog.playstation.com/tachyon/2026/12/929ee8195a1e184f8d9525dbc596f11fce6db1fb.png",
+        "https://blog.playstation.com/tachyon/2048/12/1182aa806d4fbb1804a28121b1c150e80d738e4c.png?resize=1088%2C612&crop_strategy=smart",
+        "https://blog.playstation.com/tachyon/2020/06/2020.06.19-Launch-Blog.jpg?fit=40%2C40",
+        "https://live.staticflickr.com/65535/55700814703_882d0471d0_k.jpg",
+        "https://live.staticflickr.com/65535/55700709336_2e97dc9f11_k.jpg"
+      ],
+      "date": "2026-12-11T20:20:42.000Z",
+      "summary": "Players headed down to Leonida playstation.com PlayStation .Blog Menu PS5 PS VR2 PS4 PS Store PS Plus Select a region Current region: English French German Italian Japanese Korean Portuguese (Br) Spanish (LatAm) Spanish (EU) Traditional Chinese Login Search Search PlayStation Blog Search PlayStation Blog Categories PlayStation 5 PlayStation VR2 PlayStation 4 PlayStation Store PlayStation Plus Login to Comment Select a region Current region: English French German Italian Japanese Korean Portuguese (Br) Spanish (LatAm) Spanish (EU) Traditional Chinese December 11, 2026 December 11, 2026 Share of the Week: Grand Theft Auto VI 2 0 40 Like this Players headed down to Leonida Last week, we asked you explore Grand Theft Auto VI and share your best moment using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights: Search #PSshare #PSBlog on Twitter or Instagram to see more entries to this week’s theme, or be inspired by other great games featuring Photo Mode . Want to be featured in the next Share of the Week? THEME: Grand Theft Auto VI &#8211; Jason and Lucia SUBMIT BY: 11:59 PM PT on December 16, 2026 Next week, share portraits of Jason and Lucia in Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured. Please be kind, considerate, and constructive. Report inappropriate comments to PlayStationBlogModeration@sony.com Loading More Comments Leave a Reply Cancel reply You must be logged in to post a comment. 5 61 RuneScape: Dragonwilds’ Timeless Treasures Collector’s Pack, 1"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Resident Evil Requiem: Echoes of Spencer DLC - Reveal Trailer | PS5 Games",
+      "score": 88,
+      "comments": 6,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yikoi6/resident_evil_requiem_echoes_of_spencer_dlc/",
+      "link": "https://www.youtube.com/watch?app=desktop&v=mzuLJehhojg",
+      "flair": ":ps: Official",
+      "images": [
+        "https://external-preview.redd.it/PzpDmcVYFQOwaXlcndlZn20HIZOOlZosdcf_Hr_URW8.jpeg?format=pjpg&auto=webp&s=9a0698fe152d03fd1b2933e2f9540745a6d53669"
+      ],
+      "date": "2026-12-11T19:51:33.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "I wish the Edge controller allowed devs for custom inputs.",
+      "score": 0,
+      "comments": 4,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yii8mi/i_wish_the_edge_controller_allowed_devs_for/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-11T18:09:58.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "‘007 First Light’ Has Sold 5 Million Copies Worldwide",
+      "score": 572,
+      "comments": 45,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yihyb4/007_first_light_has_sold_5_million_copies/",
+      "link": "https://bsky.app/profile/007game.ioi.dk/post/3n4frc2iirh2m",
+      "flair": "News & Announcements",
+      "images": [
+        "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:lrjgagnmuiitghpprrw6rzj3/bafkreig47ugi5zuk6sjzd433y4c3sb4qjwrmmwm5yshdrr56sz4urwh2re",
+        "https://external-preview.redd.it/v5285xoBFgAL5S1poDXKJ3n21_1X29OHnqAt-FwGX-Q.jpeg?auto=webp&s=3fb7e15c76da91723eca7b8845f85428609f5e95"
+      ],
+      "date": "2026-12-11T17:58:45.000Z",
+      "summary": "Over 5 million of you have joined us on a globetrotting adventure in this reimagined James Bond origin story.\n\nThank you for your incredible support and for being part of the journey.\n\nHaven't had a chance to try 007 First Light? Get now and #EarnTheNumber.\n\nhttps://bit.ly/007FirstLightGetNow\n\n#007FirstLight Over 5 million of you have joined us on a globetrotting adventure in this reimagined James Bond origin story. Thank you for your incredible support and for being part of the journey. Haven't had a chance to try 007 First Light? Get now and #EarnTheNumber. https://bit.ly/007FirstLightGetNow #007FirstLight"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Hollow Knight: Silksong - Sea of Sorrow Launch Trailer | PS5 & PS4 Games",
+      "score": 155,
+      "comments": 15,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yigvxu/hollow_knight_silksong_sea_of_sorrow_launch/",
+      "link": "https://youtu.be/-8STvr0068I",
+      "flair": ":ps: Official",
+      "images": [
+        "https://external-preview.redd.it/j_ubEZU0q_r_Jxq0ZARJHFJxl8x6BqbqJ_D8OrMAorI.jpeg?format=pjpg&auto=webp&s=99dccb99e95153bf841430a759e94b53ff117d07"
+      ],
+      "date": "2026-12-11T17:15:42.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Wolverine on sale for $35 on Amazon",
+      "score": 319,
+      "comments": 106,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yifnf4/wolverine_on_sale_for_35_on_amazon/",
+      "link": "https://a.co/d/00VzAXEB",
+      "flair": "Deals and Discounts",
+      "images": [],
+      "date": "2026-12-11T16:26:23.000Z",
+      "summary": ""
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "A message to BioShock fans",
+      "score": 153,
+      "comments": 49,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yifgn8/a_message_to_bioshock_fans/",
+      "link": "https://www.youtube.com/watch?v=hoAC4cMpd84",
+      "flair": "Trailers & Videos",
+      "images": [
+        "https://external-preview.redd.it/JtX65i6ehQruqNe9BwR-id77B7PNTCsa61K2JAmeETM.jpeg?format=pjpg&auto=webp&s=8f07c3476c6b4abb9526cfcb0131a0158b42d77b"
+      ],
+      "date": "2026-12-11T16:18:50.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "My best Experience of Buying PS5 for GTA6",
+      "score": 0,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yidxxy/my_best_experience_of_buying_ps5_for_gta6/",
+      "link": "",
+      "flair": "News & Announcements",
+      "images": [],
+      "date": "2026-12-11T15:15:41.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "The Witcher 4’s Game Director on a GTA 5 to GTA 6-Style Generation Leap: ‘For Sure the Scale, the Fidelity’",
+      "score": 1015,
+      "comments": 259,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yidp2f/the_witcher_4s_game_director_on_a_gta_5_to_gta/",
+      "link": "https://www.ign.com/articles/the-witcher-4s-game-director-on-a-gta-5-to-gta-6-style-generation-leap-for-sure-the-scale-the-fidelity",
+      "flair": "News & Announcements",
+      "images": [
+        "https://external-preview.redd.it/dV8CIJbnqCtXTNJ6e9BDpUzopW4d_lyHd25Er46xJmc.jpeg?auto=webp&s=d6ec63457984651413d9fffa18563127a5c98187"
+      ],
+      "date": "2026-12-11T15:05:08.000Z",
+      "summary": ""
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "The Game Awards 2026 Breaks breaks Viewership Records / Hits 5.4M Peak Viewers Up 25.1% YoY",
+      "score": 1118,
+      "comments": 148,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yidkf3/the_game_awards_2026_breaks_breaks_viewership/",
+      "link": "https://streamscharts.com/news/game-awards-2026-winners-livestream-data",
+      "flair": "Articles & Blogs",
+      "images": [
+        "https://cdnr.escharts.com/uploads/public/6b1/aa8/680/6b1aa86807bb0748478878.jpg?domain=cdnr&width=1200&height=630&extension=png",
+        "https://external-preview.redd.it/SrbyOTgoSd4heAu7XeiLSpUvHEFKdL_1sbfUrubGpuw.png?auto=webp&s=52051569fc403ca7e54d3d236db07f2c030d9fe8",
+        "https://cdnr.escharts.com/uploads/public/6b1/be3/724/6b1be37248be6033101265.png?width=312&height=128",
+        "https://cdnr.escharts.com/uploads/public/6b1/27f/d8b/6b127fd8b3ca3982455791.png?width=312&height=128",
+        "https://cdnr.escharts.com/uploads/public/62b/5bd/063/62b5bd06323af789426511.jpg?width=200&height=200",
+        "https://cdnr.escharts.com/uploads/public/6b1/aa8/680/6b1aa86807bb0748478878.jpg",
+        "https://cdn.escharts.com/media/quick-upload/2026/12/the_game_awards-13df579da44b3ee50008f84e3480985b.jpg?width=685&height=385",
+        "https://cdn.escharts.com/media/quick-upload/2026/12/escharts-compare-tournaments-8-dbf7ce8ff3b049ba0665eb4c1fe7255f.jpeg?width=685&height=385"
+      ],
+      "date": "2026-12-11T15:00:26.000Z",
+      "summary": "Follow The Game Awards 2026 winners as they are announced. See every category and nominee, including Game of the Year, Players’ Voice, esports, and creators. Your AI agent can now read every Streams Charts story. Free via MCP. Our news, free in your AI agent Hours watched, peak viewers and top streamers on Twitch, YouTube and Kick. How to add Streams Charts MCP to Claude Code, Codex, Grok Build and VS Code Dec 11, 2026 • 4 min read Kings Cup Brazil emerged as most popular regional Kings League tournament of 2026 year Kings Cup Brazil emerged as most popular regional Kings League tournament of 2026 year Dec 04, 2026 • 4 min read For Influencers Open submenu Boost your streaming potential with Streams Charts Our experts provide tailored consulting based on data-driven insights from performance analytics to content strategy. Our experts provide tailored consulting based on data-driven insights from performance analytics to content strategy. Get access to exclusive analytics and powerful tools designed for professionals Add as preferred source init())\" x-show=\"show\" x-transition.opacity x-cloak> Table of contents The Game Awards 2026 became the most-watched edition of the show, peaking at 5.4 million live viewers across streaming platforms. Grand Theft Auto VI led the night with eight wins, including Game of the Year and the fan-voted Players' Voice award. Big Walk and Pokémon Pokopia took two awards each, and Darren \"IShowSpeed\" Watkins Jr. was named Content Creator of the Year. The Game Awards 2026 took place on December 10 at the Peacock Theater in Los Angeles , with Geoff K"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Is your ps5 constantly overheating? I got the OP solution",
+      "score": 0,
+      "comments": 47,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yid68n/is_your_ps5_constantly_overheating_i_got_the_op/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-11T14:43:17.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Restock gta6 controller black",
+      "score": 0,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yicyys/restock_gta6_controller_black/",
+      "link": "",
+      "flair": "Articles & Blogs",
+      "images": [],
+      "date": "2026-12-11T14:34:20.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Does the amazon prime app crash anyone elses PS5?",
+      "score": 0,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yic2uk/does_the_amazon_prime_app_crash_anyone_elses_ps5/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-11T13:56:12.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Should I buy a ps5 now or wait untill ps6 releases",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yibwwg/should_i_buy_a_ps5_now_or_wait_untill_ps6_releases/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-11T13:48:27.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Fortnite finally burnt me out and made me realize how many games I've been missing out on. Any PS5 recommendations?",
+      "score": 0,
+      "comments": 18,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yib97x/fortnite_finally_burnt_me_out_and_made_me_realize/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-11T13:16:40.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "How to download Path of Exile 2?",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yib97b/how_to_download_path_of_exile_2/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-11T13:16:39.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Amazon running today only PS5 sale prices better than Black Friday- Wolverine, RE Requiem, Pragmata for $35, Star Wars: Zero Company - $42, Onimusha -$50.",
+      "score": 438,
+      "comments": 143,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yiav2c/amazon_running_today_only_ps5_sale_prices_better/",
+      "link": "https://www.amazon.com/PlayStation-5-Games-Discounts-Consoles-Accessories/s?rh=n%3A20972797011%2Cp_n_deal_type%3A23566065011",
+      "flair": "Deals and Discounts",
+      "images": [],
+      "date": "2026-12-11T12:57:10.000Z",
+      "summary": ""
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Amazon is today only PS5 game sales better than Black Friday - Wolverine, RE Requiem and Pragmata for $35, Star Wars: Zero Company - $42, Onimusha -$50",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yiatd1/amazon_is_today_only_ps5_game_sales_better_than/",
+      "link": "https://www.amazon.com/PlayStation-5-Games-Discounts-Consoles-Accessories/s?rh=n%3A20972797011%2Cp_n_deal_type%3A23566065011",
+      "flair": "Deals and Discounts",
+      "images": [],
+      "date": "2026-12-11T12:54:39.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Did anyone found a fix for the microphone echoing yet? I felt like any tips I found on the internet barely helped 😭",
+      "score": 0,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yiaqc4/did_anyone_found_a_fix_for_the_microphone_echoing/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-11T12:50:14.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Fiancé is looking for a game to play",
+      "score": 1,
+      "comments": 9,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yi9jw0/fiancé_is_looking_for_a_game_to_play/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-11T11:45:06.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Splitscreen Call of Duty Problems (Online)",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yi902b/splitscreen_call_of_duty_problems_online/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-11T11:11:11.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Ps5 controllo stock",
+      "score": 0,
+      "comments": 3,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yi8v1q/ps5_controllo_stock/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-11T11:02:20.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Resident Evil Veronica - 2nd Trailer",
+      "score": 118,
+      "comments": 12,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yi8q78/resident_evil_veronica_2nd_trailer/",
+      "link": "https://www.youtube.com/watch?app=desktop&v=6sOCTAhI3aM",
+      "flair": "Trailers & Videos",
+      "images": [
+        "https://external-preview.redd.it/8R0bqCfxDu4gBVHk03G4gsB3jrCdXJtG5P95yjOlQyw.jpeg?format=pjpg&auto=webp&s=13100248932d6814f8bcbfabb4955431e112e705"
+      ],
+      "date": "2026-12-11T10:54:22.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "France : Faut vendre son âme pour avoir une ps5 en 2026 ?😭",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yi7yyt/france_faut_vendre_son_âme_pour_avoir_une_ps5_en/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-11T10:04:54.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Elden Ring ps5 crashes ?",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yi7r4e/elden_ring_ps5_crashes/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-11T09:50:32.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Should i buy MW3 or wait for MW4 to go on sale on PS5",
+      "score": 0,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yi6p5u/should_i_buy_mw3_or_wait_for_mw4_to_go_on_sale_on/",
+      "link": "",
+      "flair": "Deals and Discounts",
+      "images": [],
+      "date": "2026-12-11T08:37:27.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Enjoying the BO6 multiplayer more than MW4",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yi5qb2/enjoying_the_bo6_multiplayer_more_than_mw4/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-11T07:32:44.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/PS5",
+      "title": "Fun online multiplayer games",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/PS5/comments/1yi5p31/fun_online_multiplayer_games/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-11T07:30:36.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Hidden object game Heartreasure: Stellar Journey arrives on Nintendo Switch & Switch 2 in January",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yjadtm/hidden_object_game_heartreasure_stellar_journey/",
+      "link": "https://www.theongaku.com/posts/heartreasure-stellar-journey",
+      "flair": "News",
+      "images": [
+        "https://external-preview.redd.it/wy6o6yWYne-T2c8ILX-pSNFjB8yxg-YdwoT6aQN2lU4.jpeg?auto=webp&s=d44b0691878024bb5f551ed3901ea77dce701792"
+      ],
+      "date": "2026-12-12T18:29:55.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Bought a couple of game for myself for Christmas",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yjacfv/bought_a_couple_of_game_for_myself_for_christmas/",
+      "link": "",
+      "flair": "Image",
+      "images": [
+        "https://i.redd.it/6t51u2u7967i1.jpeg"
+      ],
+      "date": "2026-12-12T18:28:08.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Stavo giocando ad Assassin's Creed quando è successa sta roba allo schermo della switch 1",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yja4gd/stavo_giocando_ad_assassins_creed_quando_è/",
+      "link": "",
+      "flair": "Removed - Rule 3",
+      "images": [],
+      "date": "2026-12-12T18:18:19.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "NWOS Switch 1 image quality & performance?",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yj9fv2/nwos_switch_1_image_quality_performance/",
+      "link": "",
+      "flair": "Question",
+      "images": [],
+      "date": "2026-12-12T17:48:12.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Just a question im courious about.",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yj90p6/just_a_question_im_courious_about/",
+      "link": "",
+      "flair": "Question",
+      "images": [],
+      "date": "2026-12-12T17:29:42.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Should I play BoTW or ToTK?",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yj8tco/should_i_play_botw_or_totk/",
+      "link": "",
+      "flair": "Question",
+      "images": [],
+      "date": "2026-12-12T17:20:29.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Amazon alr lowered the price.",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yj8f7d/amazon_alr_lowered_the_price/",
+      "link": "https://youtube.com/shorts/z0Q2TpR4cu8?si=jHt1A-NWUvLWKSpL",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-12T17:02:55.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Amazon alr lowered the price.",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yj8avx/amazon_alr_lowered_the_price/",
+      "link": "https://youtube.com/shorts/z0Q2TpR4cu8?si=jHt1A-NWUvLWKSpL",
+      "flair": "Discussion",
+      "images": [
+        "https://external-preview.redd.it/Id7CpKh1c2UIlvQoAhBWxXcKI1jlCGBtqbwORg5xKks.jpeg?format=pjpg&auto=webp&s=6ddcfbbe56c36075e6e4191d7e0f2630330f320f"
+      ],
+      "date": "2026-12-12T16:58:00.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Switch 2 account for sale.",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yj7qtp/switch_2_account_for_sale/",
+      "link": "",
+      "flair": "Sale",
+      "images": [],
+      "date": "2026-12-12T16:32:31.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Single Player Game Ideas!",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yj7om8/single_player_game_ideas/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [
+        "https://i.redd.it/gym5r1f4o57i1.jpeg"
+      ],
+      "date": "2026-12-12T16:29:53.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Why does my greek statue sketch look like a regu",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yj7736/why_does_my_greek_statue_sketch_look_like_a_regu/",
+      "link": "",
+      "flair": "Spoiler",
+      "images": [
+        "https://i.redd.it/dvr3vew2547i1.jpeg",
+        "https://preview.redd.it/dvr3vew2547i1.jpeg?auto=webp&s=5761a4db3ea1c5827bfd936139288cff10a7fbf3"
+      ],
+      "date": "2026-12-12T16:07:38.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Hollow Knight: Silksong – Sea of Sorrow Launch Trailer – Nintendo Switch 2",
+      "score": 80,
+      "comments": 14,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yj6gxp/hollow_knight_silksong_sea_of_sorrow_launch/",
+      "link": "https://www.youtube.com/watch?v=K3OarrlPkSc",
+      "flair": "Nintendo Official",
+      "images": [
+        "https://external-preview.redd.it/CycpZZcoJ2OS_SWMbJYEVxZST5jr1lCDh9jHN11C4SY.jpeg?format=pjpg&auto=webp&s=a604e480ce5b3d24a8a8084250d49386b6819357"
+      ],
+      "date": "2026-12-12T15:34:51.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Preordered a Switch 2 duskbloof and kirby joy cons",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yj660o/preordered_a_switch_2_duskbloof_and_kirby_joy_cons/",
+      "link": "",
+      "flair": "Question",
+      "images": [],
+      "date": "2026-12-12T15:20:58.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Activision has confirmed the Nintendo Switch 2 version of Spyro: A Realm Beyond is a Game Key Card release.",
+      "score": 193,
+      "comments": 213,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yj5n1a/activision_has_confirmed_the_nintendo_switch_2/",
+      "link": "https://x.com/VideoGamesPlus_/status/2131722061743599802",
+      "flair": "News",
+      "images": [
+        "https://pbs.twimg.com/profile_images/2009671874289004545/lvFG0h76_400x400.jpg",
+        "https://pbs.twimg.com/profile_images/2009671874289004545/lvFG0h76_normal.jpg",
+        "https://pbs.twimg.com/media/HZRP-jcWkAAGVqN?format=jpg&name=large",
+        "https://pbs.twimg.com/profile_images/1510250752073154561/_AJNgUdn_normal.jpg",
+        "https://pbs.twimg.com/profile_images/478036405256335360/0oqFG06W_normal.jpeg",
+        "https://pbs.twimg.com/tweet_video_thumb/HZVmGRkWoAAIVPA?format=jpg&name=large",
+        "https://pbs.twimg.com/profile_images/1451070870437330946/9rhMsrOp_normal.jpg"
+      ],
+      "date": "2026-12-12T14:57:02.000Z",
+      "summary": "Activision has confirmed the Nintendo Switch 2 version of Spyro: A Realm Beyond is a Game Key Card release. Post Log in Sign up Post Log in Sign up VGP Video Games Plus on X: \"Activision has confirmed the Nintendo Switch 2 version of Spyro: A Realm Beyond is a Game Key Card release.\" Conversation VGP Video Games Plus @VideoGamesPlus_ Activision has confirmed the Nintendo Switch 2 version of Spyro: A Realm Beyond is a Game Key Card release. VGP Video Games Plus @VideoGamesPlus_ Dec 11 Pre-orders are now live for Spyro : A Realm Beyond for PS5, Xbox, and NSW2 at VGP! 🐲 tinyurl.com/2p9vwh9c - April 2, 2027 - NSW2 cart pending confirmation 📦All orders ship in a box ➕Enjoy Free shipping when you spend $75 / 55 USD View media 12:05 PM · Dec 12, 2026 · 36.1K Views 90 87 362 41 Log in or sign up for X See what’s happening and join the conversation"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Hollow Knight: Silksong - Sea of Sorrow, is available now for all players! In this free content update, journey to Pharloom's long-forgotten sea and plunge into a whole new adventure!",
+      "score": 261,
+      "comments": 22,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yj5hc5/hollow_knight_silksong_sea_of_sorrow_is_available/",
+      "link": "https://www.teamcherry.com.au/blog/sos-release",
+      "flair": "News",
+      "images": [
+        "http://static1.squarespace.com/static/606d4deb4db8c15ea53b3624/t/6b1c104541c7171dadb0dc08/1797001285802/image+%28509%29.png?format=1500w",
+        "https://external-preview.redd.it/Opu-CPjh4RL56cc1HO-_41_IgUnyMC1atxeyraGYjcA.png?auto=webp&s=ac6a47d7055da997f789dfed66c19ab07c1b4a16",
+        "https://images.squarespace-cdn.com/content/v1/606d4deb4db8c15ea53b3624/af1cac65-0389-434e-9af2-c643639076c2/banner2.jpg",
+        "https://images.squarespace-cdn.com/content/v1/606d4deb4db8c15ea53b3624/72107b2c-c4b3-402a-bd38-1cce0a5e212f/image+%28506%29.png",
+        "https://images.squarespace-cdn.com/content/v1/606d4deb4db8c15ea53b3624/6afc6db2-69ce-4568-9963-4d2698dc6c23/image+%28507%29.png",
+        "https://images.squarespace-cdn.com/content/v1/606d4deb4db8c15ea53b3624/9fa704b1-9ade-445b-a1fe-6c0393ec8650/image+%28508%29.png"
+      ],
+      "date": "2026-12-12T14:49:21.000Z",
+      "summary": "Hollow Knight: Silksong - Sea of Sorrow, Available Now!  Adventure across the salt-stricken seas in this free content update for all players! 0 Skip to Content Blog Games Merchandise About Open Menu Close Menu Blog Games Merchandise About Open Menu Close Menu Blog Games Merchandise About Sea of Sorrow is Now Available! Dec 11 Written by Ari Gibson Embark on a High-Seas Adventure! Free for all players! Hollow Knight: Silksong - Sea of Sorrow, is available now for all players! In this free content update, journey to Pharloom's long-forgotten sea and plunge into a whole new adventure! Search for treasure across lonely islands, befriend a cast of salty seabugs, battle a fearsome band of raiders, and discover long-lost secrets above and beneath the scouring sea! A new crest, new tools, new quests, new friends, new foes, and new secrets - all these and more await those brave enough to plunge into the salt-stricken ocean! And, of course, your adventures will once again be accompanied by a beautiful, melancholy score by Christopher Larkin. We've had a great time spending the year building this new adventure for Hornet, and we're hugely excited for you to experience it. The update is available for all players, for free - simply update to the newest version of the game and you're ready to go! The Sea of Sorrow adventure can be begun midway through Act 2 of Hollow Knight: Silksong (though the entrance must be discovered). To players later in the game, access will be signaled by a new wish appearing on Bellhart's wishwall. Thank you all for your continued support, and we hope you enjoy"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Switch games taking time to load",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yj4tjg/switch_games_taking_time_to_load/",
+      "link": "",
+      "flair": "Question",
+      "images": [],
+      "date": "2026-12-12T14:17:29.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Switch left in small puddle for around 30 minutes? how much time does it have left?",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yj49b4/switch_left_in_small_puddle_for_around_30_minutes/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-12T13:49:42.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Is this a good deal for games?",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yj436a/is_this_a_good_deal_for_games/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [
+        "https://i.redd.it/4rsvzpymo37i1.png",
+        "https://cf.preview.redd.it/4rsvzpymo37i1.png?auto=webp&s=ab4c0b49dd227cd542a65e6ed51350d844ad0867"
+      ],
+      "date": "2026-12-12T13:40:38.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Cute game needed plz",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yj3w27/cute_game_needed_plz/",
+      "link": "",
+      "flair": "Game Rec",
+      "images": [],
+      "date": "2026-12-12T13:30:16.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "I love the eyes of my first painting figurine",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yj2ed2/i_love_the_eyes_of_my_first_painting_figurine/",
+      "link": "",
+      "flair": "Fan Art",
+      "images": [],
+      "date": "2026-12-12T12:05:08.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Help with games recommendation",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yj2a8n/help_with_games_recommendation/",
+      "link": "",
+      "flair": "Game Rec",
+      "images": [],
+      "date": "2026-12-12T11:59:05.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Update: My Switch 2's Crazy Sleep Mode Drain is FIXED (4%/hr → 0%)",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yj26m2/update_my_switch_2s_crazy_sleep_mode_drain_is/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-12T11:52:35.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Nintendo and game awards in general (from @genepark on X)",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yj08q6/nintendo_and_game_awards_in_general_from_genepark/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [
+        "https://i.redd.it/l7kdnheon37i1.jpeg"
+      ],
+      "date": "2026-12-12T09:43:50.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Help me pick our first 10 games as a first time Nintendo owner",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yizx89/help_me_pick_our_first_10_games_as_a_first_time/",
+      "link": "",
+      "flair": "Game Rec",
+      "images": [],
+      "date": "2026-12-12T09:22:04.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Do we have them in this group",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yiy75z/do_we_have_them_in_this_group/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-12T07:28:14.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Pokémon Pokopia Two-Part Event: Delibird’s Gift Swap | Trailer",
+      "score": 10,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yix0x5/pokémon_pokopia_twopart_event_delibirds_gift_swap/",
+      "link": "https://youtube.com/watch?v=tFE_x6MWLuE",
+      "flair": "Official",
+      "images": [
+        "https://external-preview.redd.it/D2KebFNGNuzpOmKHiZzPxG448KJCbmZcePr3G7-6bQU.jpeg?format=pjpg&auto=webp&s=3fce94fa3d821e109d2f905fc5a0c5e30cfca88a"
+      ],
+      "date": "2026-12-12T06:14:11.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "For $3000 USD you too can play Switch games on the go!",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yitzjk/for_3000_usd_you_too_can_play_switch_games_on_the/",
+      "link": "",
+      "flair": "Game Tip",
+      "images": [
+        "https://i.redd.it/akgjaihwq17i1.jpeg"
+      ],
+      "date": "2026-12-12T03:18:20.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Stage Tour Launch Update: An Update On Shipping, Reported Game Issues & Patches.",
+      "score": 60,
+      "comments": 17,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yitwey/stage_tour_launch_update_an_update_on_shipping/",
+      "link": "https://stagetour.com/blogs/newsroom/launch-update",
+      "flair": "News",
+      "images": [
+        "http://stagetour.com/cdn/shop/articles/COMMUNITY_-_Blog_Header_-_1920x1920_1x1_COMMUNITY_fb65983d-4c16-4827-8cc7-fa7bab361ab1.jpg?v=1797032845&width=2048",
+        "https://external-preview.redd.it/Jhvxz4EWlw3L0FPvcRQIhtIMMtEHyKD10ZL-6sBV3Lc.jpeg?auto=webp&s=70a7ef22fb524a9b77911d7fa5087ae2d88f44e1",
+        "https://stagetour.com/cdn/shop/articles/COMMUNITY_-_Blog_Header_-_1920x1920_1x1_COMMUNITY_fb65983d-4c16-4827-8cc7-fa7bab361ab1.jpg?v=1797032845&width=1920",
+        "https://stagetour.com/cdn/shop/articles/COMMUNITY_-_Blog_Header_-_1920x1920_1x1_COMMUNITY.jpg?v=1796864205&width=1920",
+        "https://stagetour.com/cdn/shop/articles/COMMUNITY_-_Blog_Header_-_1920x1920_1x1_-SHIPPING.jpg?v=1796836331&width=1920"
+      ],
+      "date": "2026-12-12T03:13:37.000Z",
+      "summary": "Get the latest Stage Tour launch update on shipping delays, reported game issues, and more. {let n=v(Lt,t);if(!n){let r={__proto__:null,details:e,plan:void 0,done:!1};n=r,X(Lt,t,r),_e(d,()=>{let{plan:s}=r;r.done=!0,r.plan=void 0,Te(Lt,t),s?.()},0)}let o=K(t);for(let r=0;r {if(e&&rt(t))return;let n=ce(t),o=Mt(t);if(!o||n===\"auxclick\"&&o.button!==1)return;n===\"click\"&&Le(t,o);let r=No(t);!r||!L(H(r.href,st(m)))||Ie(t,n,Mo(r.node,n,o))},Q=(t,e,n,o)=>(e?T(e,n):null)??T(t,o),De=(t,e)=>P(Q(t,e,\"formmethod\",\"method\")??\"\"),Lo=(t,e,n)=>nt(Q(t,e,\"formtarget\",\"target\")??Ne(),n),Ae=(t,e)=>{let n=Q(t,e,\"formaction\",\"action\");return n?H(n,st(m)):H(Vn(m))},At=(t,e)=>{let n=De(t,e);if(n===\"post\"||n===\"dialog\")return;let o=Ae(t,e);return o&&(o.protocol===\"https:\"||o.protocol===\"http:\")?o:void 0},Pe=(t,e)=>{if((e&&(N(e)===\"button\"?ae:pe)(e))===t)try{return new ne(t,e)}catch{}return new ne(t)},Pt=t=>{let e=\"\",n=0;for(let o=0;o {try{return Pt(An(t))}catch{return\"\"}},Ao=(t,e,n)=>{let o;try{o=Pe(t,e)}catch{return}try{let r=new C(n.href),s=new xn;return oe(o,(l,u)=>{Dn(s,Pt(u),typeof l==\"string\"?Pt(l):Do(l))}),On(r,`?${Ln(s)}`),H(wt(r))??n}catch{return n}},Po=(t,e)=>{let n=[],o=!0;try{oe(Pe(t,e),(r,s)=>{typeof r!=\"string\"&&!$&&(o=!1),at(n,[s,r])})}catch{return}return o?n:void 0},Fo=(t,e)=>{let n;if(typeof e!=\"string\"){n=G(m,\"input\");let o=new $;In(kn(o),e),I(n,\"type\",\"file\"),Mn(n,Cn(o))}else e!==\"UTF-8\"&&P(t)===\"_charset_\"?(n=G(m,\"textarea\"),io(n,e)):(n=G(m,\"input\"),I(n,\"type\",\"hidden\"),I(n,\"value\",e));return I(n,\"name\",t),n},Ft=null,vo=(t,e)=>{let n=G(m,\"form\");for(let o=0;o {if(!(!t||N("
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Gaming controllers for small hands",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yisopl/gaming_controllers_for_small_hands/",
+      "link": "",
+      "flair": "Question",
+      "images": [],
+      "date": "2026-12-12T02:07:21.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Gaming controllers for small hands",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yiso4l/gaming_controllers_for_small_hands/",
+      "link": "",
+      "flair": "Question",
+      "images": [],
+      "date": "2026-12-12T02:06:28.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Who actually buys this?",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yis1d6/who_actually_buys_this/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [
+        "https://i.redd.it/05mykgsv717i1.jpeg"
+      ],
+      "date": "2026-12-12T01:31:48.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "What are the best titles to import from japan for switch 2 exclusives?",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yirgqc/what_are_the_best_titles_to_import_from_japan_for/",
+      "link": "",
+      "flair": "Game Rec",
+      "images": [],
+      "date": "2026-12-12T01:01:38.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Which Version Switch",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yipeak/which_version_switch/",
+      "link": "",
+      "flair": "Question",
+      "images": [],
+      "date": "2026-12-11T23:21:57.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "How does Resident Evil 2 Remake look and run in handheld mode on Switch 2?",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yionu9/how_does_resident_evil_2_remake_look_and_run_in/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-11T22:47:06.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Nintendo Switch Error message",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yiomkd/nintendo_switch_error_message/",
+      "link": "",
+      "flair": "Removed - Rule 3",
+      "images": [
+        "https://i.redd.it/b2y0rnjtd07i1.jpeg"
+      ],
+      "date": "2026-12-11T22:45:22.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Resident Evil Veronica – Wishlist Trailer – Nintendo Switch 2",
+      "score": 55,
+      "comments": 6,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yiomcr/resident_evil_veronica_wishlist_trailer_nintendo/",
+      "link": "https://www.youtube.com/watch?v=Z_BqCzSgX6U",
+      "flair": "Nintendo Official",
+      "images": [
+        "https://external-preview.redd.it/c2WYwkXab8HB75iHvW-d_YoE_gBIITVmuGQW3YPSc6s.jpeg?format=pjpg&auto=webp&s=56282697be979a07266e73c68b18d42a22f52ebe"
+      ],
+      "date": "2026-12-11T22:45:05.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Do I need to buy extra joycons",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yio5dg/do_i_need_to_buy_extra_joycons/",
+      "link": "",
+      "flair": "Question",
+      "images": [],
+      "date": "2026-12-11T22:22:41.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Karate Survivor is the best 3 dollars I’ve ever spent in my life, and one of the best if not top rouge-like game I’ve ever played !",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yinf75/karate_survivor_is_the_best_3_dollars_ive_ever/",
+      "link": "https://youtu.be/y6SYbUV53cs?is=OqXGIeQsMOBYU1kC",
+      "flair": "Removed - Wrong Link",
+      "images": [],
+      "date": "2026-12-11T21:49:57.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Longshot is awesome, and it even has ray tracing now! 🔥",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yimrrt/longshot_is_awesome_and_it_even_has_ray_tracing/",
+      "link": "https://youtu.be/Yn5Y0NQrmiw?si=PUjUDVKWRJZU_8Hq",
+      "flair": "Removed - Wrong Link",
+      "images": [],
+      "date": "2026-12-11T21:20:39.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Anyone ever bought switch joycons from gamestop and they worked perfectly",
+      "score": 2,
+      "comments": 2,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yimlzm/anyone_ever_bought_switch_joycons_from_gamestop/",
+      "link": "",
+      "flair": "Question",
+      "images": [],
+      "date": "2026-12-11T21:13:40.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Anyone ever bought switch joycons from gamestop and they worked perfectly",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yimli3/anyone_ever_bought_switch_joycons_from_gamestop/",
+      "link": "",
+      "flair": "Question",
+      "images": [
+        "https://i.redd.it/xj00ie6qxz6i1.jpeg"
+      ],
+      "date": "2026-12-11T21:13:02.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Can we stop using the term 'fan service' when referring to sexually explicit content?",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yil6vt/can_we_stop_using_the_term_fan_service_when/",
+      "link": "",
+      "flair": "PSA",
+      "images": [],
+      "date": "2026-12-11T20:12:38.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Stage Tour Review - A Rockin' Return To Form",
+      "score": 89,
+      "comments": 39,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yiimle/stage_tour_review_a_rockin_return_to_form/",
+      "link": "https://screenrant.com/stage-tour-review-ps5/",
+      "flair": "News",
+      "images": [
+        "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/stage-tour-cinematic-shot.png?w=1600&h=900&fit=crop",
+        "https://external-preview.redd.it/etPEn75R6YdD06tW5jBiMHE5uEdcWgwDwk7T-Ke54UE.jpeg?auto=webp&s=6d1e20bc4995c9b38c5f10105ff73c5ccd7cd955",
+        "https://static0.srcdn.com/wordpress/wp-content/uploads/sharedimages/2026/12/stage-tour-tag-page-cover-art.jpg?fit=crop&w=145&h=218&dpr=2",
+        "https://static0.srcdn.com/wordpress/wp-content/uploads/sharedimages/2024/07/pc-1.png?q=49&fit=crop&w=50&h=50&dpr=2",
+        "https://static0.srcdn.com/wordpress/wp-content/uploads/sharedimages/2024/07/xbox-1.png?q=49&fit=crop&w=50&h=50&dpr=2",
+        "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/stage-tour-cinematic-shot.png?&fit=crop&w=1600&h=900",
+        "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/stage-tour-coop-gameplay.png?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/stage-tour-build-a-band-screenshot.png?q=49&fit=crop&w=825&dpr=2"
+      ],
+      "date": "2026-12-11T18:25:39.000Z",
+      "summary": "Stage Tour is a nice return to rockin&#039; rhythm games. Add on Google Sign in Sign in now Close TV Submenu TV News TV Features TV Reviews Network TV Movies Submenu Movie News Movie Features Movie Reviews Gaming Submenu GTA 6 Gaming News Gaming Guides Gaming Reviews Comics Books Interviews Sign in Newsletter Add on Google Array Copyright &copy; 2026 screenrant.com --> Menu Like Follow Followed Listen Thread More Action Winter Movie Preview Winter TV Preview Exclusives Best on Streaming SR Database Network TV Schedule Add on Google Sign in Sign in now Winter Movie Preview Winter TV Preview Exclusives Best on Streaming SR Database Network TV Schedule Close First Released December 10, 2026 Systems Leave a Review 10 stars 9 stars 8 stars 7 stars 6 stars 5 stars 4 stars 3 stars 2 stars 1 star Overview 9.0 Score 0 Top Critic Avg. 0 Critics Rec Like Follow Followed Listen Thread Link copied to clipboard By&nbsp; Austin King Published Dec 8, 2026, 12:01 PM EST Stage Tour revives the rhythm gameplay of Guitar Hero and Rock Band for a new generation with 90+ tracks and some interesting new modes. Get ScreenRant stories in your feed and support independent journalism. Add to Favorites Stage Tour is a great revival of rocking rhythm games, but the tracklist may spark debate among would-be rock stars. See Pros & Cons Table of Contents Table of Contents Stage Tour's Modes Provide Nice Challenges Stage Tour's Tracklist Is A Bit Hit Or Miss A Rockin' Return To The Stage Like Like follow Follow followed Followed Listen Thread Here is a fact-based s"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "What're you playing this weekend? 12/11",
+      "score": 62,
+      "comments": 154,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yiidgh/whatre_you_playing_this_weekend_1211/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-11T18:15:23.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "That damn Item got me raging",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yihuc1/that_damn_item_got_me_raging/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [
+        "https://i.redd.it/jobu3499yy6i1.jpeg"
+      ],
+      "date": "2026-12-11T17:54:15.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Switch 2 Zelda + Zelda pro controller available in store",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yihcto/switch_2_zelda_zelda_pro_controller_available_in/",
+      "link": "",
+      "flair": "News",
+      "images": [],
+      "date": "2026-12-11T17:34:24.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Switch 2 Sleep Mode Battery Drain",
+      "score": 2,
+      "comments": 2,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yihanx/switch_2_sleep_mode_battery_drain/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-11T17:31:58.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "[ Removed by moderator ]",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yidosk/removed_by_moderator/",
+      "link": "",
+      "flair": "News",
+      "images": [],
+      "date": "2026-12-11T15:04:52.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Sad to say my switch lite was stolen",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yida2t/sad_to_say_my_switch_lite_was_stolen/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-11T14:47:49.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Human Fall Flat - Nintendo Switch 2 Edition – Free Update Trailer",
+      "score": 26,
+      "comments": 10,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yid25v/human_fall_flat_nintendo_switch_2_edition_free/",
+      "link": "https://www.youtube.com/watch?v=zzhkM-s7Iuk",
+      "flair": "Nintendo Official",
+      "images": [
+        "https://external-preview.redd.it/rdx2Z--EpeE5WJ5RYCF0nl90ifA8zDAb41JhjFCHeGs.jpeg?format=pjpg&auto=webp&s=94df6905e0d49fdbcf5c0b3d446a0cf2766d24c3"
+      ],
+      "date": "2026-12-11T14:38:10.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Tomb Raider: Legacy of Atlantis – Story Trailer – Nintendo Switch 2",
+      "score": 71,
+      "comments": 16,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yid0mn/tomb_raider_legacy_of_atlantis_story_trailer/",
+      "link": "https://www.youtube.com/watch?v=HTFkfCmkmlI",
+      "flair": "Nintendo Official",
+      "images": [
+        "https://external-preview.redd.it/idqCPsq3Yu5ECv3pOdgIjmXwMBPNRsRgEbc-zfpvMFA.jpeg?format=pjpg&auto=webp&s=de06186616887de4516f956872f9900f6ee48758"
+      ],
+      "date": "2026-12-11T14:36:18.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Does anyone know if the song that plays on the Nintendo switch online background is on Nintendo music ?",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yicu5i/does_anyone_know_if_the_song_that_plays_on_the/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [
+        "https://i.redd.it/yql19gsjxx6i1.jpeg"
+      ],
+      "date": "2026-12-11T14:28:28.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Pokemon Legends Z-A worth it for $40?",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yic7b1/pokemon_legends_za_worth_it_for_40/",
+      "link": "",
+      "flair": "Game Rec",
+      "images": [],
+      "date": "2026-12-11T14:01:20.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Asking for the best STEALTH games on the Switch 2, please",
+      "score": 6,
+      "comments": 41,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yia94e/asking_for_the_best_stealth_games_on_the_switch_2/",
+      "link": "",
+      "flair": "Game Rec",
+      "images": [],
+      "date": "2026-12-11T12:24:16.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Vale la pena está oferta?",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yia3e5/vale_la_pena_está_oferta/",
+      "link": "",
+      "flair": "Sale",
+      "images": [
+        "https://i.redd.it/qqchu00n9x6i1.jpeg",
+        "https://preview.redd.it/qqchu00n9x6i1.jpeg?auto=webp&s=00c34275067910a303f9b31f607d897b08b8eb32"
+      ],
+      "date": "2026-12-11T12:15:24.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "The Duskbloods packaged version cover art",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yi7grr/the_duskbloods_packaged_version_cover_art/",
+      "link": "",
+      "flair": "Image",
+      "images": [
+        "https://i.redd.it/3ra3cktcgw6i1.png"
+      ],
+      "date": "2026-12-11T09:30:45.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "[The Duskbloods] The Nintendo Switch 2 game, The Duskbloods, is published by FromSoftware in Japan, and by Nintendo in all other regions. Thank you for your continued support.",
+      "score": 92,
+      "comments": 17,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yi7ew0/the_duskbloods_the_nintendo_switch_2_game_the/",
+      "link": "https://x.com/TheDuskbloods/status/2131252779712962830?sort_replies=likes",
+      "flair": "News",
+      "images": [
+        "https://pbs.twimg.com/profile_images/1907432723817574400/hyCLOtB7_400x400.png",
+        "https://pbs.twimg.com/profile_images/1907432723817574400/hyCLOtB7_normal.png",
+        "https://pbs.twimg.com/profile_images/1763634853130743808/0bRt3zyR_normal.jpg",
+        "https://pbs.twimg.com/profile_images/2035416689324576769/FWFLN7cC_normal.jpg",
+        "https://pbs.twimg.com/profile_images/2040959173718892544/GngCjd1W_normal.jpg"
+      ],
+      "date": "2026-12-11T09:27:08.000Z",
+      "summary": "The Nintendo Switch 2 game, The Duskbloods, is published by FromSoftware in Japan, and by Nintendo in all other regions.\nThank you for your continued support. Post Log in Sign up Post Log in Sign up The Duskbloods on X: \"The Nintendo Switch 2 game, The Duskbloods, is published by FromSoftware in Japan, and by Nintendo in all other regions. Thank you for your continued support.\" Conversation Log in or sign up for X See what’s happening and join the conversation"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Games to play on switch 2?",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yi6jr7/games_to_play_on_switch_2/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-11T08:27:12.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Digital Cartridges and How DLC is Handled",
+      "score": 1,
+      "comments": 1,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yi6cjq/digital_cartridges_and_how_dlc_is_handled/",
+      "link": "",
+      "flair": "Discussion",
+      "images": [],
+      "date": "2026-12-11T08:13:53.000Z"
+    },
+    {
+      "kind": "reddit",
+      "source": "r/NintendoSwitch",
+      "title": "Collector's Edition website working!!!",
+      "score": 1,
+      "comments": 0,
+      "thread": "https://www.reddit.com/r/NintendoSwitch/comments/1yi5njg/collectors_edition_website_working/",
+      "link": "",
+      "flair": "Sale",
+      "images": [
+        "https://external-preview.redd.it/7NSieMve-rL_04gcb0VCq5Slu7jhoF5No5XPw64a73U.jpeg?auto=webp&s=d0146a4f2094b72a80b7deac9d2a9cca2279655e"
+      ],
+      "date": "2026-12-11T07:27:50.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "IGN",
+      "title": "IGN Community Awards 2026",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.ign.com/articles/ign-community-awards-2026",
+      "flair": "",
+      "images": [
+        "https://assets-prd.ignimgs.com/2026/12/12/ign-awards-26-communityawards-blogroll-1797065321427.jpg"
+      ],
+      "date": "2026-12-12T16:00:00.000Z",
+      "summary": ""
+    },
+    {
+      "kind": "site",
+      "source": "IGN",
+      "title": "GTA 6 Is Nothing Like GTA 5 – and I Love It for That",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.ign.com/articles/gta-6-is-nothing-like-gta-5-and-i-love-it-for-that",
+      "flair": "",
+      "images": [
+        "https://assets-prd.ignimgs.com/2026/12/12/gta6-is-nothing-like-gta5-blogroll-1797067632553.jpg"
+      ],
+      "date": "2026-12-12T14:30:00.000Z",
+      "summary": ""
+    },
+    {
+      "kind": "site",
+      "source": "IGN",
+      "title": "Professor Layton and the New World of Steam Review So Far",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.ign.com/articles/professor-layton-and-the-new-world-of-steam-review",
+      "flair": "",
+      "images": [
+        "https://assets-prd.ignimgs.com/2026/12/12/layton-br-1797036824394.jpg"
+      ],
+      "date": "2026-12-12T01:01:26.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "IGN",
+      "title": "Lady Gaga Films Her Witcher 4 Debut in Perfectly Creepy Behind-the-Scenes Video",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.ign.com/articles/lady-gaga-films-her-witcher-4-debut-in-perfectly-creepy-behind-the-scenes-video",
+      "flair": "",
+      "images": [
+        "https://assets-prd.ignimgs.com/2026/12/11/lady-gaga-in-the-witcher-4-1797030995147.png"
+      ],
+      "date": "2026-12-11T23:20:29.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "IGN",
+      "title": "Path of Exile 2 Review So Far",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.ign.com/articles/path-of-exile-2-review",
+      "flair": "",
+      "images": [
+        "https://assets-prd.ignimgs.com/2026/12/11/path-of-exile-2-review-blogroll-1797023942382.jpg"
+      ],
+      "date": "2026-12-11T21:37:07.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "IGN",
+      "title": "This Awesome Duskbloods-Themed Switch 2 Is Now Available to Preorder",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.ign.com/articles/this-awesome-duskbloods-themed-switch-2-is-now-available-to-preorder",
+      "flair": "",
+      "images": [
+        "https://assets-prd.ignimgs.com/2026/12/11/switch-2-duskbloods-limited-edition-preorder-1797021326563.jpeg"
+      ],
+      "date": "2026-12-11T20:57:41.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "IGN",
+      "title": "Spyro: A Realm Beyond - Here’s What Comes in Each Edition",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.ign.com/articles/spyro-a-realm-beyond-where-to-buy",
+      "flair": "",
+      "images": [
+        "https://assets-prd.ignimgs.com/2026/12/11/untitled-design-1797016934400.png"
+      ],
+      "date": "2026-12-11T19:50:55.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "IGN",
+      "title": "Until Dawn 2 Is Coming to PS5 in January – Here’s Where You Can Preorder It",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.ign.com/articles/until-dawn-2-ps5-where-to-buy",
+      "flair": "",
+      "images": [
+        "https://assets-prd.ignimgs.com/2026/12/11/until-dawn-2-preorder-1797000587509.jpg"
+      ],
+      "date": "2026-12-11T18:45:39.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "IGN",
+      "title": "Injustice 3 Trailer: Every Hero and Villain in the DC Game",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.ign.com/articles/injustice-3-trailer-every-hero-and-villain-in-the-dc-game",
+      "flair": "",
+      "images": [
+        "https://assets-prd.ignimgs.com/2026/12/11/mixcollage-11-dec-2026-12-18-pm-1123-1797009797161.jpg"
+      ],
+      "date": "2026-12-11T18:41:53.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "IGN",
+      "title": "Path of Exile 2 Servers Aren't Even Up Yet, but It Already Has Over 200,000 Concurrent Players",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.ign.com/articles/path-of-exile-2-servers-arent-even-up-yet-but-it-already-has-over-200000-concurrent-players",
+      "flair": "",
+      "images": [
+        "https://assets-prd.ignimgs.com/2026/11/06/paththumb-1794004255776.png"
+      ],
+      "date": "2026-12-11T18:32:10.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "IGN",
+      "title": "CD Projekt Red On Why “Larger Than Life” Lady Gaga is a Perfect Fit for The Witcher 4",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.ign.com/articles/cd-projekt-red-on-why-larger-than-life-lady-gaga-is-a-perfect-fit-for-the-witcher-4",
+      "flair": "",
+      "images": [
+        "https://assets-prd.ignimgs.com/2026/12/11/the-witcher-4-official-story-trailer-the-game-awards-2026-3-27-screenshot-1797001608181.png"
+      ],
+      "date": "2026-12-11T17:11:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "IGN",
+      "title": "The Lord of the Rings: Legolas Details Reveal What Kind of Game Crystal Dynamics Is Making",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.ign.com/articles/the-lord-of-the-rings-legolas-details-reveal-what-kind-of-game-crystal-dynamics-is-making",
+      "flair": "",
+      "images": [
+        "https://assets-prd.ignimgs.com/2026/12/11/the-lord-of-the-rings-legolas-1797008526358.png"
+      ],
+      "date": "2026-12-11T17:05:33.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "PC Gamer",
+      "title": "How to use the Knight Sword in Path of Exile 2",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.pcgamer.com/games/rpg/path-of-exile-2-knight-sword-quest-item/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/VNtkwFeeujdraZRqNkbqkm-1600-80.png",
+        "https://cdn.mos.cms.futurecdn.net/VNtkwFeeujdraZRqNkbqkm-1920-80.png"
+      ],
+      "date": "2026-12-12T18:23:00.000Z",
+      "summary": "It yearns to be returned to its rightful master."
+    },
+    {
+      "kind": "site",
+      "source": "PC Gamer",
+      "title": "CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game'",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.pcgamer.com/games/rpg/cd-projekt-red-adds-modders-to-cyberpunk-2077-credits-who-contributed-to-foundations-tooling-or-documentation-of-modding-our-game/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/E8bY4gZmrGBt6YyBv7f8wc-1992-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/E8bY4gZmrGBt6YyBv7f8wc-1920-80.jpg"
+      ],
+      "date": "2026-12-12T18:06:18.000Z",
+      "summary": "A classy gesture."
+    },
+    {
+      "kind": "site",
+      "source": "PC Gamer",
+      "title": "Grand Theft Auto: Vice City review (2003)",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-vice-city-review-2003/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/MpG4sq4nhSBfgJKr5qJzrT-1920-80.jpg"
+      ],
+      "date": "2026-12-12T18:00:00.000Z",
+      "summary": "Viva anarchy - it"
+    },
+    {
+      "kind": "site",
+      "source": "PC Gamer",
+      "title": "House House pulls Untitled Goose Game from Xbox store, donates revenue to BDS movement",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.pcgamer.com/gaming-industry/house-house-pulls-untitled-goose-game-from-xbox-store-donates-revenue-to-bds-movement/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/xKT9SfKYH4LgBeupNcFLfW-1920-80.png"
+      ],
+      "date": "2026-12-12T17:17:19.000Z",
+      "summary": "This comes after House House dev Jake Strasser spoke in support of BDS at The Game Awards."
+    },
+    {
+      "kind": "site",
+      "source": "PC Gamer",
+      "title": "Where to find Boatbug in Silksong",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.pcgamer.com/games/action/silksong-boatbug-location/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/KD9QgUc6VZrkLAu6oFXmcG-1877-80.png",
+        "https://cdn.mos.cms.futurecdn.net/KD9QgUc6VZrkLAu6oFXmcG-1920-80.png"
+      ],
+      "date": "2026-12-12T17:00:55.000Z",
+      "summary": "Track down your wayward gondolier."
+    },
+    {
+      "kind": "site",
+      "source": "PC Gamer",
+      "title": "How much customisation is too much customisation in MMOs?",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.pcgamer.com/games/mmo/how-much-customisation-is-too-much-customisation-in-mmos/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/WRpnUaQdKSjNgFdsCJYzP8-1920-80.png"
+      ],
+      "date": "2026-12-12T17:00:00.000Z",
+      "summary": "What"
+    },
+    {
+      "kind": "site",
+      "source": "PC Gamer",
+      "title": "How to complete Reelers' Rite in Silksong",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.pcgamer.com/games/action/silksong-reelers-rite-reelbug-locations/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/w3cG7nCsQSiec2hmqdjmK5-1931-80.png",
+        "https://cdn.mos.cms.futurecdn.net/w3cG7nCsQSiec2hmqdjmK5-1920-80.png"
+      ],
+      "date": "2026-12-12T16:25:20.000Z",
+      "summary": "Catch 12 reelbugs for Saltservant Scratch."
+    },
+    {
+      "kind": "site",
+      "source": "PC Gamer",
+      "title": "How to fish in Silksong",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.pcgamer.com/games/action/silksong-how-to-fish/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/j6uzQZo4tdQJoJ5jihSG24-1751-80.png",
+        "https://cdn.mos.cms.futurecdn.net/j6uzQZo4tdQJoJ5jihSG24-1920-80.png"
+      ],
+      "date": "2026-12-12T16:25:12.000Z",
+      "summary": "Catch reelbugs on Pharloom"
+    },
+    {
+      "kind": "site",
+      "source": "PC Gamer",
+      "title": "Resident Evil Fragments is the lore drop I've been craving from Capcom—here's what I think we'll see in the anthology series",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.pcgamer.com/games/resident-evil/resident-evil-fragments-is-the-lore-drop-ive-been-craving-from-capcom-heres-what-i-think-well-see-in-the-anthology-series/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/va6UY9AGPYQD7qnRfZFYuK-1920-80.png"
+      ],
+      "date": "2026-12-12T16:00:00.000Z",
+      "summary": "Good news evil residents, we"
+    },
+    {
+      "kind": "site",
+      "source": "PC Gamer",
+      "title": "Undead Labs studio head says that surviving the summer after Xbox's departure 'was like catching falling knives every day'",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.pcgamer.com/games/survival-crafting/undead-labs-studio-head-says-that-surviving-the-summer-after-xboxs-departure-was-like-catching-falling-knives-every-day/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/QRtkHyqE2jDm6nwbNrUkbV-1613-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/QRtkHyqE2jDm6nwbNrUkbV-1920-80.jpg"
+      ],
+      "date": "2026-12-12T15:41:46.000Z",
+      "summary": "\"I had mentally prepared for the situation that we found ourselves in.\""
+    },
+    {
+      "kind": "site",
+      "source": "PC Gamer",
+      "title": "Mandrake is the only rural life sim in which the rivers will loudly object to overfishing: 'It rather resents the whole affair'",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.pcgamer.com/games/life-sim/mandrake-is-the-only-rural-life-sim-in-which-the-rivers-will-loudly-object-to-overfishing-it-rather-resents-the-whole-affair/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/6xBQjAyU3r29bvq6QETiLD-2204-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/6xBQjAyU3r29bvq6QETiLD-1920-80.jpg"
+      ],
+      "date": "2026-12-12T15:00:00.000Z",
+      "summary": "Britain’s best roguelike writers are taking on Stardew Valley."
+    },
+    {
+      "kind": "site",
+      "source": "PC Gamer",
+      "title": "One of the BioShock remake's 'starting points' was to ask Ken Levine 'What do you wish you could have done better in the original game?'",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/8pNgFy5D7EwxPoGj2YTirY-1920-80.jpg"
+      ],
+      "date": "2026-12-12T13:43:24.000Z",
+      "summary": "\"Having that information from Ken has really allowed us to be able to move forward.\""
+    },
+    {
+      "kind": "site",
+      "source": "Eurogamer",
+      "title": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/cyberpunk-2077-v.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+        "https://assetsio.gnwcdn.com/cyberpunk-2077-v.jpg?width=690&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/cyberpunk-2077-v.jpg?width=570&quality=85&format=jpg&dpr=3&auto=webp",
+        "https://assetsio.gnwcdn.com/1533038852.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://i.ytimg.com/vi/mRmIINaUnmg/hqdefault.jpg",
+        "https://assetsio.gnwcdn.com/coaih8.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/HZOiLsBbUAAbhAB.jpeg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/ciri-the-witcher-4.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-12T18:59:20.000Z",
+      "summary": "Cyberpunk 2077 patch 2.51 adds 18 modders to the credits. Paweł Sasko says the update honours the people behind its modding tools and documentation. Go Support us Sign in / Create account Latest PC PlayStation Xbox Nintendo News Reviews Features Guides Tech Latest News Sign in for free to manage your site experience. Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it &#34;misleading&#34; Xbox employees' confidence in leadership is falling, according to leaked internal survey 007 First Light tops 5 million sales With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: &#34;Free Palestine&#34; The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was &#34;sad&#34;, but creates a &#34;void&#34; for their game Exodus to fill After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio If you click on a link and make a purchase we may receive a small commission. Read our editorial policy . Home News Cyberpunk 2077 Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits"
+    },
+    {
+      "kind": "site",
+      "source": "Eurogamer",
+      "title": "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/crimson-desert-dlc-header-lightened.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+        "https://assetsio.gnwcdn.com/crimson-desert-dlc-header-lightened.jpg?width=690&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/crimson-desert-dlc-header-lightened.jpg?width=570&quality=85&format=jpg&dpr=3&auto=webp",
+        "https://assetsio.gnwcdn.com/1533038852.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://i.ytimg.com/vi/YhiP43Vag9w/hqdefault.jpg",
+        "https://assetsio.gnwcdn.com/cocyjx.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/Screenshot-2026-11-17-at-18.56.07.png?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/crimson-deser-kliff.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-12T18:20:20.000Z",
+      "summary": "Crimson Desert patch 2.07.00 raises the Honorary Greymane cap to 100, adds wedding guests, speeds up castle building, and fixes console crashes. Go Support us Sign in / Create account Latest PC PlayStation Xbox Nintendo News Reviews Features Guides Tech Latest News Sign in for free to manage your site experience. Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it &#34;misleading&#34; Xbox employees' confidence in leadership is falling, according to leaked internal survey 007 First Light tops 5 million sales With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: &#34;Free Palestine&#34; The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was &#34;sad&#34;, but creates a &#34;void&#34; for their game Exodus to fill After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio Injustice 3 is real and it's coming April 2027 If you click on a link and make a purchase we may receive a small commission. Read our editorial policy . Home News Crimson Desert Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding wi"
+    },
+    {
+      "kind": "site",
+      "source": "Eurogamer",
+      "title": "Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\"",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/Screenshot-2026-12-12-at-12.22.53.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+        "https://assetsio.gnwcdn.com/Screenshot-2026-12-12-at-12.22.53.png?width=690&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/Screenshot-2026-12-12-at-12.22.53.png?width=570&quality=85&format=jpg&dpr=3&auto=webp",
+        "https://assetsio.gnwcdn.com/1533038852.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/codvcy.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/Screenshot-2026-11-17-at-18.56.07.png?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/mei-overwatch-loot-box-cs-go.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/evil_lootbox.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-12T12:35:50.000Z",
+      "summary": "A video from Ali-A claiming his creator code would unlock Fortnite's Infinite Token has been pulled after Epic called it misleading. There's no sign it exists. Go Support us Sign in / Create account Latest PC PlayStation Xbox Nintendo News Reviews Features Guides Tech Latest News Sign in for free to manage your site experience. Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it &#34;misleading&#34; Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests Xbox employees' confidence in leadership is falling, according to leaked internal survey 007 First Light tops 5 million sales With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: &#34;Free Palestine&#34; The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was &#34;sad&#34;, but creates a &#34;void&#34; for their game Exodus to fill After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio Injustice 3 is real and it's coming April 2027 If you click on a link and make a purchase we may receive a small commission. Read our editorial policy . Home News Fortnite Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Tok"
+    },
+    {
+      "kind": "site",
+      "source": "Eurogamer",
+      "title": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/xbox-logo_OJRhRlL.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+        "https://assetsio.gnwcdn.com/xbox-logo_OJRhRlL.png?width=690&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/1533038852.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-12T11:44:40.000Z",
+      "summary": "Xbox staff are feeling less like they belong and have less faith in leadership, according to the results of a leaked internal Microsoft survey. Go Support us Sign in / Create account Latest PC PlayStation Xbox Nintendo News Reviews Features Guides Tech Latest News Sign in for free to manage your site experience. Xbox employees' confidence in leadership is falling, according to leaked internal survey Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it &#34;misleading&#34; 007 First Light tops 5 million sales With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: &#34;Free Palestine&#34; The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was &#34;sad&#34;, but creates a &#34;void&#34; for their game Exodus to fill After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio Injustice 3 is real and it's coming April 2027 If you click on a link and make a purchase we may receive a small commission. Read our editorial policy . Home News Xbox employees' confidence in leadership is falling, according to leaked internal survey &#34;Belonging at X"
+    },
+    {
+      "kind": "site",
+      "source": "Eurogamer",
+      "title": "007 First Light tops 5 million sales",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/Screenshot-2026-12-12-at-10.45.28.png?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-12T11:04:10.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Eurogamer",
+      "title": "What we've been playing - \"If there's not a big update coming to them after launch, that'll be a real bummer\"",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/blood-ravens-lore.png?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-12T08:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Eurogamer",
+      "title": "With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/TGA-GTA.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-11T15:09:20.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Eurogamer",
+      "title": "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: \"Free Palestine\"",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/A-sunset-in-Big-Walk.png?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-11T10:26:50.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Eurogamer",
+      "title": "The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/The-Duskbloods-%E2%80%93-Nintendo-Direct-_-Nintendo-Switch-2-1-58-screenshot.png?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-11T09:39:20.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Eurogamer",
+      "title": "Vote now to have your say in Eurogamer readers' top 50 games of 2026",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.eurogamer.net/vote-now-eurogamer-readers-top-50-games-of-2026",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/Eurogamer_header.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-11T09:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Eurogamer",
+      "title": "Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but creates a \"void\" for their game Exodus to fill",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/exodus-bioware-mass-effect.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-11T09:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Eurogamer",
+      "title": "After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/Simpsons-hit-and-run-remake.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-11T08:34:40.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GameSpot",
+      "title": "Zombie Games Are So Back",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamespot.com/articles/zombie-games-2027/",
+      "flair": "",
+      "images": [
+        "https://www.gamespot.com/wp-content/uploads/2026/12/ss_1c475ca2365d8feb85c8fafe30c22589e94cfbea.1920x1080.jpg?w=300"
+      ],
+      "date": "2026-12-12T00:24:52.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GameSpot",
+      "title": "BioShock Movie Is Not A Cash Grab, Boss Says",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamespot.com/articles/bioshock-movie-is-not-a-cash-grab-boss-says/",
+      "flair": "",
+      "images": [
+        "https://www.gamespot.com/wp-content/uploads/2026/12/bioshockmovie.png?w=300"
+      ],
+      "date": "2026-12-11T19:12:41.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GameSpot",
+      "title": "The BioShock Memento Mori Trailer Was Supposed To Confuse You, Dev Says",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamespot.com/articles/the-bioshock-memento-mori-trailer-was-supposed-to-confuse-you-dev-says/",
+      "flair": "",
+      "images": [
+        "https://www.gamespot.com/wp-content/uploads/2026/12/mementomori-Large.jpeg?w=300"
+      ],
+      "date": "2026-12-11T18:25:36.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GameSpot",
+      "title": "God Bless The Ring, Tifa Is Bringing Ehrgeiz Back In Street Fighter 6",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamespot.com/articles/god-bless-the-ring-tifa-is-bringing-ehrgeiz-back-in-street-fighter-6/",
+      "flair": "",
+      "images": [
+        "https://www.gamespot.com/wp-content/uploads/2026/12/Tifa-SF6.jpg?w=300"
+      ],
+      "date": "2026-12-11T18:09:24.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GameSpot",
+      "title": "The Best Mobile Games Of 2026 For iOS And Android",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamespot.com/articles/the-best-mobile-games-of-2026-for-ios-and-android/",
+      "flair": "",
+      "images": [
+        "https://www.gamespot.com/wp-content/uploads/2026/12/GS-Best-Mobiles-Games-2026.jpg?w=300"
+      ],
+      "date": "2026-12-11T17:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GameSpot",
+      "title": "Don&#8217;t Expect Future Remedy Games To Follow Control Resonant&#8217;s New Direction",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamespot.com/articles/dont-expect-future-remedy-games-to-follow-control-resonants-new-direction/",
+      "flair": "",
+      "images": [
+        "https://www.gamespot.com/wp-content/uploads/2026/09/Control-Resonant-1.jpg?w=300"
+      ],
+      "date": "2026-12-11T16:43:51.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GameSpot",
+      "title": "The Duskbloods Is Getting A Switch 2 Console, And It Looks Incredible",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamespot.com/articles/the-duskbloods-is-getting-switch-2-console-and-it-looks-incredible/",
+      "flair": "",
+      "images": [
+        "https://www.gamespot.com/wp-content/uploads/2026/12/SwitchDuskBloods.png?w=300"
+      ],
+      "date": "2026-12-11T16:21:07.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GameSpot",
+      "title": "Kingdom Hearts 4 Teased Final Fantasy&#8217;s Return Before Vincent Rose From The Dead",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamespot.com/articles/kingdom-hearts-4-teased-final-fantasys-return-before-vincent-rose-from-the-dead/",
+      "flair": "",
+      "images": [
+        "https://www.gamespot.com/wp-content/uploads/2026/12/KH4_TGA_4K_3.jpg?w=300"
+      ],
+      "date": "2026-12-11T16:11:19.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GameSpot",
+      "title": "Why The Witcher 4 Has Lady Gaga In A Major Role",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamespot.com/articles/why-the-witcher-4-has-lady-gaga-in-a-major-role/",
+      "flair": "",
+      "images": [
+        "https://www.gamespot.com/wp-content/uploads/2026/12/witchergaga.png?w=300"
+      ],
+      "date": "2026-12-11T15:18:54.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GameSpot",
+      "title": "Capcom Got 13 Nominations At The Game Awards And Somehow Won Absolutely Nothing",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamespot.com/articles/capcom-got-13-nominations-at-the-game-awards-and-somehow-won-absolutely-nothing/",
+      "flair": "",
+      "images": [
+        "https://www.gamespot.com/wp-content/uploads/2026/12/Requiem-Leon.jpg?w=300"
+      ],
+      "date": "2026-12-11T14:55:35.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GameSpot",
+      "title": "GTA 6 Is Now The Biggest Winner In TGA History, But With A Big Asterisk",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamespot.com/articles/gta-6-is-now-the-biggest-winner-in-tga-history-but-with-a-big-asterisk/",
+      "flair": "",
+      "images": [
+        "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_Duval_17_ad0113.jpg?w=300"
+      ],
+      "date": "2026-12-11T14:13:12.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GameSpot",
+      "title": "You Can Now Look Like You&#8217;re Living In Cyberpunk 2077, For $599",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamespot.com/articles/you-can-now-look-like-youre-living-in-cyberpunk-2077-for-599/",
+      "flair": "",
+      "images": [
+        "https://www.gamespot.com/wp-content/uploads/2026/12/02_VITURE_LumaCyberUltra_Hero_16x9_NoLogo.jpg?w=300"
+      ],
+      "date": "2026-12-11T14:11:22.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Polygon",
+      "title": "Mortal Kombat’s Johnny Cage Was Inspired by an ’80s Action Movie You Can Watch for Free",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.polygon.com/bloodsport-jean-claude-van-damme-80s-action-movie-free-streaming/",
+      "flair": "",
+      "images": [
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/jean-claude-van-damme-bloodsport.jpg?w=1600&h=900&fit=crop",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/jean-claude-van-damme-bloodsport.jpg",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/jean-claude-van-damme-bloodsport.jpg?&fit=crop&w=1600&h=900",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24940302/Bloodsport_1988.jpg?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/jean-claude-van-damme-jump-kick-bloodsport.jpg?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23647353/image__6_.png?q=70&fit=crop&w=825&dpr=1",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/bolo-yeung-bloodsport.jpg?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/dominic-torretto-fast-and-furious.jpg?q=49&fit=crop&w=120&h=80&dpr=2"
+      ],
+      "date": "2026-12-12T19:00:17.000Z",
+      "summary": "Stream Jean-Claude Van Damme&#039;s breakout role for free on YouTube Zelda GTA 6 Guides Pokémon GOTY WATCH Like Follow Followed Thread More Action Add on Google Newsletter Sign in Sign in Now Close What To Play What to Watch Gaming Submenu News Reviews Previews Features Entertainment Submenu News Reviews Features Pick a genre Submenu Anime Horror Sci-Fi Fantasy Guides Submenu Subnautica 2 Forza Horizon 6 Pokémon Go All Guides Videos Sign in Newsletter Get Polygon.com stories in your feed and support independent journalism. Add to Favorites Array Copyright &copy; 2026 www.polygon.com --> Close Like Follow Followed Thread Link copied to clipboard By&nbsp; Terry Terrones Published Dec 12, 2026, 2:00 PM EST Terry Terrones is an entertainment writer for Polygon. His work has appeared in The Hollywood Reporter, Parade Magazine, Paste Magazine, Entertainment Weekly, The A.V. Club, The Wrap, TV Insider, and other national outlets. He is a member of the Television Critics Association, the Critics Choice Association, and the National Association of Hispanic Journalists. Movies From its influence on Mortal Kombat to its dubious true-story origins, Bloodsport remains a wildly entertaining martial arts classic Jean Claude Van Damme doing the splits in the Hong Kong harbor in&nbsp; Bloodsport&nbsp; (1988) Image: Cannon / Courtesy Everett Collection Get Polygon.com stories in your feed and support independent journalism. Add to Favorites Bloodsport Sign in to your Polygon.com account Like Like follow Follow followed Followed Thread Here is a fact-based summa"
+    },
+    {
+      "kind": "site",
+      "source": "Polygon",
+      "title": "6 Upcoming Steam Games To Wishlist From Game Awards Season Reveals",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.polygon.com/wishlister-dec-12/",
+      "flair": "",
+      "images": [
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/signet-city.jpg?w=1600&h=900&fit=crop",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/signet-city.jpg",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/signet-city.jpg?&fit=crop&w=1600&h=900",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/steam-crop-portrait-4x5.jpg",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/signet-city-key-art.jpg?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/breathless-key-art.jpg?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/apomo-district-key-art.jpg?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/rollergirl-key-art.jpg?q=49&fit=crop&w=825&dpr=2"
+      ],
+      "date": "2026-12-12T18:44:58.000Z",
+      "summary": "It&#039;s that time of year Zelda GTA 6 Guides Pokémon GOTY WATCH Like Follow Followed Thread More Action Add on Google Newsletter Sign in Sign in Now Close What To Play What to Watch Gaming Submenu News Reviews Previews Features Entertainment Submenu News Reviews Features Pick a genre Submenu Anime Horror Sci-Fi Fantasy Guides Submenu Subnautica 2 Forza Horizon 6 Pokémon Go All Guides Videos Sign in Newsletter Get Polygon.com stories in your feed and support independent journalism. Add to Favorites Array Copyright &copy; 2026 www.polygon.com --> Close Like Follow Followed Thread Link copied to clipboard By&nbsp; Giovanni Colantonio Published Dec 12, 2026, 1:44 PM EST Wishlister The smaller shows had plenty of unmissable reveals too Image: Jump Over the Age/Fellow Traveler Get Polygon.com stories in your feed and support independent journalism. Add to Favorites Sign in to your Polygon.com account Like Like follow Follow followed Followed Thread Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap There’s something ironic about the end of a year in the video game world. While new game releases generally slow down in December, showcases announcing new games ramp way up. This week, shows like The Game Awards and Day of the Devs gave us plenty of new games to look forward to in 2027. We’ll be sorting through those shows over the next few weeks and recommending some games worth wishlisting from them, but before that,"
+    },
+    {
+      "kind": "site",
+      "source": "Polygon",
+      "title": "Nintendo Always Gets Snubbed at the Game Awards",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.polygon.com/switchboard-game-awards-zelda-ocarina-of-time-art-direction/",
+      "flair": "",
+      "images": [
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda_2-1.jpg?w=1200&h=675&fit=crop",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda_2-1.jpg",
+        "https://static0.polygonimages.com/wordpress%2Fwp-content%2Fuploads%2F2024%2F08%2FOli-Welsh-Green-Purple-1.jpg?fit=crop&w=90&h=90",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda_2-1.jpg?&fit=crop&w=1200&h=675",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ns2_thelegendofzeldaocarinaoftime_scrn_10.png?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2026/09/the-legend-of-zelda-ocarina-of-time-remake-tag-page-cover-art-1.jpg?q=50&fit=crop&w=32&h=32&dpr=1.5",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/first-look_-poke-mon-winds-and-poke-mon-waves-_-announcement-trailer-0-55-screenshot-1.jpg?q=49&fit=crop&w=120&h=80&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/7517355/clank_1.jpg?q=49&fit=crop&w=120&h=80&dpr=2"
+      ],
+      "date": "2026-12-12T18:00:17.000Z",
+      "summary": "But Zelda&#039;s one win made an emphatic point Zelda GTA 6 Guides Pokémon GOTY WATCH Like Follow Followed 1 1 More Action Add on Google Newsletter Sign in Sign in Now Close What To Play What to Watch Gaming Submenu News Reviews Previews Features Entertainment Submenu News Reviews Features Pick a genre Submenu Anime Horror Sci-Fi Fantasy Guides Submenu Subnautica 2 Forza Horizon 6 Pokémon Go All Guides Videos Sign in Newsletter Get Polygon.com stories in your feed and support independent journalism. Add to Favorites Array Copyright &copy; 2026 www.polygon.com --> Close Like Follow Followed Thread 1 Link copied to clipboard By&nbsp; Oli Welsh Published Dec 12, 2026, 1:00 PM EST Oli Welsh has been covering the business and culture of video games for two decades. He started out writing for Edge and other publications (specializing in MMOs and Blizzard, as cover for his World of Warcraft playtime) before joining Eurogamer, where he worked for 14 years as reviews editor, deputy editor, and editor-in-chief; Eurogamer won many Games Media Awards during his tenure. At Polygon, he writes about film and TV as well as games, and provides news, analysis, and criticism on the entertainment we love and the industries that make it, all from his home in London. He loves role-playing, racing, puzzles, tactics, exploration, storytelling, Nintendo, mysteries, spies, fantasy, reality, cars, and classic cinema. He wanted to be a movie critic when he grew up, and now he’s definitely grown up, and occasionally is one. He considers this a win. Sw"
+    },
+    {
+      "kind": "site",
+      "source": "Polygon",
+      "title": "Resident Evil's Most Iconic Zombie Is Getting an Official Origin Story in 2027",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.polygon.com/resident-evil-fragments-turning-around-zombie-origin-capcom-2027/",
+      "flair": "",
+      "images": [
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/resident-evil-taz-screenshot.jpeg?w=1600&h=900&fit=crop",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/resident-evil-taz-screenshot.jpeg",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/resident-evil-taz-screenshot.jpeg?&fit=crop&w=1600&h=900",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fragments_ep0_screenshot-1.jpeg?q=49&fit=crop&w=480&h=400&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fragments_ep0_screenshot-2.jpeg?q=49&fit=crop&w=300&h=273&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fragments_ep0_screenshot-4.jpeg?q=49&fit=crop&w=146&h=120&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fragments_ep0_screenshot-3.jpeg?q=49&fit=crop&w=146&h=120&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fragments_ep0_screenshot-1.jpeg?q=49&fit=contain&w=1920&h=1080&dpr=2"
+      ],
+      "date": "2026-12-12T17:31:18.000Z",
+      "summary": "30 years later, we&#039;re finally learning the backstory for the \"Turning Around Zombie\" Zelda GTA 6 Guides Pokémon GOTY WATCH Like Follow Followed 1 1 More Action Add on Google Newsletter Sign in Sign in Now Close What To Play What to Watch Gaming Submenu News Reviews Previews Features Entertainment Submenu News Reviews Features Pick a genre Submenu Anime Horror Sci-Fi Fantasy Guides Submenu Subnautica 2 Forza Horizon 6 Pokémon Go All Guides Videos Sign in Newsletter Get Polygon.com stories in your feed and support independent journalism. Add to Favorites Array Copyright &copy; 2026 www.polygon.com --> Close Like Follow Followed Thread 1 Link copied to clipboard By&nbsp; Michael McWhertor Published Dec 12, 2026, 12:31 PM EST Michael McWhertor is a New York-based journalist and editor with more than 20 years of experience covering games, industry events, technology, movies, and TV. News Capcom&#039;s new Resident Evil: Fragments project is a collection of cool stories Image: Capcom Get Polygon.com stories in your feed and support independent journalism. Add to Favorites Resident Evil Sign in to your Polygon.com account Like Like follow Follow followed Followed Thread 1 Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap Resident Evil 's legions of undead, barring a handful of memorable bosses, are mostly forgettable shambling hordes. The survival-horror franchise's rank-and-file infected serve one main purpose: They're ammo-draining cannon fodder. But one zombie in parti"
+    },
+    {
+      "kind": "site",
+      "source": "Polygon",
+      "title": "Avengers: Doomsday’s Cast List Is Still Missing These 11 Marvel Characters",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.polygon.com/avengers-doomsday-cast-missing-characters/",
+      "flair": "",
+      "images": [
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-11-at-10-05-35-am.jpg?w=1200&h=675&fit=crop",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-11-at-10-05-35-am.jpg",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-11-at-10-05-35-am.jpg?&fit=crop&w=1200&h=675",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23035604/ARV8030_101_MP_V001_WR_20210913.87124_R.jpg?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24069362/iron_man_2.jpg?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/11630851/0tv02qc.png?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/nick-fury-the-marvels.jpg?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25274505/dr_strange_clea.jpg?q=49&fit=crop&w=825&dpr=2"
+      ],
+      "date": "2026-12-12T17:00:17.000Z",
+      "summary": "Seriously, why is Mystique the only female member of the X-Men? Zelda GTA 6 Guides Pokémon GOTY WATCH Like Follow Followed Thread More Action Add on Google Newsletter Sign in Sign in Now Close What To Play What to Watch Gaming Submenu News Reviews Previews Features Entertainment Submenu News Reviews Features Pick a genre Submenu Anime Horror Sci-Fi Fantasy Guides Submenu Subnautica 2 Forza Horizon 6 Pokémon Go All Guides Videos Sign in Newsletter Get Polygon.com stories in your feed and support independent journalism. Add to Favorites Array Copyright &copy; 2026 www.polygon.com --> Close Like Follow Followed Thread Link copied to clipboard By&nbsp; Brian VanHooker Published Dec 12, 2026, 12:00 PM EST Polygon Lists Seriously, why is Mystique the only female member of the X-Men? Image: 20th Century Studios / Disney Get Polygon.com stories in your feed and support independent journalism. Add to Favorites Sign in to your Polygon.com account Like Like follow Follow followed Followed Thread Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap Doomsday will soon be upon us. In less than a week, Marvel Studios is releasing Avengers: Doomsday , which features the team-up of the Avengers , the X-Men , and the Fantastic Four to take down Dr. Doom (Robert Downey Jr.). Of course, the cast is massive, with dozens of characters confirmed to appear. That said, there are some unannounced characters that really feel like they should be in this movie given their his"
+    },
+    {
+      "kind": "site",
+      "source": "Polygon",
+      "title": "Wolverine’s Ending Was Filmed Multiple Ways, Leaving Narrative Room for a Sequel",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.polygon.com/marvels-wolverine-playstation-ending-sequel-potential-liam-mcintyre/",
+      "flair": "",
+      "images": [
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/wolvtop.JPG?w=1600&h=900&fit=crop",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/wolvtop.JPG",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/wolvtop.JPG?&fit=crop&w=1600&h=900",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/marvel-s-wolverine-attack-1080p.jpg?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/steam-crop-portrait-4x5.jpg",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/14276811/persona_4_golden.0.1489530209.jpg?q=50&fit=crop&w=120&h=80&dpr=1.5",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/6879269/Tick_101_02797.0.jpg?q=49&fit=crop&w=120&h=80&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/start-of-production-image.jpg?q=49&fit=crop&w=120&h=80&dpr=2"
+      ],
+      "date": "2026-12-12T16:31:17.000Z",
+      "summary": "Logan’s actor believes the character still has a lot of things to figure out Zelda GTA 6 Guides Pokémon GOTY WATCH Like Follow Followed 1 1 More Action Add on Google Newsletter Sign in Sign in Now Close What To Play What to Watch Gaming Submenu News Reviews Previews Features Entertainment Submenu News Reviews Features Pick a genre Submenu Anime Horror Sci-Fi Fantasy Guides Submenu Subnautica 2 Forza Horizon 6 Pokémon Go All Guides Videos Sign in Newsletter Get Polygon.com stories in your feed and support independent journalism. Add to Favorites Array Copyright &copy; 2026 www.polygon.com --> Close Like Follow Followed Thread 1 Link copied to clipboard By&nbsp; Willa Rowe Published Dec 12, 2026, 11:31 AM EST Willa Rowe is a contributing writer at Polygon, covering games and entertainment. She is a New York-based journalist and critic whose work has been featured in Kotaku, Digital Trends, the A.V. Club, GamesRadar+, and more. She also co-hosts the Girl Mode podcast. Exclusive Logan’s actor believes the character still has a lot of things to figure out Image: Insomniac Games Get Polygon.com stories in your feed and support independent journalism. Add to Favorites Marvel's Wolverine Sign in to your Polygon.com account Like Like follow Follow followed Followed Thread 1 Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap There is a moment at the very end of Marvel's Wolverine where the game's titular hero shares one last tender farewell with Jean Grey before choos"
+    },
+    {
+      "kind": "site",
+      "source": "Polygon",
+      "title": "Naughty Dog Veteran on GTA 6: ‘They’re Skating to Where We’ve Been for a Very Long Time’",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.polygon.com/crossfire-gta-6-interview-taylor-kurosaki/",
+      "flair": "",
+      "images": [
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta61.JPG?w=1600&h=900&fit=crop",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta61.JPG",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta61.JPG?&fit=crop&w=1600&h=900",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/crossfire-layla-and-cross.png?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/crossfire-sneaking.png?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/steam-crop-portrait-4x5.jpg",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/heroshot_edited.jpg?q=49&fit=crop&w=220&h=124&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/10/destiny-2-vespers-host-dungeon-guide-walkthrough.jpg?q=49&fit=crop&w=120&h=80&dpr=2"
+      ],
+      "date": "2026-12-12T16:00:17.000Z",
+      "summary": "That&#039;s No Moon co-founder Taylor Kurosaki sees a link between Crossfire and GTA Zelda GTA 6 Guides Pokémon GOTY WATCH Like Follow Followed 1 1 More Action Add on Google Newsletter Sign in Sign in Now Close What To Play What to Watch Gaming Submenu News Reviews Previews Features Entertainment Submenu News Reviews Features Pick a genre Submenu Anime Horror Sci-Fi Fantasy Guides Submenu Subnautica 2 Forza Horizon 6 Pokémon Go All Guides Videos Sign in Newsletter Get Polygon.com stories in your feed and support independent journalism. Add to Favorites Array Copyright &copy; 2026 www.polygon.com --> Close Like Follow Followed Thread 1 Link copied to clipboard By&nbsp; Giovanni Colantonio Published Dec 12, 2026, 11:00 AM EST Giovanni Colantonio is a video game journalist who has covered the industry for two decades. He was formerly a senior editor at Digital Trends and has contributed to publications like Inverse, Fanbyte, and Hard Drive. His specialty is criticism, as he’s focused on a modern approach to video game reviews that’s focused on the nuances of how interactivity communicates to players. He is currently a member of the New York Video Game Critics Circle. Interview That&#039;s No Moon co-founder Taylor Kurosaki sees a link between Crossfire and GTA Image: Rockstar Games Get Polygon.com stories in your feed and support independent journalism. Add to Favorites Crossfire Sign in to your Polygon.com account Like Like follow Follow followed Followed Thread 1 Here is a fact-based summary of the story contents: Try something different: Show me the facts Exp"
+    },
+    {
+      "kind": "site",
+      "source": "Polygon",
+      "title": "Fortnite Officially Reveals Winterfest 2026 with 2-Minute Trailer",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.polygon.com/fortnite-winterfest-2026-reveal-trailer/",
+      "flair": "",
+      "images": [
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fortnite-winterfest-art-2026.jpg?w=1600&h=900&fit=crop",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fortnite-winterfest-art-2026.jpg",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fortnite-winterfest-art-2026.jpg?&fit=crop&w=1600&h=900",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-10-at-9-04-30-pm.jpg?q=49&fit=crop&w=220&h=124&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2025/09/fortnite-tag-page-cover-art.jpg?q=50&fit=crop&w=32&h=32&dpr=1.5",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jlee_261127_1001_pogo_decspotlight.jpg?q=49&fit=crop&w=120&h=80&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/god-of-war-faye-kratos.jpg?q=49&fit=crop&w=120&h=80&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/magik-web-shooters_fn.jpg?q=49&fit=crop&w=120&h=80&dpr=2"
+      ],
+      "date": "2026-12-12T15:41:52.000Z",
+      "summary": "Get ready for three weeks of freebies! Zelda GTA 6 Guides Pokémon GOTY WATCH Like Follow Followed Thread More Action Add on Google Newsletter Sign in Sign in Now Close What To Play What to Watch Gaming Submenu News Reviews Previews Features Entertainment Submenu News Reviews Features Pick a genre Submenu Anime Horror Sci-Fi Fantasy Guides Submenu Subnautica 2 Forza Horizon 6 Pokémon Go All Guides Videos Sign in Newsletter Get Polygon.com stories in your feed and support independent journalism. Add to Favorites Array Copyright &copy; 2026 www.polygon.com --> Close Like Follow Followed Thread Link copied to clipboard By&nbsp; Ashely Claudino Published Dec 12, 2026, 10:41 AM EST Ashely currently works as a news writer for Polygon. After getting her Translation degree, she was hired as a guide and news writer for GameRant and TheGamer. She enjoyed working as an author for these sites for six years, and in 2026, she started at Polygon, where she is able to continue to do what she loves: writing about video games. News Get ready for three weeks of freebies! Image: Epic Games Get Polygon.com stories in your feed and support independent journalism. Add to Favorites Fortnite Sign in to your Polygon.com account Summary Generate a summary of this story Like Like follow Follow followed Followed Thread Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap Fortnite hosts several events throughout the year, letting fans celebrate their fa"
+    },
+    {
+      "kind": "site",
+      "source": "Polygon",
+      "title": "Fortnite Officially Reveals Big Plans for the Future",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.polygon.com/fortnite-future-plans-wonk-style-ui-overhaul-2027/",
+      "flair": "",
+      "images": [
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/one-piece-luffy-and-zoro.jpg?w=1600&h=900&fit=crop",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/one-piece-luffy-and-zoro.jpg",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/one-piece-luffy-and-zoro.jpg?&fit=crop&w=1600&h=900",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/homer-and-john-wick-fortnite.jpg?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-10-at-9-04-30-pm.jpg?q=49&fit=crop&w=220&h=124&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2025/09/fortnite-tag-page-cover-art.jpg?q=50&fit=crop&w=32&h=32&dpr=1.5",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/heartopia_guide_codes_header.jpg?q=49&fit=crop&w=120&h=80&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/new-history_classic_nexus_001.png?q=49&fit=crop&w=120&h=80&dpr=2"
+      ],
+      "date": "2026-12-12T15:37:40.000Z",
+      "summary": "More wonk is coming Zelda GTA 6 Guides Pokémon GOTY WATCH Like Follow Followed Thread More Action Add on Google Newsletter Sign in Sign in Now Close What To Play What to Watch Gaming Submenu News Reviews Previews Features Entertainment Submenu News Reviews Features Pick a genre Submenu Anime Horror Sci-Fi Fantasy Guides Submenu Subnautica 2 Forza Horizon 6 Pokémon Go All Guides Videos Sign in Newsletter Get Polygon.com stories in your feed and support independent journalism. Add to Favorites Array Copyright &copy; 2026 www.polygon.com --> Close Like Follow Followed Thread Link copied to clipboard By&nbsp; Ashely Claudino Published Dec 12, 2026, 10:37 AM EST Ashely currently works as a news writer for Polygon. After getting her Translation degree, she was hired as a guide and news writer for GameRant and TheGamer. She enjoyed working as an author for these sites for six years, and in 2026, she started at Polygon, where she is able to continue to do what she loves: writing about video games. News More wonk is coming Image: Epic Games Get Polygon.com stories in your feed and support independent journalism. Add to Favorites Fortnite Sign in to your Polygon.com account Like Like follow Follow followed Followed Thread Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap Despite the changes each chapter and season, Fortnite has followed the same formula for years. Now, with Fortnite Infinite, the game is headed"
+    },
+    {
+      "kind": "site",
+      "source": "Polygon",
+      "title": "High Stakes 'Pokémon' Card Burglary Sounds Straight Out Of 'GTA 6'",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.polygon.com/pokemon-tcg-anaheim-car-chase-burglary-aerial-video-upc-30th/",
+      "flair": "",
+      "images": [
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/12881931/Veevee_Volley.png?w=1600&h=900&fit=crop",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/12881931/Veevee_Volley.png",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/12881931/Veevee_Volley.png?&fit=crop&w=1600&h=900",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24368511/pokemon_detective_pikachu_magnifying_glass.jpg?q=49&fit=crop&w=220&h=124&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/unnamed-3.jpg?q=49&fit=crop&w=120&h=80&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jlee_261127_1001_pogo_decraids.jpg?q=49&fit=crop&w=120&h=80&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/19253208/teamrocketadmins.jpg?q=49&fit=crop&w=120&h=80&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-standout-vehicles-watson-bay-bobcat-key-header.jpg?q=49&fit=crop&w=292&h=384&dpr=2"
+      ],
+      "date": "2026-12-12T15:31:17.000Z",
+      "summary": "An alleged Pokémon TCG incident involving two masked men saw Anaheim police pulling out helicopters and more Zelda GTA 6 Guides Pokémon GOTY WATCH Like Follow Followed Thread More Action Add on Google Newsletter Sign in Sign in Now Close What To Play What to Watch Gaming Submenu News Reviews Previews Features Entertainment Submenu News Reviews Features Pick a genre Submenu Anime Horror Sci-Fi Fantasy Guides Submenu Subnautica 2 Forza Horizon 6 Pokémon Go All Guides Videos Sign in Newsletter Get Polygon.com stories in your feed and support independent journalism. Add to Favorites Array Copyright &copy; 2026 www.polygon.com --> Close Like Follow Followed Thread Link copied to clipboard By&nbsp; Patricia Hernandez Published Dec 12, 2026, 10:31 AM EST Patricia is the former editor-in-chief of Kotaku , where she spent a decade writing and editing. Prior to that, she served as the Culture Editor at Polygon , and as a reporter at The Verge . Hernandez specializes in Pokémon TCG, Nintendo, and offbeat internet culture stories. News An alleged Pokémon incident involving two masked men saw Anaheim police pulling out all the stops The Pokémon Company/Nintendo Get Polygon.com stories in your feed and support independent journalism. Add to Favorites Sign in to your Polygon.com account Like Like follow Follow followed Followed Thread Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap Pokémon card thefts are on the rise, but they typically involve smashed windows and on-foot getaways. Sometimes "
+    },
+    {
+      "kind": "site",
+      "source": "VGC",
+      "title": "Fanatical&#8217;s Winter Sale has started, including big discounts on the entire Ace Attorney series",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-has-started-including-big-discounts-on-the-entire-ace-attorney-series/",
+      "flair": "",
+      "images": [
+        "https://www.videogameschronicle.com/files/2026/12/Winter-Sale-2026-1920x1080-1.jpg"
+      ],
+      "date": "2026-12-11T15:26:08.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "VGC",
+      "title": "Podcast: Was that the best Game Awards yet?",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.videogameschronicle.com/blog/podcast/podcast-was-that-the-best-game-awards-yet/",
+      "flair": "",
+      "images": [
+        "https://www.videogameschronicle.com/files/2026/12/Pod-YT-200.jpg"
+      ],
+      "date": "2026-12-11T14:09:30.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "VGC",
+      "title": "The Duskbloods is getting a limited edition Nintendo Switch 2 console, Collector&#8217;s Edition and amiibo",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.videogameschronicle.com/news/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo/",
+      "flair": "",
+      "images": [
+        "https://www.videogameschronicle.com/files/2026/12/NS2_TheDuskbloods_LimitedEditionSystem_01.jpg"
+      ],
+      "date": "2026-12-11T11:53:42.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "VGC",
+      "title": "Here&#8217;s everything announced at The Game Awards 2026",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026/",
+      "flair": "",
+      "images": [
+        "https://www.videogameschronicle.com/files/2026/11/56601a04-2026_tga_keyart_16x9-copy-scaled-1.webp"
+      ],
+      "date": "2026-12-11T04:34:51.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "VGC",
+      "title": "Clair Obscur: Expedition 33 tour finale will be the &#8216;largest ever video game concert&#8217;",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.videogameschronicle.com/news/clair-obscur-expedition-33-tour-finale-will-be-the-largest-ever-video-game-concert/",
+      "flair": "",
+      "images": [
+        "https://www.videogameschronicle.com/files/2026/09/clair-obscur-concert.jpg"
+      ],
+      "date": "2026-12-11T04:33:57.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "VGC",
+      "title": "Activision confirms The Simpsons: Hit &#038; Run remake developer and shares before-and-after screenshots",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.videogameschronicle.com/news/activision-confirms-the-simpsons-hit-run-remake-developer-and-shares-before-and-after-screenshots/",
+      "flair": "",
+      "images": [
+        "https://www.videogameschronicle.com/files/2026/12/simps-side.jpg"
+      ],
+      "date": "2026-12-11T04:32:17.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "VGC",
+      "title": "A new Phoenix Wright game is in development, Capcom has confirmed",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.videogameschronicle.com/news/a-new-phoenix-wright-game-is-in-development-capcom-has-confirmed/",
+      "flair": "",
+      "images": [
+        "https://www.videogameschronicle.com/files/2026/12/phoenix-wright.jpg"
+      ],
+      "date": "2026-12-11T04:15:17.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "VGC",
+      "title": "The Game Awards 2026: Complete list of winners as GTA 6 wins Game of the Year and 7 more awards",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/",
+      "flair": "",
+      "images": [
+        "https://www.videogameschronicle.com/files/2026/12/grand-theft-auto-6-game-of-the-year.jpg"
+      ],
+      "date": "2026-12-11T04:11:14.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "VGC",
+      "title": "Star Wars Knights of the Old Republic Remake trailer confirms Xbox and Switch 2 versions as well as PS5",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.videogameschronicle.com/news/star-wars-knights-of-the-old-republic-remake-trailer-confirms-2027-release-xbox-game-pass-on-day-one/",
+      "flair": "",
+      "images": [
+        "https://www.videogameschronicle.com/files/2026/12/star-wars-kotor.jpg"
+      ],
+      "date": "2026-12-11T04:02:53.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "VGC",
+      "title": "Injustice 3 has been officially confirmed, with an April 2027 release date",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.videogameschronicle.com/news/injustice-3-has-been-officially-confirmed-with-an-april-2027-release-date/",
+      "flair": "",
+      "images": [
+        "https://www.videogameschronicle.com/files/2026/12/injustice-3.jpg"
+      ],
+      "date": "2026-12-11T03:53:53.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Rock Paper Shotgun",
+      "title": "All hope is not lost for Wild Arms successor Armed Fantasia despite its apparent cancellation, as its devs share their intent to get it made",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.rockpapershotgun.com/all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia-despite-its-apparent-cancellation-as-its-devs-share-their-intent-to-get-it-made",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/armed-fantasia_7RU1wFs.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+        "https://assetsio.gnwcdn.com/armed-fantasia_7RU1wFs.jpg?width=690&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/armed-fantasia_7RU1wFs.jpg?width=690&quality=85&format=jpg&dpr=3&auto=webp",
+        "https://assetsio.gnwcdn.com/me-(1).jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/co2wi4.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://www.rockpapershotgun.com/static/3b30181c9e9cee635732032cc8ea4530/vendor/img/smart-slot-signup.png"
+      ],
+      "date": "2026-12-12T19:09:40.000Z",
+      "summary": "&#34;We continue to believe in this title and have confidence it will be a great game.&#34; Latest News Reviews Hardware Features Videos Guides Bestest Bests Free games Discord Deals Podcasts RSS Supporters Go Get our newsletter Support us Sign in / Create account If you click on a link and make a purchase we may receive a small commission. Read our editorial policy . Home News All hope is not lost for Wild Arms successor Armed Fantasia despite its apparent cancellation, as its devs share their intent to get it made Rearmed Image credit: Wild Bunch Productions News by Oisin Kuhnke Contributor Published on Dec. 12, 2026, 7:09 p.m. Follow Armed Fantasia Back in September, publisher 505 Games announced that they had decided to cancel Armed Fantasia , a spiritual successor to PS2 classic Wild Arms from former producer on the original games Akifumi Kaneko. It was an unsurprising disappointment to many, given that the game's Kickstarter, which doubled up as a crowdfunding campaign for a Shadow Hearts successor called Penny Blood , raised over &pound;2 million. But it doesn't seem like the game is as dead as the dodo just yet, as its devs have released a statement offering a small dash of hope. \"First and foremost, we sincerely apologize for the long silence and lack of updates,\" the statement opens . \"Many of you may have already seen the news, but 505 Games who had initially planned to publish the Armed Fantasia made the decision to cancel it. We sincerely apologize that this information became public before we were able to communicate it directly to you&hellip; While th"
+    },
+    {
+      "kind": "site",
+      "source": "Rock Paper Shotgun",
+      "title": "\"It's an opportunity\": Exodus devs Archetype are sad about the death of BioWare, but they are hoping they can hold a candle to the Mass Effect studio",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.rockpapershotgun.com/its-an-opportunity-exodus-devs-archetype-are-sad-about-the-death-of-bioware-but-they-are-hoping-they-can-hold-a-candle-to-the-mass-effect-studio",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/exodus-jun.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+        "https://assetsio.gnwcdn.com/exodus-jun.png?width=690&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/exodus-jun.png?width=690&quality=85&format=jpg&dpr=3&auto=webp",
+        "https://assetsio.gnwcdn.com/me-(1).jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/coaott.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://www.rockpapershotgun.com/static/3b30181c9e9cee635732032cc8ea4530/vendor/img/smart-slot-signup.png",
+        "https://assetsio.gnwcdn.com/Exodus-Redeemer.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/exodus-character-creator-curated-options-not-sliders-01.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-12T18:00:30.000Z",
+      "summary": "&#34;We're sad as gamers that BioWare isn't going to be making games any more.&#34; Latest News Reviews Hardware Features Videos Guides Bestest Bests Free games Discord Deals Podcasts RSS Supporters Go Get our newsletter Support us Sign in / Create account If you click on a link and make a purchase we may receive a small commission. Read our editorial policy . Home News Exodus (2027) &#34;It's an opportunity&#34;: Exodus devs Archetype are sad about the death of BioWare, but they are hoping they can hold a candle to the Mass Effect studio &#34;We're sad as gamers that BioWare isn't going to be making games any more&#34; Image credit: Wizards of the Coast / Rock Paper Shotgun News by Oisin Kuhnke Contributor Published on Dec. 12, 2026, 6 p.m. 1 comment Follow Exodus (2027) I've not been totally convinced by what I've seen of Exodus so far, and have some nitpicky reservations over certain language choices , but I do feel for the position the devs are in. After all, it's an obvious spiritual successor to Mass Effect from former BioWare staffers, and, well, we all know the fate of that series and studio by now. Or, well, I would be feeling for them if they didn't sound so self-assured in their game. Speaking to Eurogamer , Archetype co-founder Chad Robertson said, \"You asked if we feel more pressure. I don't know that we do personally, but I'd characterise it more as it's an opportunity. [We're not] trying to take advantage of the demise of a long, storied, and stellar developer like BioWare. But we love these kinds of games; there's one less titan in the indust"
+    },
+    {
+      "kind": "site",
+      "source": "Rock Paper Shotgun",
+      "title": "As Symbiosis breathes a bit more life back into Marathon, Bungie detail new PvP modes and how that big March update will let you individualise your shell more",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.rockpapershotgun.com/as-symbiosis-breathes-a-bit-more-life-back-into-marathon-bungie-detail-new-pvp-modes-and-how-that-big-march-update-will-let-you-individualise-your-shell-more",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/marathon-march.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+        "https://assetsio.gnwcdn.com/marathon-march.jpg?width=690&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/marathon-march.jpg?width=690&quality=85&format=jpg&dpr=3&auto=webp",
+        "https://assetsio.gnwcdn.com/me-(1).jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/co5u0y.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/codwbh.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://www.rockpapershotgun.com/static/3b30181c9e9cee635732032cc8ea4530/vendor/img/smart-slot-signup.png"
+      ],
+      "date": "2026-12-12T17:11:00.000Z",
+      "summary": "Of course, the lingering question of whether that will save the whole thing remains. Latest News Reviews Hardware Features Videos Guides Bestest Bests Free games Discord Deals Podcasts RSS Supporters Go Get our newsletter Support us Sign in / Create account If you click on a link and make a purchase we may receive a small commission. Read our editorial policy . Home News As Symbiosis breathes a bit more life back into Marathon, Bungie detail new PvP modes and how that big March update will let you individualise your shell more It's not a race Image credit: Bungie News by Oisin Kuhnke Contributor Published on Dec. 12, 2026, 5:11 p.m. 2 comments Follow Marathon With Marathon's latest not quite season Symbiosis underway, and seemingly doing relatively well for itself, Bungie are back with another blog talking even more about the future of the game. Obviously they want everyone to believe that they're committed to working on this game for the foreseeable future, but they've provided a nice outline of what to expect in terms of unique skill trees for shells and what's next for the beta of the shooter's Team Deathmatch and PvP modes. First point of order is the Team Deathmatch mode. Bungie have already made it so that all maps are enabled for the mode until December 14th, and from next week the map rotation timer will be reduced from 90 minutes to 45 minutes. A free for all PvP mode is also now in the works, due to launch mid-Symbiosis, where you'll face off against five other runners in a race to hit 25 kills first. A variant of Team Deathmatch is coming at the en"
+    },
+    {
+      "kind": "site",
+      "source": "Rock Paper Shotgun",
+      "title": "Subnautica 2 is a tour of familiar waters, but it's got depth and mystery to spare",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.rockpapershotgun.com/subnautica-2-is-a-tour-of-familiar-waters-but-its-got-depth-and-mystery-to-spare",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/Subnautica-2-Advent-Calendar-2026.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+        "https://assetsio.gnwcdn.com/Subnautica-2-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/Subnautica-2-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&dpr=3&auto=webp",
+        "https://assetsio.gnwcdn.com/ollie-toms-profile-pic.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/subnautica-2-creature-tweaks-coming-killable-fish-response-01.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/co8yd0.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://www.rockpapershotgun.com/static/3b30181c9e9cee635732032cc8ea4530/vendor/img/smart-slot-signup.png",
+        "https://assetsio.gnwcdn.com/1.-SN2_Tar-Trek-Update_PR-Release.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-12T12:00:20.000Z",
+      "summary": "Up next in the RPS Advent Calendar of 2026's best games is eye-catching, oxygen-depriving survival sequel Subnautica 2. Latest News Reviews Hardware Features Videos Guides Bestest Bests Free games Discord Deals Podcasts RSS Supporters Go Get our newsletter Support us Sign in / Create account If you click on a link and make a purchase we may receive a small commission. Read our editorial policy . Home Features Subnautica 2 Subnautica 2 is a tour of familiar waters, but it's got depth and mystery to spare A watery fave Image credit: Rock Paper Shotgun/Unknown Worlds Entertainment Feature by Ollie Toms Senior Guides Editor Published on Dec. 12, 2026, noon 1 comment Follow Subnautica 2 This fond retrospective is brought to you by the the RPS Advent Calendar 2026 , our countdown of our favourite games of the year. Check back every day for a new reveal, right up to our overall top-voted game on December 24th, and see the main Calendar post for all our picks so far. As you cross the halfway mark of this year's Advent Calendar, you find the next door simply won't budge. After attempting again, but with your hand wrapped in a tea towel, you finally yank it open, and are met with a wall of beautifully blue water, its salty magnificence smashing into your face and filling your lungs in moments. Ah, classic pressure move. Ollie: Somehow, that heady early-game melange of discovery, delight, and overwhelm never actually goes away in Subnautica 2. It's the ocean, I guess. Most of us are hard-wired to go \"Oh shit, oh fuck, I'm out of my depth\" when we find ourselves in such deep water that"
+    },
+    {
+      "kind": "site",
+      "source": "Rock Paper Shotgun",
+      "title": "What are we all playing this weekend?",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-412",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/weekend-bear.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-12T08:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Rock Paper Shotgun",
+      "title": "Amplitude reveal Humankind 2's early access release date with a trailer about that meddling oaf, Mother Nature",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.rockpapershotgun.com/amplitude-reveal-humankind-2s-early-access-release-date-with-a-trailer-about-that-meddling-oaf-mother-nature",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/humankind-2-ice_T9NXsri.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-11T18:27:20.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Rock Paper Shotgun",
+      "title": "Ask a talking frog youth to turn his bangin' choons down in Exodus' demo, which feels as Mass Effecty as you'd think",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.rockpapershotgun.com/ask-a-talking-frog-youth-to-turn-his-bangin-choons-down-in-exodus-demo-which-feels-as-mass-effecty-as-youd-think",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/EXODUS-Demo-11_12_2026-16_07_37.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-11T17:25:30.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Rock Paper Shotgun",
+      "title": "Armored Core Prisoner's Vigil is a bigger, gloomier mech game set in a cocooned world, with new co-op and manual aiming features",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-is-a-bigger-gloomier-mech-game-set-in-a-cocooned-world-with-new-co-op-and-manual-aiming-features",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/armored-core-prisoner-vigil.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-11T17:09:40.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Rock Paper Shotgun",
+      "title": "Bioshock Memento Mori looks like it's about an arctic bunker city, I said moments before a colleague pointed out that it's probably about head-shooty teleportation weirdness",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.rockpapershotgun.com/bioshock-memento-mori-looks-like-its-about-an-arctic-bunker-city-i-said-moments-before-a-colleague-pointed-out-that-its-probably-about-head-shooty-teleportation-weirdness",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/(90)-BioShock-Memento-Mori---Official-Reveal-Teaser---YouTube---Google-Chrome-11_12_2026-14_26_18.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-11T15:25:10.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Rock Paper Shotgun",
+      "title": "The Witcher 4's second great cosmic collision of worlds could mean far more than just strange new monsters to fight, judging by past games' lore books",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.rockpapershotgun.com/the-witcher-4s-second-great-cosmic-collision-of-worlds-could-mean-far-more-than-just-strange-new-monsters-to-fight-judging-by-past-games-lore-books",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/the-witcher-4-ciri-game-awards-2026-01.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-11T13:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Rock Paper Shotgun",
+      "title": "I hope Crystal Dynamics' just-revealed Lord of the Rings: Legolas captures how deeply embarrassing Legolas is, rather than just reskinning Lara Croft",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.rockpapershotgun.com/i-hope-crystal-dynamics-just-revealed-lord-of-the-rings-legolas-captures-how-deeply-embarrassing-legolas-is-rather-than-just-reskinning-lara-croft",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/lotr-legolas-1.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-11T12:30:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Rock Paper Shotgun",
+      "title": "Assured and arresting, Control Resonant saw Remedy's hack 'n' slash gamble win big",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.rockpapershotgun.com/assured-and-arresting-control-resonant-saw-remedys-hack-n-slash-gamble-win-big",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/Control-Resonant-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-11T12:00:40.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GamesRadar",
+      "title": "The cast of Widow's Bay on the great \"relief\" of the Apple TV show finding an audience, and their season 2 hopes",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamesradar.com/entertainment/horror-shows/widows-bay-cast-on-the-great-relief-of-the-apple-tv-sensation-finding-an-audience-and-their-season-2-hopes/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/cMcjJHW2eet4pPnhmKf374-1920-80.jpg"
+      ],
+      "date": "2026-12-12T19:00:00.000Z",
+      "summary": "Year in Review 2026 | The cast of Widow"
+    },
+    {
+      "kind": "site",
+      "source": "GamesRadar",
+      "title": "\"Just saying 'turn-based strategy game' turns people away\": Mewgenics creator says his hit roguelike was a tough sell",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamesradar.com/games/strategy/mewgenics-creator-says-his-hit-roguelikes-greatest-strength-was-also-its-toughest-sell/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/e9xNmkKBzCduRt9SEoKsX9-1920-80.jpg"
+      ],
+      "date": "2026-12-12T18:00:00.000Z",
+      "summary": "\"I had to hold my tongue in interviews\""
+    },
+    {
+      "kind": "site",
+      "source": "GamesRadar",
+      "title": "Star Wars: Knights of the Old Republic 2 lead \"would be very sad\" if the KOTOR Remake messed around with the dialogue",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-2-lead-would-be-very-sad-if-the-kotor-remake-messed-around-with-the-bioware-rpgs-dialogue/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/R8dDZJkPisoftjfm7Xgz7K-1920-80.jpg"
+      ],
+      "date": "2026-12-12T18:00:00.000Z",
+      "summary": "\"There wasn"
+    },
+    {
+      "kind": "site",
+      "source": "GamesRadar",
+      "title": "Denis Villeneuve, Timothée Chalamet, Austin Butler and Zendaya on the making of Dune: Part Two",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamesradar.com/entertainment/sci-fi-movies/dune-part-two-making-of-interview-feature/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/JZXPKmDPBBCdSuHou7wKmB-1920-80.jpg"
+      ],
+      "date": "2026-12-12T16:00:00.000Z",
+      "summary": "In 2024, Total Film returned to Arrakis for the sci-fi event of the decade"
+    },
+    {
+      "kind": "site",
+      "source": "GamesRadar",
+      "title": "Star Wars Knights of the Old Republic Remake isn't here to \"take the narrative in a new direction\"",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-builds-upon-the-original-but-devs-assure-the-rpg-isnt-here-to-take-the-narrative-in-a-new-direction/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/MGtajybgCrzrtgXtxwwx5m-1920-80.jpg"
+      ],
+      "date": "2026-12-12T15:32:38.000Z",
+      "summary": "\"It is the same legend, but a different storyteller.\""
+    },
+    {
+      "kind": "site",
+      "source": "GamesRadar",
+      "title": "Anthony Russo says Robert Downey Jr.'s Doctor Doom is \"radically different\" from Tony Stark",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamesradar.com/entertainment/marvel-movies/anthony-russo-says-robert-downey-jr-s-doctor-doom-is-radically-different-from-tony-stark/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/q4BsK3M2ajbLkvausfy8Ug-1920-80.jpg"
+      ],
+      "date": "2026-12-12T15:00:00.000Z",
+      "summary": "Exclusive: Anthony Russo says Avengers: Doomsday explores \"what separates a hero from a villain\""
+    },
+    {
+      "kind": "site",
+      "source": "GamesRadar",
+      "title": "The Witcher 4 reaches 1 million wishlists in under 24 hours since its Lady Gaga reveal",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-reaches-1-million-wishlists-in-under-24-hours-since-its-lady-gaga-reveal-cd-projekt-red-says/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/pVC8CLGsxtD7u4ZFGLm2Tg-2560-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/pVC8CLGsxtD7u4ZFGLm2Tg-1920-80.jpg"
+      ],
+      "date": "2026-12-12T14:56:18.000Z",
+      "summary": "\"We"
+    },
+    {
+      "kind": "site",
+      "source": "GamesRadar",
+      "title": "GTA 6 left Rob Nelson \"frustrated\" during 100-hour playthroughs as he couldn't do or see everything",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-left-rockstar-boss-rob-nelson-slightly-frustrated-during-playthroughs-because-even-after-100-hours-he-couldnt-do-everything-he-wanted/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/CevWitg9Hm9wpqsxxTNTUV-1920-80.jpg"
+      ],
+      "date": "2026-12-12T14:04:53.000Z",
+      "summary": "\"Some people have been waiting a long time for this, and it isn"
+    },
+    {
+      "kind": "site",
+      "source": "GamesRadar",
+      "title": "The Witcher 4 devs tease \"some truly humongous choices,\" and CD Projekt even \"tracks how you play\"",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-devs-tease-some-truly-humongous-choices-and-cd-projekt-red-even-tracks-how-you-play-too/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/2arKpozr7NFhMwhRwsFLW5-1920-80.jpg"
+      ],
+      "date": "2026-12-12T11:19:23.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GamesRadar",
+      "title": "PlayStation exec thinks AI could be the cure to the games industry's budget problem",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamesradar.com/games/playstation-exec-thinks-ai-could-be-the-cure-to-the-games-industrys-budget-problem/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/fNUCmWqgp2ruCe3AxC9HqE-1920-80.jpg"
+      ],
+      "date": "2026-12-12T01:04:48.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GamesRadar",
+      "title": "Blizzard nerfs Wow: Forever raids to make them \"approachable for a wide variety of raid groups\"",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamesradar.com/games/world-of-warcraft/blizzard-nerfs-all-enemies-in-wow-forever-raids-to-make-them-approachable-for-a-wide-variety-of-raid-groups/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/nkoDL8pKYUbrHob5RHUzD9-1920-80.jpg"
+      ],
+      "date": "2026-12-12T00:51:05.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GamesRadar",
+      "title": "Hollow Knight: Silksong player counts explode on PC to celebrate the launch of Sea of Sorrow DLC",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamesradar.com/games/action/hollow-knight-silksong-player-counts-explode-on-steam-to-celebrate-the-launch-of-sea-of-sorrow-dlc/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/dMHK7T7ccjFjyV5QbRHtCf-1920-80.jpg"
+      ],
+      "date": "2026-12-12T00:11:54.000Z"
+    }
+  ]
+}
