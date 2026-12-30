@@ -1,0 +1,1516 @@
+{
+  "day": "2026-12-30",
+  "status": [
+    {
+      "name": "reddit r/Games",
+      "ok": false,
+      "detail": "json: HTTP 403, rss: HTTP 404, archive: HTTP 500"
+    },
+    {
+      "name": "reddit r/gaming",
+      "ok": false,
+      "detail": "json: HTTP 403, rss: HTTP 429, archive: HTTP 500"
+    },
+    {
+      "name": "reddit r/pcgaming",
+      "ok": false,
+      "detail": "json: HTTP 403, rss: HTTP 404, archive: HTTP 500"
+    },
+    {
+      "name": "reddit r/PS5",
+      "ok": false,
+      "detail": "json: HTTP 403, rss: HTTP 429, archive: HTTP 500"
+    },
+    {
+      "name": "reddit r/XboxSeriesX",
+      "ok": false,
+      "detail": "json: HTTP 403, rss: HTTP 404, archive: fetch failed"
+    },
+    {
+      "name": "reddit r/NintendoSwitch",
+      "ok": false,
+      "detail": "json: HTTP 403, rss: HTTP 429, archive: fetch failed"
+    },
+    {
+      "name": "reddit r/GamingLeaksAndRumours",
+      "ok": false,
+      "detail": "json: HTTP 403, rss: HTTP 404, archive: fetch failed"
+    },
+    {
+      "name": "feed IGN",
+      "ok": true,
+      "detail": "20 items"
+    },
+    {
+      "name": "feed PC Gamer",
+      "ok": true,
+      "detail": "50 items"
+    },
+    {
+      "name": "feed Eurogamer",
+      "ok": true,
+      "detail": "100 items"
+    },
+    {
+      "name": "feed GameSpot",
+      "ok": true,
+      "detail": "30 items"
+    },
+    {
+      "name": "feed Polygon",
+      "ok": true,
+      "detail": "10 items"
+    },
+    {
+      "name": "feed VGC",
+      "ok": true,
+      "detail": "10 items"
+    },
+    {
+      "name": "feed Rock Paper Shotgun",
+      "ok": true,
+      "detail": "100 items"
+    },
+    {
+      "name": "feed GamesRadar",
+      "ok": true,
+      "detail": "50 items"
+    }
+  ],
+  "items": [
+    {
+      "kind": "site",
+      "source": "IGN",
+      "title": "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc",
+      "flair": "",
+      "images": [
+        "https://assets-prd.ignimgs.com/2026/12/23/ultimate-edition-stock-305-04-1798059943088.jpg"
+      ],
+      "date": "2026-12-30T09:36:29.000Z",
+      "summary": ""
+    },
+    {
+      "kind": "site",
+      "source": "IGN",
+      "title": "Discover Everything New in Crimson Desert With Our Updated Interactive Map and Guide",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.ign.com/articles/complete-crimson-deserts-charting-the-unknown-dlc-with-our-updated-map-and-guide",
+      "flair": "",
+      "images": [
+        "https://assets-prd.ignimgs.com/2026/12/29/crimson-desert-charting-the-unknown-ign-map-guide-1798575030519.jpg?width=1280&format=jpg&auto=webp&quality=80",
+        "https://assets-prd.ignimgs.com/2026/12/29/crimson-desert-charting-the-unknown-ign-map-guide-1798575030519.jpg",
+        "https://cdn.ziffstatic.com/adchoices/adchoices.png"
+      ],
+      "date": "2026-12-30T07:00:00.000Z",
+      "summary": "Shorts Daily Games Reviews Guides GTA 6 Pokémon Amazon Luna Metro 2039 What are you looking for? IGN Logo Home Search Reviews All Reviews Editor's Choice Game Reviews Movie Reviews TV Show Reviews Tech Reviews News All News Columns PlayStation Xbox Nintendo PC Mobile Entertainment Movies Shows Comics Tech Guides Disney Dreamlight Valley GTA 6 Map GTA 6 Walkthrough Red Dead Redemption 2 The Legend of Zelda: Breath of the Wild The Legend of Zelda: Ocarina of Time Remake The Legend of Zelda: Tears of the Kingdom All Guides GTA 6 Pokémon Amazon Luna Metro 2039 Interactive Maps IGN Shorts IGN Daily Games Playlist Gift Generator Discover Release Dates Percy Jackson World Guide Star Wars Zero Company Audible 2026 METRO 2039 Preorders Video Game Trailers Movie Trailers TV Trailers Best Tech for Gaming Universal Studios Hollywood Hub Discover Universal Orlando Resort Store Rewards Videos Original Shows Popular Trailers Gameplay All Videos Privacy Policy Terms of Use More IGN on social About Us Accessibility AdChoices Editorial Standards Do Not Sell My Personal Information Site Map Boards Contact Support Advertise With IGN Site Themes Change Region Africa (opens in a new window) Adria Australia (opens in a new window) Benelux (opens in a new window) Brazil (opens in a new window) Canada (opens in a new window) China (opens in a new window) Czech / Slovakia (opens in a new window) France (opens in a new window) Germany (opens in a new window) Greece (opens in a new window) Hungary (open"
+    },
+    {
+      "kind": "site",
+      "source": "IGN",
+      "title": "GTA 6 Lawsuit Documents Reveal Rockstar Emails to Actor Suing Over Boobie Ike Likeness",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness",
+      "flair": "",
+      "images": [
+        "https://assets-prd.ignimgs.com/2026/12/29/officialscreenshots-gtavi-promotionalwebsite-boobieike-ss2-1798583538406.jpg?width=1280&format=jpg&auto=webp&quality=80",
+        "https://assets-prd.ignimgs.com/2026/12/29/officialscreenshots-gtavi-promotionalwebsite-boobieike-ss2-1798583538406.jpg",
+        "https://cdn.ziffstatic.com/adchoices/adchoices.png",
+        "https://assets-prd.ignimgs.com/2026/12/29/george-anthony-richardson-1798502398957-1798585813212.png"
+      ],
+      "date": "2026-12-29T23:22:11.000Z",
+      "summary": "Court documents have shone new light on actor George Anthony Richardson's lawsuit with Rockstar Games over the character Boobie Ike in GTA 6. Shorts Daily Games Reviews Guides GTA 6 Pokémon Amazon Luna Metro 2039 What are you looking for? IGN Logo Home Search Reviews All Reviews Editor's Choice Game Reviews Movie Reviews TV Show Reviews Tech Reviews News All News Columns PlayStation Xbox Nintendo PC Mobile Entertainment Movies Shows Comics Tech Guides Disney Dreamlight Valley GTA 6 Map GTA 6 Walkthrough Red Dead Redemption 2 The Legend of Zelda: Breath of the Wild The Legend of Zelda: Ocarina of Time Remake The Legend of Zelda: Tears of the Kingdom All Guides GTA 6 Pokémon Amazon Luna Metro 2039 Interactive Maps IGN Shorts IGN Daily Games Playlist Gift Generator Discover Release Dates Percy Jackson World Guide Star Wars Zero Company Audible 2026 METRO 2039 Preorders Video Game Trailers Movie Trailers TV Trailers Best Tech for Gaming Universal Studios Hollywood Hub Discover Universal Orlando Resort Store Rewards Videos Original Shows Popular Trailers Gameplay All Videos Privacy Policy Terms of Use More IGN on social About Us Accessibility AdChoices Editorial Standards Do Not Sell My Personal Information Site Map Boards Contact Support Advertise With IGN Site Themes Change Region Africa (opens in a new window) Adria Australia (opens in a new window) Benelux (opens in a new window) Brazil (opens in a new window) Canada (opens in a new window) China (opens in a new window) Czech / Slovakia (opens in a new window) France (opens in a new window) Germany (opens in a new window) Gr"
+    },
+    {
+      "kind": "site",
+      "source": "IGN",
+      "title": "Zelda Ocarina of Time Remake Map and Guide Update: Have You Really Reached 100%?",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.ign.com/articles/zelda-ocarina-of-time-remake-map-and-guide-update-have-you-really-reached-100",
+      "flair": "",
+      "images": [
+        "https://assets-prd.ignimgs.com/2026/11/12/tlg-vod5-oo-1794514532896.png?width=1280&format=jpg&auto=webp&quality=80",
+        "https://assets-prd.ignimgs.com/2026/11/12/tlg-vod5-oo-1794514532896.png",
+        "https://cdn.ziffstatic.com/adchoices/adchoices.png"
+      ],
+      "date": "2026-12-29T19:30:00.000Z",
+      "summary": "Shorts Daily Games Reviews Guides GTA 6 Pokémon Amazon Luna Metro 2039 What are you looking for? IGN Logo Home Search Reviews All Reviews Editor's Choice Game Reviews Movie Reviews TV Show Reviews Tech Reviews News All News Columns PlayStation Xbox Nintendo PC Mobile Entertainment Movies Shows Comics Tech Guides Disney Dreamlight Valley GTA 6 Map GTA 6 Walkthrough Red Dead Redemption 2 The Legend of Zelda: Breath of the Wild The Legend of Zelda: Ocarina of Time Remake The Legend of Zelda: Tears of the Kingdom All Guides GTA 6 Pokémon Amazon Luna Metro 2039 Interactive Maps IGN Shorts IGN Daily Games Playlist Gift Generator Discover Release Dates Percy Jackson World Guide Star Wars Zero Company Audible 2026 METRO 2039 Preorders Video Game Trailers Movie Trailers TV Trailers Best Tech for Gaming Universal Studios Hollywood Hub Discover Universal Orlando Resort Store Rewards Videos Original Shows Popular Trailers Gameplay All Videos Privacy Policy Terms of Use More IGN on social About Us Accessibility AdChoices Editorial Standards Do Not Sell My Personal Information Site Map Boards Contact Support Advertise With IGN Site Themes Change Region Africa (opens in a new window) Adria Australia (opens in a new window) Benelux (opens in a new window) Brazil (opens in a new window) Canada (opens in a new window) China (opens in a new window) Czech / Slovakia (opens in a new window) France (opens in a new window) Germany (opens in a new window) Greece (opens in a new window) Hungary (open"
+    },
+    {
+      "kind": "site",
+      "source": "IGN",
+      "title": "Huge Game of Thrones Mod for Mount and Blade 2 Taken Down Amid Allegations of Bigotry and Copyright Infringement",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.ign.com/articles/mount-and-blade-bannerlord-game-of-thrones-conversion-mod-taken-down",
+      "flair": "",
+      "images": [
+        "https://assets-prd.ignimgs.com/2026/12/29/mount-and-blade-2-bannerlord-1798565783986.jpg?width=1280&format=jpg&auto=webp&quality=80",
+        "https://assets-prd.ignimgs.com/2026/12/29/mount-and-blade-2-bannerlord-1798565783986.jpg",
+        "https://cdn.ziffstatic.com/adchoices/adchoices.png"
+      ],
+      "date": "2026-12-29T17:47:27.000Z",
+      "summary": "A dispute in the Mount and Blade community is said to have led Warner Bros. to shut down a popular Game of Thrones mod. Shorts Daily Games Reviews Guides GTA 6 Pokémon Amazon Luna Metro 2039 What are you looking for? IGN Logo Home Search Reviews All Reviews Editor's Choice Game Reviews Movie Reviews TV Show Reviews Tech Reviews News All News Columns PlayStation Xbox Nintendo PC Mobile Entertainment Movies Shows Comics Tech Guides Disney Dreamlight Valley GTA 6 Map GTA 6 Walkthrough Red Dead Redemption 2 The Legend of Zelda: Breath of the Wild The Legend of Zelda: Ocarina of Time Remake The Legend of Zelda: Tears of the Kingdom All Guides GTA 6 Pokémon Amazon Luna Metro 2039 Interactive Maps IGN Shorts IGN Daily Games Playlist Gift Generator Discover Release Dates Percy Jackson World Guide Star Wars Zero Company Audible 2026 METRO 2039 Preorders Video Game Trailers Movie Trailers TV Trailers Best Tech for Gaming Universal Studios Hollywood Hub Discover Universal Orlando Resort Store Rewards Videos Original Shows Popular Trailers Gameplay All Videos Privacy Policy Terms of Use More IGN on social About Us Accessibility AdChoices Editorial Standards Do Not Sell My Personal Information Site Map Boards Contact Support Advertise With IGN Site Themes Change Region Africa (opens in a new window) Adria Australia (opens in a new window) Benelux (opens in a new window) Brazil (opens in a new window) Canada (opens in a new window) China (opens in a new window) Czech / Slovakia (opens in a new window) France (opens in a new window) Germany (opens in a new window) Greece (opens in a new w"
+    },
+    {
+      "kind": "site",
+      "source": "IGN",
+      "title": "Marbles on Stream Dev Defiant in the Face of AI Backlash",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.ign.com/articles/marbles-on-stream-dev-defiant-in-the-face-of-ai-backlash",
+      "flair": "",
+      "images": [
+        "https://assets-prd.ignimgs.com/2026/12/29/marbles-on-stream-1798561064578.jpg?width=1280&format=jpg&auto=webp&quality=80",
+        "https://assets-prd.ignimgs.com/2026/12/29/marbles-on-stream-1798561064578.jpg",
+        "https://cdn.ziffstatic.com/adchoices/adchoices.png"
+      ],
+      "date": "2026-12-29T16:55:07.000Z",
+      "summary": "A beloved indie game known as Marbles on Stream is getting slammed for using AI, but its creator is doubling down. Shorts Daily Games Reviews Guides GTA 6 Pokémon Amazon Luna Metro 2039 What are you looking for? IGN Logo Home Search Reviews All Reviews Editor's Choice Game Reviews Movie Reviews TV Show Reviews Tech Reviews News All News Columns PlayStation Xbox Nintendo PC Mobile Entertainment Movies Shows Comics Tech Guides Disney Dreamlight Valley GTA 6 Map GTA 6 Walkthrough Red Dead Redemption 2 The Legend of Zelda: Breath of the Wild The Legend of Zelda: Ocarina of Time Remake The Legend of Zelda: Tears of the Kingdom All Guides GTA 6 Pokémon Amazon Luna Metro 2039 Interactive Maps IGN Shorts IGN Daily Games Playlist Gift Generator Discover Release Dates Percy Jackson World Guide Star Wars Zero Company Audible 2026 METRO 2039 Preorders Video Game Trailers Movie Trailers TV Trailers Best Tech for Gaming Universal Studios Hollywood Hub Discover Universal Orlando Resort Store Rewards Videos Original Shows Popular Trailers Gameplay All Videos Privacy Policy Terms of Use More IGN on social About Us Accessibility AdChoices Editorial Standards Do Not Sell My Personal Information Site Map Boards Contact Support Advertise With IGN Site Themes Change Region Africa (opens in a new window) Adria Australia (opens in a new window) Benelux (opens in a new window) Brazil (opens in a new window) Canada (opens in a new window) China (opens in a new window) Czech / Slovakia (opens in a new window) France (opens in a new window) Germany (opens in a new window) Greece (opens in a new window"
+    },
+    {
+      "kind": "site",
+      "source": "IGN",
+      "title": "Warhammer: 40,000: Dark Heresy Gets New Release Date After Month-Long Delay Confirmation",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.ign.com/articles/warhammer-40000-dark-heresy-gets-new-release-date-after-month-long-delay-confirmation",
+      "flair": "",
+      "images": [
+        "https://assets-prd.ignimgs.com/2026/12/29/screenshot-2026-12-29-153501-1798558511816.png?width=1280&format=jpg&auto=webp&quality=80",
+        "https://assets-prd.ignimgs.com/2026/12/29/screenshot-2026-12-29-153501-1798558511816.png",
+        "https://cdn.ziffstatic.com/adchoices/adchoices.png",
+        "https://assets-prd.ignimgs.com/2026/12/29/screenshot-2026-12-29-153501-1798558529577.png"
+      ],
+      "date": "2026-12-29T15:38:59.000Z",
+      "summary": "Hotly anticipated cRPG Warhammer: 40,000: Dark Heresy suffers month-long delay. Shorts Daily Games Reviews Guides GTA 6 Pokémon Amazon Luna Metro 2039 What are you looking for? IGN Logo Home Search Reviews All Reviews Editor's Choice Game Reviews Movie Reviews TV Show Reviews Tech Reviews News All News Columns PlayStation Xbox Nintendo PC Mobile Entertainment Movies Shows Comics Tech Guides Disney Dreamlight Valley GTA 6 Map GTA 6 Walkthrough Red Dead Redemption 2 The Legend of Zelda: Breath of the Wild The Legend of Zelda: Ocarina of Time Remake The Legend of Zelda: Tears of the Kingdom All Guides GTA 6 Pokémon Amazon Luna Metro 2039 Interactive Maps IGN Shorts IGN Daily Games Playlist Gift Generator Discover Release Dates Percy Jackson World Guide Star Wars Zero Company Audible 2026 METRO 2039 Preorders Video Game Trailers Movie Trailers TV Trailers Best Tech for Gaming Universal Studios Hollywood Hub Discover Universal Orlando Resort Store Rewards Videos Original Shows Popular Trailers Gameplay All Videos Privacy Policy Terms of Use More IGN on social About Us Accessibility AdChoices Editorial Standards Do Not Sell My Personal Information Site Map Boards Contact Support Advertise With IGN Site Themes Change Region Africa (opens in a new window) Adria Australia (opens in a new window) Benelux (opens in a new window) Brazil (opens in a new window) Canada (opens in a new window) China (opens in a new window) Czech / Slovakia (opens in a new window) France (opens in a new window) Germany (opens in a new window) Greece (opens in a new window) Hungary (open"
+    },
+    {
+      "kind": "site",
+      "source": "IGN",
+      "title": "'Make the Fighting Like GTA 6 and Def Jam Vendetta' — Soulja Boy Is Vibe Coding His Own Official AI Video Game",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.ign.com/articles/soulja-boy-vibecode-livestream-rockstar",
+      "flair": "",
+      "images": [
+        "https://assets-prd.ignimgs.com/2026/12/29/gettyimages-2311110229-1798555332752.jpg?width=1280&format=jpg&auto=webp&quality=80",
+        "https://assets-prd.ignimgs.com/2026/12/29/gettyimages-2311110229-1798555332752.jpg",
+        "https://cdn.ziffstatic.com/adchoices/adchoices.png",
+        "https://assets-prd.ignimgs.com/2026/12/29/gettyimages-2311110229-1798555306446.jpg"
+      ],
+      "date": "2026-12-29T15:20:13.000Z",
+      "summary": "Days after getting out of jail, Soulja Boy has started vibe coding his own official AI video game — typing prompts that ask for elements lifted straight from GTA 6. Shorts Daily Games Reviews Guides GTA 6 Pokémon Amazon Luna Metro 2039 What are you looking for? IGN Logo Home Search Reviews All Reviews Editor's Choice Game Reviews Movie Reviews TV Show Reviews Tech Reviews News All News Columns PlayStation Xbox Nintendo PC Mobile Entertainment Movies Shows Comics Tech Guides Disney Dreamlight Valley GTA 6 Map GTA 6 Walkthrough Red Dead Redemption 2 The Legend of Zelda: Breath of the Wild The Legend of Zelda: Ocarina of Time Remake The Legend of Zelda: Tears of the Kingdom All Guides GTA 6 Pokémon Amazon Luna Metro 2039 Interactive Maps IGN Shorts IGN Daily Games Playlist Gift Generator Discover Release Dates Percy Jackson World Guide Star Wars Zero Company Audible 2026 METRO 2039 Preorders Video Game Trailers Movie Trailers TV Trailers Best Tech for Gaming Universal Studios Hollywood Hub Discover Universal Orlando Resort Store Rewards Videos Original Shows Popular Trailers Gameplay All Videos Privacy Policy Terms of Use More IGN on social About Us Accessibility AdChoices Editorial Standards Do Not Sell My Personal Information Site Map Boards Contact Support Advertise With IGN Site Themes Change Region Africa (opens in a new window) Adria Australia (opens in a new window) Benelux (opens in a new window) Brazil (opens in a new window) Canada (opens in a new window) China (opens in a new window) Czech / Slovakia (opens in a new window) France (opens in a new window) Germany (op"
+    },
+    {
+      "kind": "site",
+      "source": "IGN",
+      "title": "GTA 6 Is an Entirely Different World When You Explore It on Foot",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.ign.com/articles/gta-6-is-an-entirely-different-world-when-you-explore-it-on-foot",
+      "flair": "",
+      "images": [
+        "https://assets-prd.ignimgs.com/2026/12/18/gta-6-on-foot-1797610205345.jpg?width=1280&format=jpg&auto=webp&quality=80",
+        "https://assets-prd.ignimgs.com/2026/12/18/gta-6-on-foot-1797610205345.jpg",
+        "https://cdn.ziffstatic.com/adchoices/adchoices.png"
+      ],
+      "date": "2026-12-29T15:00:00.000Z",
+      "summary": "The world of GTA 6 is amazing, but exploring Leonida and Vice City exclusively on foot reveals all the incredible details that you miss when driving at 100mph. Shorts Daily Games Reviews Guides GTA 6 Pokémon Amazon Luna Metro 2039 What are you looking for? IGN Logo Home Search Reviews All Reviews Editor's Choice Game Reviews Movie Reviews TV Show Reviews Tech Reviews News All News Columns PlayStation Xbox Nintendo PC Mobile Entertainment Movies Shows Comics Tech Guides Disney Dreamlight Valley GTA 6 Map GTA 6 Walkthrough Red Dead Redemption 2 The Legend of Zelda: Breath of the Wild The Legend of Zelda: Ocarina of Time Remake The Legend of Zelda: Tears of the Kingdom All Guides GTA 6 Pokémon Amazon Luna Metro 2039 Interactive Maps IGN Shorts IGN Daily Games Playlist Gift Generator Discover Release Dates Percy Jackson World Guide Star Wars Zero Company Audible 2026 METRO 2039 Preorders Video Game Trailers Movie Trailers TV Trailers Best Tech for Gaming Universal Studios Hollywood Hub Discover Universal Orlando Resort Store Rewards Videos Original Shows Popular Trailers Gameplay All Videos Privacy Policy Terms of Use More IGN on social About Us Accessibility AdChoices Editorial Standards Do Not Sell My Personal Information Site Map Boards Contact Support Advertise With IGN Site Themes Change Region Africa (opens in a new window) Adria Australia (opens in a new window) Benelux (opens in a new window) Brazil (opens in a new window) Canada (opens in a new window) China (opens in a new window) Czech / Slovakia (opens in a new window) France (opens in a new window) Germany (opens i"
+    },
+    {
+      "kind": "site",
+      "source": "IGN",
+      "title": "GTA 6 Andy Actor Says Rockstar Put Up Posters Warning the Cast Not to Take Pictures, but Someone Did Anyway",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.ign.com/articles/gta-6-andy-actor-details-rockstars-strict-nda",
+      "flair": "",
+      "images": [
+        "https://assets-prd.ignimgs.com/2026/12/29/andy-1798551341323.png"
+      ],
+      "date": "2026-12-29T13:49:33.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "IGN",
+      "title": "Fresh Pokémon Winds and Waves Leak Sparks Debate About Combat System Despite Appearing to Come From a Years Old Build",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.ign.com/articles/pokemon-winds-and-waves-gameplay-leak-controversy",
+      "flair": "",
+      "images": [
+        "https://assets-prd.ignimgs.com/2026/12/29/pokemonwindswaves-15-1798543760644.jpg"
+      ],
+      "date": "2026-12-29T11:34:51.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "IGN",
+      "title": "Astartes 2 Was the Most Anticipated Warhammer 40,000 Animation of All Time, So Why Did It Fall So Flat?",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.ign.com/articles/astartes-2-was-the-most-anticipated-warhammer-40000-animation-of-all-time-so-why-did-it-fall-so-flat",
+      "flair": "",
+      "images": [
+        "https://assets-prd.ignimgs.com/2026/12/29/astartes-2-main-1798540930541.jpg"
+      ],
+      "date": "2026-12-29T11:01:16.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "PC Gamer",
+      "title": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/DoTAkfcg3KWfvEgNRNGcQS-1923-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/DoTAkfcg3KWfvEgNRNGcQS-1920-80.jpg"
+      ],
+      "date": "2026-12-29T23:07:14.000Z",
+      "summary": "Patrick Gibson talks being Bond in videogame form."
+    },
+    {
+      "kind": "site",
+      "source": "PC Gamer",
+      "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/dwUezZmNHw6q3fGa9eTTVb-2560-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/dwUezZmNHw6q3fGa9eTTVb-1920-80.jpg"
+      ],
+      "date": "2026-12-29T20:00:00.000Z",
+      "summary": "Over 35,000 games released on Steam this year. Where do we go from here?"
+    },
+    {
+      "kind": "site",
+      "source": "PC Gamer",
+      "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/zfDroHSyun2GMVQEHkt7cB-2560-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/zfDroHSyun2GMVQEHkt7cB-1920-80.jpg"
+      ],
+      "date": "2026-12-29T18:56:30.000Z",
+      "summary": "I am altering the deal, pray I don"
+    },
+    {
+      "kind": "site",
+      "source": "PC Gamer",
+      "title": "GTA 6 just made me love Crimson Desert even more",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.pcgamer.com/games/rpg/gta-6-just-made-me-love-crimson-desert-even-more/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/JeYrGUYDincKMUPPpEMWCe-1920-80.jpg"
+      ],
+      "date": "2026-12-29T18:00:00.000Z",
+      "summary": "Pywel is just fantasy Florida."
+    },
+    {
+      "kind": "site",
+      "source": "PC Gamer",
+      "title": "I've loved a few painfully expensive laptops this year, but the utterly endearing Framework 13 Pro still has hold of my heart",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.pcgamer.com/hardware/gaming-laptops/ive-loved-a-few-painfully-expensive-laptops-this-year-but-the-utterly-endearing-framework-13-pro-still-has-hold-of-my-heart/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/dJS3r5FV5hiLk4ko48x79G-1920-80.jpg"
+      ],
+      "date": "2026-12-29T16:00:00.000Z",
+      "summary": "There"
+    },
+    {
+      "kind": "site",
+      "source": "PC Gamer",
+      "title": "2026 was an all-timer year for classic games, including some that seemed totally dead",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.pcgamer.com/games/2026-was-an-all-timer-year-for-classic-games-including-some-that-seemed-totally-dead/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/52doqrMZSYLBcJKSYCCUSM-1920-80.jpg"
+      ],
+      "date": "2026-12-29T15:00:00.000Z",
+      "summary": "What"
+    },
+    {
+      "kind": "site",
+      "source": "PC Gamer",
+      "title": "Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.pcgamer.com/hardware/having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i-am-once-more-using-my-prophetic-powers-to-manifest-a-banging-2027/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/vQ5Ey7aPB7EvPNAj3wLaBS-1920-80.png"
+      ],
+      "date": "2026-12-29T14:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "PC Gamer",
+      "title": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/sQm2j4mxgdmFJDcFd94i3U-1920-80.png"
+      ],
+      "date": "2026-12-29T14:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "PC Gamer",
+      "title": "PC Gamer survival sicko Christopher Livingston's top 10 games of the year",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.pcgamer.com/games/pc-gamer-survival-dweeb-christopher-livingstons-top-10-games-of-the-year/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/DHoFddxz7m3fdEhSoU8537-1920-80.jpg"
+      ],
+      "date": "2026-12-29T13:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "PC Gamer",
+      "title": "PC Gamer Hardware Awards: The best gaming mouse of 2026 is... the Razer Viper V4 Pro",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.pcgamer.com/hardware/gaming-mice/pc-gamer-hardware-awards-the-best-gaming-mouse-of-2026-is-the-razer-viper-v4-pro/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/4qjbkPSeRAALzmWpRbFwB7-1920-80.png"
+      ],
+      "date": "2026-12-29T12:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "PC Gamer",
+      "title": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX-1920-80.jpg"
+      ],
+      "date": "2026-12-28T22:42:48.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "PC Gamer",
+      "title": "In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/rLMyc2CKVF2t48SNpXRY8G-1920-80.jpg"
+      ],
+      "date": "2026-12-28T17:29:20.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Eurogamer",
+      "title": "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.eurogamer.net/queens-domain-best-of-2026",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/queens-domain-header-best-2026-no-logo.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-30T10:11:00.000Z",
+      "summary": ""
+    },
+    {
+      "kind": "site",
+      "source": "Eurogamer",
+      "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/Marbles-on-Stream.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-29T15:52:10.000Z",
+      "summary": ""
+    },
+    {
+      "kind": "site",
+      "source": "Eurogamer",
+      "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/GTA-6-Bricked-Up---Header.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+        "https://assetsio.gnwcdn.com/GTA-6-Bricked-Up---Header.png?width=690&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/GTA-6-Bricked-Up---Header.png?width=570&quality=85&format=jpg&dpr=3&auto=webp",
+        "https://assetsio.gnwcdn.com/1533038852.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/cocv1v.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/gta6-gas-station-locations-00.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/gta_6_magazines_books_comics_featured_Header.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/gta-vi-waink-sculptures-00.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-29T15:14:20.000Z",
+      "summary": "An actor who worked on GTA 6 is suing Rockstar, claiming his likeness was used for Boobie Ike. The character's credited actor, Mike Forbs, has hit back. Go Support us Sign in / Create account Latest PC PlayStation Xbox Nintendo News Reviews Features Guides Tech Latest News Sign in for free to manage your site experience. GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else Marbles on Stream developer says it won't &#34;abandon&#34; AI tools after Twitch boycott and Steam review backlash Konami wants &#34;second and third waves&#34; of Silent Hill games, with more Silent Hill 1 remake news to come PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy Game Freak says Pokémon Winds and Waves development is &#34;going strong&#34; as gameplay leaks over Christmas Kingdom Hearts 4 will finish development and launch in 2027, says co-director What's the secret of Capcom's recent success? Good QA, company says - it's &#34;a huge factor enabling Capcom to do what it's been able to do&#34; Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new &#34;Desert MMO&#34; Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle If you click on a link and make a purchase we may receive a small commission. Read our editorial policy . Home News Grand Theft Auto 6 GTA 6's credited Boobie Ike hit"
+    },
+    {
+      "kind": "site",
+      "source": "Eurogamer",
+      "title": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/Screenshot-2026-12-29-at-14.24.59.png?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-29T14:30:30.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Eurogamer",
+      "title": "My favourite moment of the year was the worst part of GTA 6",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.eurogamer.net/gta-6-best-of-2026",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/gta-6-best-of-2026-header.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Eurogamer",
+      "title": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/sony-ps5-discs.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-28T12:51:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Eurogamer",
+      "title": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/pokemon-winds-waves-starters.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-28T12:20:10.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Eurogamer",
+      "title": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/Screenshot-2026-08-15-at-12.15.57.png?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-28T10:59:30.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Eurogamer",
+      "title": "My best gaming moment in 2026 was bullying a sweet old man in his home, via Zero Parades: For Dead Spies",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.eurogamer.net/zero-parades-for-dead-spies-best-of-2026",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/zero-parades-face-wallpaper-cropped.png?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-28T10:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Eurogamer",
+      "title": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/best-of-2026-header-onimusha.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-27T10:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Eurogamer",
+      "title": "The 50 best games of 2026, ranked: 20-11",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/EG26_EOY_Header_20-11.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-26T13:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Eurogamer",
+      "title": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/best-of-2026-header-ocarina.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-26T10:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GameSpot",
+      "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The Next One",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
+      "flair": "",
+      "images": [
+        "https://www.gamespot.com/wp-content/uploads/2026/09/Epic-Games.jpg?w=300"
+      ],
+      "date": "2026-06-18T15:01:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GameSpot",
+      "title": "The Legend Of Zelda Movie Direct: Trailer And All The Big Reveals",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/",
+      "flair": "",
+      "images": [
+        "https://www.gamespot.com/wp-content/uploads/2026/12/Zelda-Movie-1.jpg?w=300"
+      ],
+      "date": "2026-12-22T13:40:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GameSpot",
+      "title": "BioShock Creator Was Asked About Things He&#8217;d Fix In Remake, But He&#8217;s Not Very Involved",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/",
+      "flair": "",
+      "images": [
+        "https://www.gamespot.com/wp-content/uploads/2026/12/bioshockremake.png?w=300"
+      ],
+      "date": "2026-12-21T19:52:50.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GameSpot",
+      "title": "A Lot Went Into Making Onimusha: Way Of The Sword Sound So Good",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamespot.com/articles/a-lot-went-into-making-onimusha-way-of-the-sword-sound-so-good/",
+      "flair": "",
+      "images": [
+        "https://www.gamespot.com/wp-content/uploads/2026/08/onimusha.webp?w=300"
+      ],
+      "date": "2026-12-21T19:18:01.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GameSpot",
+      "title": "Microsoft Getting Rid Of Dishonored Studio Didn&#8217;t Surprise BioShock Creator",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",
+      "flair": "",
+      "images": [
+        "https://www.gamespot.com/wp-content/uploads/2026/12/dishonored.png?w=300"
+      ],
+      "date": "2026-12-21T18:57:56.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GameSpot",
+      "title": "Lady Gaga Won&#8217;t Sing In The Witcher 4, But You&#8217;ll Be Impressed By Her Presence, Director Says",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamespot.com/articles/lady-gaga-wont-sing-in-the-witcher-4-but-youll-be-impressed-by-her-presence-director-says/",
+      "flair": "",
+      "images": [
+        "https://www.gamespot.com/wp-content/uploads/2026/12/Witcher4LadyGaga.png?w=300"
+      ],
+      "date": "2026-12-21T16:32:17.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GameSpot",
+      "title": "GTA 6 Players Are In No Rush To Finish The Game, And The Numbers Prove It",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it/",
+      "flair": "",
+      "images": [
+        "https://www.gamespot.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_20261220202722.jpg?w=300"
+      ],
+      "date": "2026-12-21T16:09:46.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GameSpot",
+      "title": "BioShock Creator Says AI Has No Idea What Fun Is But Is Useful For Some Elements Of Game Development",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamespot.com/articles/bioshock-creator-says-ai-has-no-idea-what-fun-is-but-is-useful-for-some-elements-of-game-development/",
+      "flair": "",
+      "images": [
+        "https://www.gamespot.com/wp-content/uploads/2026/12/judasimage.png?w=300"
+      ],
+      "date": "2026-12-21T15:41:19.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GameSpot",
+      "title": "SoulCalibur Turns 30, And All Fans Got Was A Reminder That &#8220;The Legend Will Never Die&#8221;",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamespot.com/articles/soulcalibur-turns-30-and-all-fans-got-was-a-reminder-that-the-legend-will-never-die/",
+      "flair": "",
+      "images": [
+        "https://www.gamespot.com/wp-content/uploads/2026/12/Soul-Calibur-6.jpg?w=300"
+      ],
+      "date": "2026-12-21T15:21:29.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GameSpot",
+      "title": "GTA 6 Has Given A &#8220;Spark To The Whole Industry&#8221; Of What&#8217;s Possible, BioShock Creator Says",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamespot.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-of-whats-possible-bioshock-creator-says/",
+      "flair": "",
+      "images": [
+        "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_and_Lucia_14.jpg?w=300"
+      ],
+      "date": "2026-12-21T14:37:13.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GameSpot",
+      "title": "PlayStation Deletes Tweet About Physical Games After Getting Mega-Ratioed",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamespot.com/articles/playstation-deletes-tweet-about-physical-games-after-getting-mega-ratioed/",
+      "flair": "",
+      "images": [
+        "https://www.gamespot.com/wp-content/uploads/2026/12/PS.png?w=300"
+      ],
+      "date": "2026-12-21T14:03:22.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GameSpot",
+      "title": "Fortnite Characters Are Dominating The Box Office Thanks To Avengers: Doomsday And Dune",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamespot.com/articles/fortnite-characters-are-dominating-the-box-office-thanks-to-avengers-doomsday-and-dune/",
+      "flair": "",
+      "images": [
+        "https://www.gamespot.com/wp-content/uploads/2026/12/Doomsday.jpg?w=300"
+      ],
+      "date": "2026-12-21T13:33:04.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Polygon",
+      "title": "7 Greatest Werewolf Horror Movies of All Time",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.polygon.com/best-werewolf-horror-movies/",
+      "flair": "",
+      "images": [
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/msdhowl_ec001-574fac16c83748f891b394c811f63a24.jpg?w=1600&h=900&fit=crop",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/msdhowl_ec001-574fac16c83748f891b394c811f63a24.jpg",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/msdhowl_ec001-574fac16c83748f891b394c811f63a24.jpg?g=fp:0.44:0.44&&fit=crop&w=1600&h=900",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2026/11/imnkst4psqpxiuyirpjcilk3szz.jpg?q=50&fit=crop&w=32&h=32&dpr=1.5",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/screenshot-2026-07-22-at-3-28-56-pm.jpg?q=49&fit=crop&w=120&h=80&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/evil-dead-burn-2.jpeg?q=49&fit=crop&w=120&h=80&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/4-2.jpg?q=49&fit=crop&w=120&h=80&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/the-odyssey-odysseus-athena.jpg?q=49&fit=crop&w=292&h=384&dpr=2"
+      ],
+      "date": "2026-12-30T11:00:20.000Z",
+      "summary": "Got a curse I cannot lift, shines when the sunset shifts GTA 6 Guides Zelda Pokémon 2026 Screen Awards Like Follow Followed Thread More Action Add on Google Newsletter Sign in Sign in Now Close What To Play What to Watch Gaming Submenu News Reviews Previews Features Entertainment Submenu News Reviews Features Pick a genre Submenu Anime Horror Sci-Fi Fantasy Guides Submenu Subnautica 2 Forza Horizon 6 Pokémon Go All Guides Videos Sign in Newsletter Get more Polygon.com stories in your Google feed Add to Favorites Array Copyright &copy; 2026 www.polygon.com --> Close Like Follow Followed Thread Link copied to clipboard By&nbsp; Thomas Hindmarch Published Dec 30, 2026, 6:00 AM EST What to Watch Feeding on fever, down on all fours Image:&nbsp;Avco Embassy / Courtesy Everett Collection Sign in to your Polygon.com account Like Like follow Follow followed Followed Thread Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap Robert Eggers ' 14th-century Gothic Werwulf came out on Dec. 25, making for a rare double Christmas for horror freaks . Werwulf 's strong subject matter and unflinching brutality make it the feel-bad hit of the winter, and send the 2026 horror calendar off on yet another high note. As you might know if you've seen it already, the only other movies like Werwulf are in Eggers' own back catalogue. There's nothing else quite like Werwulf in the Western film canon to date, and it has a genuine claim to being the best werewolf movie o"
+    },
+    {
+      "kind": "site",
+      "source": "Polygon",
+      "title": "5 Hilariously Dark ‘Far Side’ Comics Starring Polar Bears",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.polygon.com/best-far-side-polar-bear-comics/",
+      "flair": "",
+      "images": [
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-29-at-4-50-00-pm-ce6fb552c9f73613ce866f3d247703e7.jpg?w=1200&h=675&fit=crop",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-29-at-4-50-00-pm-ce6fb552c9f73613ce866f3d247703e7.jpg",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-29-at-4-50-00-pm-ce6fb552c9f73613ce866f3d247703e7.jpg?&fit=crop&w=1200&h=675",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-29-at-2-22-29-pm-e03f269186b6fc6e2d81ccc079c2a223.jpg?q=70&fit=crop&w=695&dpr=1",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/screen-shot-2026-11-10-at-11-54-17-am.jpg?q=70&fit=crop&w=389&dpr=1",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-29-at-2-27-18-pm-43b60ea0ca8f7bff8d492752cd38a7b9.jpg?q=70&fit=crop&w=611&dpr=1",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-29-at-2-21-28-pm-f261c567b73e3700b0b3a243c9d5ec58.jpg?q=70&fit=crop&w=654&dpr=1",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/2-3-93-2c480e39afbe0028007eee6d21e54bd5.jpg?q=70&fit=crop&w=658&dpr=1"
+      ],
+      "date": "2026-12-30T09:00:20.000Z",
+      "summary": "Nobody made the Arctic’s apex predator quite as funny as Gary Larson. GTA 6 Guides Zelda Pokémon 2026 Screen Awards Like Follow Followed Thread More Action Add on Google Newsletter Sign in Sign in Now Close What To Play What to Watch Gaming Submenu News Reviews Previews Features Entertainment Submenu News Reviews Features Pick a genre Submenu Anime Horror Sci-Fi Fantasy Guides Submenu Subnautica 2 Forza Horizon 6 Pokémon Go All Guides Videos Sign in Newsletter Get more Polygon.com stories in your Google feed Add to Favorites Array Copyright &copy; 2026 www.polygon.com --> Close Like Follow Followed Thread Link copied to clipboard By&nbsp; Brian VanHooker Published Dec 30, 2026, 4:00 AM EST Polygon Lists Nature’s man-eater. Image: Gary Larson Sign in to your Polygon.com account Summary Generate a summary of this story Like Like follow Follow followed Followed Thread Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap If you read The Far Side with any regularity, you begin to notice certain patterns in Gary Larson's classic comic strip . Although The Far Side had no central characters and each day’s strip featured a new non sequitur, Larson used certain running gags for different types of characters. Scientists , for example, were often portrayed as overgrown children who play pranks on one another or who are eager to chase after a nearby ice cream truck. Cavemen , unsurprisingly, were depicted as idiots with generally useless primitive inventions. Larso"
+    },
+    {
+      "kind": "site",
+      "source": "Polygon",
+      "title": "6 Modern Fantasy Books That Rival The Lord of the Rings",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.polygon.com/6-modern-fantasy-books-like-lord-of-the-rings/",
+      "flair": "",
+      "images": [
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/lotr-saruman-dc6c2ed0a427672f640da37cc7c83f26.jpg?w=1600&h=900&fit=crop",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/lotr-saruman-dc6c2ed0a427672f640da37cc7c83f26.jpg",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/lotr-saruman-dc6c2ed0a427672f640da37cc7c83f26.jpg?g=fp:0.66:0.28&&fit=crop&w=1600&h=900",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/the-first-law-2006-by-joe-abercrombie.jpg?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/the-broken-earth-trilogy-2015-by-n-k-jemisin.jpg?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/the-dandelion-dynasty-2015-by-ken-liu.jpg?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/the-stormlight-archive-2010-by-brandon-sanderson.jpg?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/the-malazan-book-of-the-fallen.jpg?q=49&fit=crop&w=825&dpr=2"
+      ],
+      "date": "2026-12-30T04:03:42.000Z",
+      "summary": "From Brandon Sanderson&#039;s sprawling epics to ambitious new fantasy worlds, these six series give The Lord of the Rings a run for its money. GTA 6 Guides Zelda Pokémon 2026 Screen Awards Like Follow Followed Thread More Action Add on Google Newsletter Sign in Sign in Now Close What To Play What to Watch Gaming Submenu News Reviews Previews Features Entertainment Submenu News Reviews Features Pick a genre Submenu Anime Horror Sci-Fi Fantasy Guides Submenu Subnautica 2 Forza Horizon 6 Pokémon Go All Guides Videos Sign in Newsletter Get more Polygon.com stories in your Google feed Add to Favorites Array Copyright &copy; 2026 www.polygon.com --> Close Like Follow Followed Thread Link copied to clipboard By&nbsp; Ryan Epps Published Dec 29, 2026, 11:03 PM EST Polygon Lists These sprawling epics capture the magic of Middle-earth A white-bearded wizard in pale robes raises his hand above a dark orb glowing with fiery orange light in a shadowy stone chamber. Image: New Line Cinema Sign in to your Polygon.com account Like Like follow Follow followed Followed Thread Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap J.R.R. Tolkien's The Lord of the Rings remains one of the most remarkable achievements in fantasy literature . With the sprawling world of Middle-earth, its ancient civilizations and intricate mythology, and the unforgettable journey of friendship and sacrifice , Tolkien created a fictional landscape that feels as tangible as New York City. More than seven decades after its p"
+    },
+    {
+      "kind": "site",
+      "source": "Polygon",
+      "title": "5 Hilarious ‘Peanuts’ Comics Starring Snoopy as an Ice Skater",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.polygon.com/5-best-peanuts-snoopy-ice-skating/",
+      "flair": "",
+      "images": [
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-23-at-1-47-22-pm.png?w=1600&h=900&fit=crop",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-23-at-1-47-22-pm.png",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-23-at-1-47-22-pm.png?&fit=crop&w=1600&h=900",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-23-at-11-44-18-am.png?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-23-at-11-43-19-am.png?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-23-at-11-41-54-am.png?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-23-at-11-50-14-am.png?q=70&fit=crop&w=825&dpr=1",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-23-at-11-37-54-am-1.png?q=49&fit=crop&w=825&dpr=2"
+      ],
+      "date": "2026-12-30T01:00:21.000Z",
+      "summary": "He’s one slippery beagle GTA 6 Guides Zelda Pokémon 2026 Screen Awards Like Follow Followed Thread More Action Add on Google Newsletter Sign in Sign in Now Close What To Play What to Watch Gaming Submenu News Reviews Previews Features Entertainment Submenu News Reviews Features Pick a genre Submenu Anime Horror Sci-Fi Fantasy Guides Submenu Subnautica 2 Forza Horizon 6 Pokémon Go All Guides Videos Sign in Newsletter Get more Polygon.com stories in your Google feed Add to Favorites Array Copyright &copy; 2026 www.polygon.com --> Close Like Follow Followed Thread Link copied to clipboard By&nbsp; Brian VanHooker Published Dec 29, 2026, 8:00 PM EST Polygon Lists He’s one slippery beagle Image: Charles Schulz Sign in to your Polygon.com account Like Like follow Follow followed Followed Thread Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap Everyone knows about the World War I Flying Ace, Snoopy’s alter ego in Peanuts , in which he flies atop his doghouse in combat with the famous Red Baron. There’s also Joe Cool, Snoopy’s suave, sunglasses-wearing persona in which he’s the coolest dog in history. But Snoopy has many, many more alter-egos , so many that I’d be concerned about him having an identity crisis. Among those dozens of identities were the World Famous Skater and the World Famous Hockey Player, both of whom were masterful ice skaters who didn’t even need skates . They just slip around on Snoopy’s hind"
+    },
+    {
+      "kind": "site",
+      "source": "Polygon",
+      "title": "Every kid had this experience",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.polygon.com/video/every-kid-had-this-experience/",
+      "flair": "",
+      "images": [
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/every-kid-had-this-experience-f991722debc18d12b0337f9ca59530b6.png?w=1200&h=675&fit=crop",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/every-kid-had-this-experience-f991722debc18d12b0337f9ca59530b6.png",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/halo-campaign-evolved-watch-first-mission.jpg?q=49&fit=crop&w=292&h=384&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/mario-galaxy-movie-fire-flower.jpg?q=49&fit=crop&w=292&h=384&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/pio-thumb-ep-12.png?q=49&fit=crop&w=292&h=384&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pioaithumb1.jpg?q=49&fit=crop&w=292&h=384&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/varanasithumb.jpg?q=49&fit=crop&w=292&h=384&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/botb_notext.jpg?q=49&fit=crop&w=292&h=384&dpr=2"
+      ],
+      "date": "2026-12-29T21:51:07.000Z",
+      "summary": "Sometimes you just want to be included. GTA 6 Guides Zelda Pokémon 2026 Screen Awards Like Follow Followed Thread More Action Add on Google Newsletter Sign in Sign in Now Close Trending Submenu GTA 6 Guides Zelda Pokémon 2026 Screen Awards What To Play What to Watch Gaming Submenu News Reviews Previews Features Entertainment Submenu News Reviews Features Pick a genre Submenu Anime Horror Sci-Fi Fantasy Guides Submenu Subnautica 2 Forza Horizon 6 Pokémon Go All Guides Videos Sign in Newsletter Get more Polygon.com stories in your Google feed Add to Favorites Array Copyright &copy; 2026 www.polygon.com --> Close Sometimes you just want to be included. Interested in seeing more? Browse Our Content Thread Be the first to post Attachment(s) Please respect our community guidelines . No links, inappropriate language, or spam. Your comment has not been saved Attachment(s) Please respect our community guidelines . No links, inappropriate language, or spam. Your comment has not been saved"
+    },
+    {
+      "kind": "site",
+      "source": "Polygon",
+      "title": "Tom Holland's Blockbuster Video Game Adaptation Is About to Be Pulled From Streaming",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.polygon.com/uncharted-movie-leaving-hulu-january-2027/",
+      "flair": "",
+      "images": [
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23243771/uncharted_action_scene.jpg?w=1600&h=900&fit=crop",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23243771/uncharted_action_scene.jpg",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23243771/uncharted_action_scene.jpg?&fit=crop&w=1600&h=900",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23243775/uncharted_movie_pirate_ship.jpg?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/the-further-mis-adventures-of-cliff-booth-4.jpg?q=49&fit=crop&w=220&h=124&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2026/06/rjhc1ruoruuhtfnb4npclx0xnof.jpg?q=50&fit=crop&w=32&h=32&dpr=1.5",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/widow-s-bay.jpg?q=49&fit=crop&w=120&h=80&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/supergirl-cameo.jpg?q=49&fit=crop&w=120&h=80&dpr=2"
+      ],
+      "date": "2026-12-29T20:06:31.000Z",
+      "summary": "Tom Holland&#039;s Uncharted movie is leaving Hulu soon, so here&#039;s what to know before it goes and where you can rent the video game adaptation afterward. GTA 6 Guides Zelda Pokémon 2026 Screen Awards Like Follow Followed 3 3 More Action Add on Google Newsletter Sign in Sign in Now Close What To Play What to Watch Gaming Submenu News Reviews Previews Features Entertainment Submenu News Reviews Features Pick a genre Submenu Anime Horror Sci-Fi Fantasy Guides Submenu Subnautica 2 Forza Horizon 6 Pokémon Go All Guides Videos Sign in Newsletter Get more Polygon.com stories in your Google feed Add to Favorites Array Copyright &copy; 2026 www.polygon.com --> Close Like Follow Followed Thread 3 Link copied to clipboard By&nbsp; Sam Hill Published Dec 29, 2026, 3:06 PM EST Sam Hill is a news writer at Polygon covering gaming and entertainment. He's a Portland, Oregon–based journalist known for covering gaming, the outdoors, national parks, tech, food, and internet culture. He has written for a range of publications including Outside Magazine , Boston Magazine , Vice , the Seattle Times and Digital Trends. News Nathan Drake&#039;s big-screen treasure hunt is almost out of time on Hulu Image: Sony Pictures Uncharted Sign in to your Polygon.com account Summary Generate a summary of this story Like Like follow Follow followed Followed Thread 3 Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap Tom Holland has had a huge 2026. He journeyed across ancient Greece as Telemachus in Christophe"
+    },
+    {
+      "kind": "site",
+      "source": "Polygon",
+      "title": "Pokémon Go 'New Year's 2027' event and Timed Research guide",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.polygon.com/pokemon-go-new-years-2027-timed-research-aipom-abra-popplio/",
+      "flair": "",
+      "images": [
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/unnamed2.jpg?w=1600&h=900&fit=crop",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/unnamed2.jpg",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/unnamed2.jpg?&fit=crop&w=1600&h=900",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jlee_261229_1001_pogo_shinyabra-2b98250989d3df783ae08502bd3f1ec8.jpg?q=70&fit=crop&w=825&dpr=1",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jlee_261229_1001_pogo_shinyaipom-62010d8b8943d52179ff13dd92b10465.jpg?q=70&fit=crop&w=825&dpr=1",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jlee_261229_1001_pogo_shinypopplio-5c29bc8b84c3212868e5e21766fa11b6.jpg?q=70&fit=crop&w=825&dpr=1",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jlee_261221_1001_pogo_newyears.jpg?q=70&fit=crop&w=825&dpr=1",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2025/09/pokemon-go-tag-page-cover-art.jpg?q=50&fit=crop&w=32&h=32&dpr=1.5"
+      ],
+      "date": "2026-12-29T18:58:43.000Z",
+      "summary": "Ring in the new year with Aipom, Abra, and Popplio GTA 6 Guides Zelda Pokémon 2026 Screen Awards Like Follow Followed Thread More Action Add on Google Newsletter Sign in Sign in Now Close What To Play What to Watch Gaming Submenu News Reviews Previews Features Entertainment Submenu News Reviews Features Pick a genre Submenu Anime Horror Sci-Fi Fantasy Guides Submenu Subnautica 2 Forza Horizon 6 Pokémon Go All Guides Videos Sign in Newsletter Get more Polygon.com stories in your Google feed Add to Favorites Array Copyright &copy; 2026 www.polygon.com --> Close Like Follow Followed Thread Link copied to clipboard By&nbsp; Julia Lee Published Dec 29, 2026, 1:58 PM EST Guides Ring in the new year with Aipom, Abra, and Popplio Image: Scopely Explore Jump links Jump Links Pok&eacute;mon Go 'New Year's 2027' event Timed Research and reward Pok&eacute;mon Go 'New Year's 2027' event Field Research and rewards Pok&eacute;mon Go 'New Year's 2027' event egg hatches Pok&eacute;mon Go 'New Year's 2027' event raid targets Like Like follow Follow followed Followed Thread Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap Pokémon Go ' s \"New Year's 2027\" event has kicked off, running from Dec. 29 until Jan. 4 . This event doesn't have any boosted spawns, but there are specific egg hatches that feature baby Pokémon, as well as branching Timed Research that will have you focus on Aipom, Abra, or Popplio . We list all the Pokémon Go \"New Year's 2027\" e"
+    },
+    {
+      "kind": "site",
+      "source": "Polygon",
+      "title": "Visionquest Showrunner Says He’s Far From Done With Marvel",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.polygon.com/visionquest-showrunner-teases-more-marvel-projects-terry-matalas/",
+      "flair": "",
+      "images": [
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/visionquest-1.jpg?w=1600&h=900&fit=crop",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/visionquest-1.jpg",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/visionquest-1.jpg?&fit=crop&w=1600&h=900",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/visionquest_tf_7-2.jpg?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22836091/picard_season_2_evil_picard.jpg?q=49&fit=crop&w=220&h=124&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/gundam-rg-teaser-1-resized.jpg?q=49&fit=crop&w=120&h=80&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/emma-d-arcy_3.jpg?q=49&fit=crop&w=120&h=80&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/07/polygon_bg_pinkgrad.jpg?q=49&fit=crop&w=120&h=80&dpr=2"
+      ],
+      "date": "2026-12-29T18:46:58.000Z",
+      "summary": "Terry Matalas teases he ‘may or may not talk to [Marvel] all the time about things.’ GTA 6 Guides Zelda Pokémon 2026 Screen Awards Like Follow Followed Thread More Action Add on Google Newsletter Sign in Sign in Now Close What To Play What to Watch Gaming Submenu News Reviews Previews Features Entertainment Submenu News Reviews Features Pick a genre Submenu Anime Horror Sci-Fi Fantasy Guides Submenu Subnautica 2 Forza Horizon 6 Pokémon Go All Guides Videos Sign in Newsletter Get more Polygon.com stories in your Google feed Add to Favorites Array Copyright &copy; 2026 www.polygon.com --> Close Like Follow Followed Thread Link copied to clipboard By&nbsp; Willa Rowe Published Dec 29, 2026, 1:46 PM EST Willa Rowe is a contributing writer at Polygon, covering games and entertainment. She is a New York-based journalist and critic whose work has been featured in Kotaku, Digital Trends, the A.V. Club, GamesRadar+, and more. She also co-hosts the Girl Mode podcast. Exclusive Terry Matalas teases he ‘may or may not talk to [Marvel] all the time about things.’ Image: Marvel Studios VisionQuest Sign in to your Polygon.com account Like Like follow Follow followed Followed Thread Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap Avengers: Doomsday may be the biggest Marvel film ever, breaking box-office records left and right, but it hasn't been the MCU’s best release of 2026 . That honor arguably goes to VisionQuest , the DisneyPlus series that concluded a trilogy focused on t"
+    },
+    {
+      "kind": "site",
+      "source": "Polygon",
+      "title": "Robert Eggers Reveals the Secret Behind ‘Werwulf’s Brutal Opening Scene",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.polygon.com/werwulf-robert-eggers-aaron-taylor-johnson-transformation/",
+      "flair": "",
+      "images": [
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mcdwerw_uc011.jpg?w=1600&h=900&fit=crop",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mcdwerw_uc011.jpg",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mcdwerw_uc011.jpg?g=fp:0.52:0.19&&fit=crop&w=1600&h=900",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/mcdwerw_uc001.jpg?q=49&fit=crop&w=825&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2026/11/imnkst4psqpxiuyirpjcilk3szz.jpg?q=50&fit=crop&w=32&h=32&dpr=1.5",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/icm_5.jpg?q=49&fit=crop&w=120&h=80&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/6879269/Tick_101_02797.0.jpg?q=49&fit=crop&w=120&h=80&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/mcdonni_uv007_h-1.JPG?q=49&fit=crop&w=120&h=80&dpr=2"
+      ],
+      "date": "2026-12-29T18:00:21.000Z",
+      "summary": "And are there more classic monster movies in his future? GTA 6 Guides Zelda Pokémon 2026 Screen Awards Like Follow Followed Thread More Action Add on Google Newsletter Sign in Sign in Now Close What To Play What to Watch Gaming Submenu News Reviews Previews Features Entertainment Submenu News Reviews Features Pick a genre Submenu Anime Horror Sci-Fi Fantasy Guides Submenu Subnautica 2 Forza Horizon 6 Pokémon Go All Guides Videos Sign in Newsletter Get more Polygon.com stories in your Google feed Add to Favorites Array Copyright &copy; 2026 www.polygon.com --> Close Like Follow Followed Thread Link copied to clipboard By&nbsp; Brian VanHooker Published Dec 29, 2026, 1:00 PM EST Interview That horrifying opening sequence was a lot more practical than you might think Image:&nbsp;Focus Features / Courtesy Everett Collection Sign in to your Polygon.com account Summary Generate a summary of this story Like Like follow Follow followed Followed Thread Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap The opening moments of the new Robert Eggers horror film Werwulf look downright painful. In a starkly lit black-and-white scene set in a medieval barn, we see the nude body of Aaron Taylor-Johnson writhing and contorting in grotesque ways. His back arches and his body spasms, and it looks as though he’s dying, though it’s arguably something far worse: he’s transforming into a feral werewolf. It's one of those Robert Eggers scenes that’s difficult to"
+    },
+    {
+      "kind": "site",
+      "source": "Polygon",
+      "title": "Spider-Man: Brand New Day’s Extended Netflix Cut Gets Mixed Fan Reaction",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.polygon.com/spider-man-brand-new-day-extended-cut-clunky-netflix/",
+      "flair": "",
+      "images": [
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/spider-man-brand-new-day.jpg?w=1600&h=900&fit=crop",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/spider-man-brand-new-day.jpg",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/spider-man-brand-new-day.jpg?&fit=crop&w=1600&h=900",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/spider-man-brand-new-day-tom-holland.jpg?q=49&fit=crop&w=220&h=124&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/wolverine.JPG?q=49&fit=crop&w=120&h=80&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/magik-web-shooters_fn.jpg?q=49&fit=crop&w=120&h=80&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/the-odyssey-odysseus-athena.jpg?q=49&fit=crop&w=292&h=384&dpr=2",
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/the-further-mis-adventures-of-cliff-booth-4.jpg?q=49&fit=crop&w=292&h=384&dpr=2"
+      ],
+      "date": "2026-12-29T17:24:55.000Z",
+      "summary": "Spider-Man: Brand New Day’s extended cut just dropped on Netflix today, and fans are mixed. GTA 6 Guides Zelda Pokémon 2026 Screen Awards Like Follow Followed Thread More Action Add on Google Newsletter Sign in Sign in Now Close What To Play What to Watch Gaming Submenu News Reviews Previews Features Entertainment Submenu News Reviews Features Pick a genre Submenu Anime Horror Sci-Fi Fantasy Guides Submenu Subnautica 2 Forza Horizon 6 Pokémon Go All Guides Videos Sign in Newsletter Get more Polygon.com stories in your Google feed Add to Favorites Array Copyright &copy; 2026 www.polygon.com --> Close Like Follow Followed Thread Link copied to clipboard By&nbsp; Elijah Gonzalez Published Dec 29, 2026, 12:24 PM EST Elijah is a news contributor at Polygon. He previously worked as an associate editor at The A.V. Club and Paste and has written for IGN, GameSpot, Game Informer, Unwinnable, But Why Tho, and more. He has a master's degree in journalism, is a member of the Television Critics Association, and is a Rotten Tomatoes-approved critic. He loves media in all forms, from fighting games to art films. He's from the Greater Boston area. News The original theatrical cut seems to be the favored version of the film Image: Sony Pictures/Marvel Studios Spider-Man: Brand New Day Sign in to your Polygon.com account Like Like follow Follow followed Followed Thread Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap Spider-Man: Brand New Day is finally available to stream, but there’s a"
+    },
+    {
+      "kind": "site",
+      "source": "VGC",
+      "title": "Intergalactic: The Heretic Prophet could mark Naughty Dog&#8217;s biggest creative risk in decades",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.videogameschronicle.com/features/intergalactic-the-heretic-prophet/",
+      "flair": "",
+      "images": [
+        "https://www.videogameschronicle.com/files/2026/11/intergalactic.jpg"
+      ],
+      "date": "2026-12-29T16:00:22.000Z",
+      "summary": ""
+    },
+    {
+      "kind": "site",
+      "source": "VGC",
+      "title": "Will third time be the charm for Tomb Raider: Legacy of Atlantis?",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.videogameschronicle.com/features/will-third-time-be-the-charm-for-tomb-raider-legacy-of-atlantis/",
+      "flair": "",
+      "images": [
+        "https://www.videogameschronicle.com/files/2026/06/TombRaider_LegacyofAtlantis_LaraCroft_LostValley-_SolvePuzzle-1.jpg"
+      ],
+      "date": "2026-12-29T14:00:17.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "VGC",
+      "title": "Pokémon Winds and Waves needs to avoid Scarlet and Violet&#8217;s biggest mistakes on Switch 2",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.videogameschronicle.com/features/pokemon-winds-and-waves/",
+      "flair": "",
+      "images": [
+        "https://www.videogameschronicle.com/files/2026/12/PokemonWindsWaves_22.jpg"
+      ],
+      "date": "2026-12-28T16:00:30.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "VGC",
+      "title": "Final Fantasy 7 Revelation finally ends a story announced 11 years ago, and everyone&#8217;s invited",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.videogameschronicle.com/features/final-fantasy-7-revelation-2027/",
+      "flair": "",
+      "images": [
+        "https://www.videogameschronicle.com/files/2026/09/final-fantasy-7-revelation-pic1.jpg"
+      ],
+      "date": "2026-12-28T14:00:30.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "VGC",
+      "title": "Will Resident Evil Veronica finally give the Dreamcast classic the mainstream recognition it deserves?",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.videogameschronicle.com/features/will-resident-evil-veronica-finally-give-the-dreamcast-classic-the-mainstream-recognition-it-deserves/",
+      "flair": "",
+      "images": [
+        "https://www.videogameschronicle.com/files/2026/12/resident-evil-veronica-1.jpg"
+      ],
+      "date": "2026-12-27T16:00:51.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "VGC",
+      "title": "Kirby and the World Beyond looks set to fulfil the 3D Kirby promise that Forgotten Land started",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.videogameschronicle.com/features/kirby-and-the-world-beyond/",
+      "flair": "",
+      "images": [
+        "https://www.videogameschronicle.com/files/2026/09/kirby-and-the-world-beyond.jpg"
+      ],
+      "date": "2026-12-27T14:00:18.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "VGC",
+      "title": "Virtua Fighter Crossroads looks like the fighting game to watch in 2027",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/",
+      "flair": "",
+      "images": [
+        "https://www.videogameschronicle.com/files/2026/06/Virtua-Fighter-Crossroads-10.jpg"
+      ],
+      "date": "2026-12-26T16:00:54.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "VGC",
+      "title": "After years of delays, will Playground&#8217;s Fable deliver the same magic as Lionhead&#8217;s classics?",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.videogameschronicle.com/features/fable-2027/",
+      "flair": "",
+      "images": [
+        "https://www.videogameschronicle.com/files/2026/08/FABLE_Gamescom2026_OfficialQuestGameplay_Screenshot_Clocktower_4K-b2e38a027c63f036b4d6-1536x864-1.jpg"
+      ],
+      "date": "2026-12-26T14:00:32.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "VGC",
+      "title": "The Witcher 3 Songs of the Past looks set to be one of the most impressive DLCs in recent memory",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory/",
+      "flair": "",
+      "images": [
+        "https://www.videogameschronicle.com/files/2026/09/the-witcher-3-songs-of-the-past.jpg"
+      ],
+      "date": "2026-12-25T14:00:07.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "VGC",
+      "title": "The Simpsons Hit &#038; Run is finally coming back, but what kind of remake are we getting?",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/",
+      "flair": "",
+      "images": [
+        "https://www.videogameschronicle.com/files/2026/12/shr-feat.jpg"
+      ],
+      "date": "2026-12-24T14:00:44.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Rock Paper Shotgun",
+      "title": "The sixth RPS Christmas Cracker 2026",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.rockpapershotgun.com/the-sixth-rps-christmas-cracker-2026",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/2026-Advent-Calendar-header.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-30T10:00:00.000Z",
+      "summary": ""
+    },
+    {
+      "kind": "site",
+      "source": "Rock Paper Shotgun",
+      "title": "Edwin's most anticipated PC games for 2027",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.rockpapershotgun.com/edwins-most-anticipated-pc-games-for-2027",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/most-aniticipated-edwin.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-29T17:00:00.000Z",
+      "summary": ""
+    },
+    {
+      "kind": "site",
+      "source": "Rock Paper Shotgun",
+      "title": "The RPS Selection Box: James' bonus games of the year 2026",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.rockpapershotgun.com/the-rps-selection-box-james-bonus-games-of-the-year-2026",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/Selection-box-james.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+        "https://assetsio.gnwcdn.com/Selection-box-james.jpg?width=690&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/Selection-box-james.jpg?width=690&quality=85&format=jpg&dpr=3&auto=webp",
+        "https://assetsio.gnwcdn.com/james%20archer%20bio%20photo.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/Valor-Mortis-High-Justicar-Aurelius.jpeg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/Planet-of-Lana-2-preview.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/Vholume-slide.jpeg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp",
+        "https://assetsio.gnwcdn.com/coc37i.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-29T16:00:00.000Z",
+      "summary": "RPS dep ed James recalls his picks of the 2026 PC games that fell just short of our overall top rankings. Latest News Reviews Hardware Features Videos Guides Bestest Bests Free games Discord Deals Podcasts RSS Supporters Go Get our newsletter Support us Sign in / Create account If you click on a link and make a purchase we may receive a small commission. Read our editorial policy . Home Features The RPS Selection Box: James' bonus games of the year 2026 More where that came from Image credit: Thunderful Publishing / Wishfully / Lyrical Games / One More Level / Ironequal / Nathan Grange, Léonard Lemaitre, Niels Tiercelin Feature by James Archer Deputy Editor Published on Dec. 29, 2026, 4 p.m. 4 comments Follow Planet of Lana 2: Children of the Leaf In a naked attempt by my colleagues to stop me contsantly bringing up Denshattack &ndash; hah, you've already failed - they've asked me to join in on sharing which of my Advent Calendar -voted games came up short. The also-rans, the close misses, the Nearly Nigels. That'd be a good name for a trophy we could give them, come to think of it. Much more regal than 'Selection Box.' And the first Nigel goes to... Developer: One More Level Publisher: One More Level, Lyrical Games From: Steam Back in August, I agreed with much of Ed's (RPS in Peace, but briefly revived) withering assessment of post-Elden Ring Soulslikes . One can only muster excitement for so many dark grey action-RPGs. But we must also accept that the latter half of 2026 also brought some impressive and, crucially, distinct-feeling new spins, chiefly the playable Sepultu"
+    },
+    {
+      "kind": "site",
+      "source": "Rock Paper Shotgun",
+      "title": "The fifth RPS Christmas Cracker 2026",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.rockpapershotgun.com/the-fifth-rps-christmas-cracker-2026",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/2026-Advent-Calendar-header.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Rock Paper Shotgun",
+      "title": "Callum's most anticipated PC games for 2027",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.rockpapershotgun.com/callum-most-anticipated-pc-games-for-2027",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/most-anticipated-callum.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-28T17:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Rock Paper Shotgun",
+      "title": "The fourth RPS Christmas Cracker 2026",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.rockpapershotgun.com/the-fourth-rps-christmas-cracker-2026",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/2026-Advent-Calendar-header.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-28T10:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Rock Paper Shotgun",
+      "title": "Julian's most anticipated PC games for 2027",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.rockpapershotgun.com/julians-most-anticipated-pc-games-for-2027",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/most-anticipated-Julian.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-27T17:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Rock Paper Shotgun",
+      "title": "The RPS Selection Box: Mark's bonus games of the year 2026",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.rockpapershotgun.com/the-rps-selection-box-marks-bonus-games-of-the-year-2026",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/selection-box-mark.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-27T16:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Rock Paper Shotgun",
+      "title": "The third RPS Christmas Cracker 2026",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.rockpapershotgun.com/the-third-rps-christmas-cracker-2026",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/2026-Advent-Calendar-header.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-27T10:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Rock Paper Shotgun",
+      "title": "The RPS Selection Box: Callum's bonus games of the year 2026",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.rockpapershotgun.com/the-rps-selection-box-callum-bonus-games-of-the-year-2026",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/selection-box-callum.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-26T16:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Rock Paper Shotgun",
+      "title": "The RPS 100: Reader Edition (2026) - your favourite games of all time",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.rockpapershotgun.com/the-rps-100-reader-edition-2025-your-favourite-games-of-all-time-1",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/RPS-100-Readers_Edition_Render_AW.png?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-26T12:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "Rock Paper Shotgun",
+      "title": "The second RPS Christmas Cracker 2026",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.rockpapershotgun.com/the-second-rps-christmas-cracker-2026",
+      "flair": "",
+      "images": [
+        "https://assetsio.gnwcdn.com/2026-Advent-Calendar-header.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ],
+      "date": "2026-12-26T10:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GamesRadar",
+      "title": "This year's official Tolkien calendar is based on a book I haven't even read, but I'll still buy it",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamesradar.com/hardware/accessories/this-years-official-tolkien-calendar-is-based-on-a-book-i-havent-even-read-but-ill-still-buy-it-because-we-all-need-a-bit-more-middle-earth-in-our-lives/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/wP5gfkyRZntueoXFEqUQz9-1920-80.jpg"
+      ],
+      "date": "2026-12-30T11:00:00.000Z",
+      "summary": "Celebrate Bilbo"
+    },
+    {
+      "kind": "site",
+      "source": "GamesRadar",
+      "title": "Why Big Walk is called Big Walk: \"It felt perfectly stupid\"",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamesradar.com/games/co-op/why-big-walk-is-called-big-walk-it-felt-perfectly-stupid/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/BiRay6PVGYytGo7dSW5NkM-1920-80.jpg"
+      ],
+      "date": "2026-12-29T21:00:00.000Z",
+      "summary": "House House developers Michael McMaster and Jake Strasser reflect on a busy year for the walker-talker"
+    },
+    {
+      "kind": "site",
+      "source": "GamesRadar",
+      "title": "Clair Obscur shows the power of \"a lower budget but with high creativity,\" says ex-PlayStation boss",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamesradar.com/games/rpg/clair-obscur-expedition-33-shows-what-games-can-do-with-a-lower-budget-but-with-high-creativity-says-ex-playstation-boss/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/r4ngu6QqGaPNKvEq7jxtYn-1920-80.jpg"
+      ],
+      "date": "2026-12-29T19:30:00.000Z",
+      "summary": "Sandfall"
+    },
+    {
+      "kind": "site",
+      "source": "GamesRadar",
+      "title": "Game of Thrones bounced back in 2026, and it's proof George R.R. Martin's universe still has boundless potential",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamesradar.com/entertainment/fantasy-shows/game-of-thrones-bounced-back-in-2026-and-its-proof-george-r-r-martins-universe-still-has-boundless-potential/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/jxqDUh6yd9kv2Jh2asMLBc-1920-80.jpg"
+      ],
+      "date": "2026-12-29T19:00:00.000Z",
+      "summary": "Year in Review 2026 | This year proved Game of Thrones can still thrive"
+    },
+    {
+      "kind": "site",
+      "source": "GamesRadar",
+      "title": "No dev had a better year than Capcom, and it doesn't look like it's going to stop anytime soon",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamesradar.com/games/no-dev-had-a-better-year-than-capcom-and-it-doesnt-look-like-its-going-to-stop-anytime-soon/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/NL8JzpoUEsz9Chcyo6pgrg-1920-80.jpg"
+      ],
+      "date": "2026-12-29T18:00:00.000Z",
+      "summary": "Capcom"
+    },
+    {
+      "kind": "site",
+      "source": "GamesRadar",
+      "title": "GTA San Andreas technical director: \"We were just trying to stay ahead of the pack\"",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamesradar.com/games/grand-theft-auto/quote-of-the-day-from-gta-3-technical-director-its-just-not-new-york-it-was-all-smoke-and-mirrors/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/aMqyvVpDnybLMvVqLnxbKi-1920-80.jpg"
+      ],
+      "date": "2026-12-29T18:00:00.000Z",
+      "summary": "GTA 3"
+    },
+    {
+      "kind": "site",
+      "source": "GamesRadar",
+      "title": "Rockstar hired someone to campaign \"against\" GTA 1 in the UK, which gave it \"a good boost,\" dev says",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamesradar.com/games/grand-theft-auto/for-gta-1-rockstar-hired-someone-to-campaign-against-the-game-in-the-uk-which-gave-it-a-good-boost-once-the-parliament-started-talking-about-it/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/EZqR7drY79nMCegVAMzfqk-1920-80.jpg"
+      ],
+      "date": "2026-12-29T17:30:00.000Z",
+      "summary": "Obbe Vermeij recalls, \"for GTA 3 and onwards they didn"
+    },
+    {
+      "kind": "site",
+      "source": "GamesRadar",
+      "title": "Deus Ex lead takes \"70% of the blame\" for System Shock 3 because he \"got married to an idea\"",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamesradar.com/games/action/deus-ex-lead-says-ill-take-70-percent-of-the-blame-for-what-happened-with-system-shock-after-getting-married-to-an-idea-that-he-wouldnt-let-go/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/qmMSwV4FSyFS9LRgxFDbsP-1920-80.jpg"
+      ],
+      "date": "2026-12-29T15:30:00.000Z",
+      "summary": "But there may be hope yet for the threequel"
+    },
+    {
+      "kind": "site",
+      "source": "GamesRadar",
+      "title": "\"This is f**king insane\": What does generative-AI mean for video game development?",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamesradar.com/games/this-is-f-king-insane-what-does-generative-ai-mean-for-video-game-development/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/A7XEPGWbDZmaQWcMWk2X7T-1920-80.jpg"
+      ],
+      "date": "2026-12-29T15:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GamesRadar",
+      "title": "Injustice 3: Everything you need to know about the next DC fighting game from NetherRealm",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamesradar.com/games/fighting/injustice-3-guide/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/vhxEZLxqLqvr5Vgz4RtjqX-1920-80.jpg"
+      ],
+      "date": "2026-12-29T14:00:00.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GamesRadar",
+      "title": "Baldur's Gate 3 Karlach actor believes Larian's RPG helped give narrative-focused games a boost",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamesradar.com/games/baldur-s-gate/baldurs-gate-3-karlach-actor-thinks-larians-rpg-helped-give-narrative-focused-games-a-boost-people-are-playing-these-things-for-different-reasons/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/3xCf5aZHynGeKC8KV2RSNM-1920-80.jpg"
+      ],
+      "date": "2026-12-29T13:24:19.000Z"
+    },
+    {
+      "kind": "site",
+      "source": "GamesRadar",
+      "title": "Final Fantasy Tactics lead \"might have to kill god\" in new RPG \"if I eventually run out of ideas\"",
+      "score": 0,
+      "comments": 0,
+      "thread": "",
+      "link": "https://www.gamesradar.com/games/rpg/final-fantasy-tactics-lead-jokes-we-might-have-to-kill-god-in-his-next-rpg-if-i-eventually-run-out-of-ideas/",
+      "flair": "",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/ZQi22Rme4yTFUmcQa9eCif-1920-80.jpg"
+      ],
+      "date": "2026-12-29T13:13:53.000Z"
+    }
+  ]
+}
